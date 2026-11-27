@@ -1,0 +1,1045 @@
+<!doctype html>
+<!--
+  Публичная статистика перевода модов (GitHub Pages). Файл попадает в архив сайта как есть вместе с data/*.json,
+  которые собирает WebApi (PublicStatsSite, PublicStatsSnapshot): сборки нет, всё здесь — разметка, стили и скрипт.
+  Тексты — в I18N ниже, языки интерфейса — UI_LANGUAGES (те же, что у сайта: UI_LANGUAGES в @pt/ui); язык по браузеру,
+  потом выбор (localStorage pt.lang, как на сайте). Нет ключа в языке — английский текст.
+  Цвета — палитра «Редактор» клиента (styles.scss), тёмная тема по системе.
+-->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mod translation stats</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f3f5f8; --surface: #fff; --surface-alt: #eef1f5; --border: #e1e5ec; --border-strong: #d5dae2;
+  --text: #14171f; --muted: #5b6372; --faint: #8a919d; --hover: rgb(20 23 31 / .04); --selected: #e3f0ef;
+  --accent: #0f6e66; --accent-soft: #dceeed; --ok: #2f7a45; --author: #c4501d; --ours: #2f6fd0; --rest: #e6e9ef;
+  --radius: 6px; --font: 'IBM Plex Sans', system-ui, sans-serif; --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161618; --surface: #1c1c1f; --surface-alt: #18181a; --border: #2c2c30; --border-strong: #38383d;
+    --text: #ececee; --muted: #a3a3ab; --faint: #6e6e76; --hover: rgb(255 255 255 / .04); --selected: #1f2733;
+    --accent: #6ea8f7; --accent-soft: rgb(110 168 247 / .15); --ok: #74cf8e; --author: #d95926; --ours: #3987e5;
+    --rest: #2a2a2e; color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.45 var(--font); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font: inherit; color: inherit; }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 16px; }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.faint { color: var(--faint); }
+
+header.top { background: var(--surface); border-bottom: 1px solid var(--border); }
+header.top .wrap { display: flex; align-items: center; gap: 12px; min-height: 52px; flex-wrap: wrap; padding-block: 8px; }
+.brand { font-weight: 600; font-size: 16px; margin-right: auto; }
+.brand small { font-weight: 400; color: var(--muted); margin-left: 8px; font-size: 13px; }
+.seg { display: inline-flex; border: 1px solid var(--border-strong); border-radius: var(--radius); overflow: hidden; }
+.seg button { border: 0; background: transparent; padding: 4px 10px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--border-strong); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+select { font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 4px 8px; }
+
+.totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 20px 0 8px; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; }
+.tile b { display: block; font: 500 22px/1.2 var(--mono); }
+.tile span { color: var(--muted); font-size: 13px; }
+.note { color: var(--muted); font-size: 13px; margin: 8px 0 16px; }
+
+nav.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+nav.tabs button { border: 0; background: none; padding: 8px 12px; cursor: pointer; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+nav.tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); font-weight: 500; }
+
+.cols { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 16px; align-items: start; }
+@media (max-width: 820px) { .cols { grid-template-columns: 1fr; } }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.group-title { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--faint); padding: 12px 14px 4px; }
+.lang { display: grid; grid-template-columns: 3.2em 1fr auto; gap: 2px 10px; width: 100%; text-align: left; border: 0; background: none; padding: 7px 14px; cursor: pointer; align-items: center; }
+.lang:hover { background: var(--hover); }
+.lang[aria-current="true"] { background: var(--selected); }
+.lang .code { font: 500 13px var(--mono); }
+.lang .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lang .pct { font: 13px var(--mono); }
+.lang .bar { grid-column: 2 / 4; }
+.lang .left { grid-column: 2 / 4; font-size: 12px; color: var(--faint); }
+
+.bar { display: flex; height: 6px; border-radius: 3px; overflow: hidden; background: var(--rest); }
+.bar i { display: block; height: 100%; }
+.bar .a { background: var(--author); }
+.bar .o { background: var(--ours); }
+.bar.big { height: 10px; border-radius: 5px; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin-top: 8px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+
+.detail { padding: 16px; }
+.detail h2 { margin: 0; font-size: 20px; font-weight: 600; }
+.detail .ready { font: 500 34px/1.1 var(--mono); margin: 8px 0; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin: 16px 0; }
+.facts div b { display: block; font: 500 16px var(--mono); }
+.facts div span { color: var(--muted); font-size: 12px; }
+.tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 12px 0; }
+input[type="search"] { font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 5px 10px; min-width: 0; flex: 1 1 200px; }
+input[type="search"]:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 6px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
+th { font-weight: 500; color: var(--muted); font-size: 12px; background: var(--surface); }
+td.r, th.r { text-align: right; }
+.mods td.t { max-width: 0; width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mods td.b { width: 120px; }
+.more { display: block; margin: 12px auto; border: 1px solid var(--border-strong); background: var(--surface); border-radius: var(--radius); padding: 6px 16px; cursor: pointer; }
+.empty { padding: 24px; text-align: center; color: var(--muted); }
+
+.matrix-wrap { overflow: auto; max-height: calc(100vh - 140px); border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.matrix th { position: sticky; top: 0; z-index: 1; text-align: center; font-family: var(--mono); }
+.matrix th:first-child, .matrix td:first-child { position: sticky; left: 0; background: var(--surface); z-index: 2; text-align: left; font-family: var(--font); }
+.matrix th:first-child { z-index: 3; }
+.matrix td:first-child { min-width: 220px; max-width: 320px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.matrix td.c { text-align: center; font: 12px var(--mono); padding: 4px 6px; min-width: 3.4em; }
+footer { color: var(--faint); font-size: 12px; padding: 24px 0 32px; }
+.loading { padding: 48px; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand" id="brand"></div>
+    <select id="game" hidden></select>
+    <select id="ui-lang" aria-label="Language"></select>
+  </div>
+</header>
+<main class="wrap" id="app"><div class="loading">…</div></main>
+<footer class="wrap" id="footer"></footer>
+
+<script>
+'use strict';
+
+const I18N = {
+  ru: {
+    title: 'Перевод модов {game}', subtitle: 'статистика',
+    updated: 'Обновлено {date}', loading: 'Загрузка…', loadFailed: 'Не удалось загрузить данные.',
+    ours: 'наших строк перевода', words: 'слов переведено', langsWithOurs: 'языков переводим', mods: 'модов в базе',
+    keys: 'строк в модах', modsOf: 'из них прочитаны полностью: {count}',
+    note: 'Готовность считается от строк, где у автора мода есть текст на {base}: с него мы переводим. Перевод автора всегда в приоритете — мы переводим только то, чего у автора нет.',
+    tabLanguages: 'Языки', tabMods: 'Моды × языки',
+    groupWorking: 'В работе', groupAlmost: 'Почти готово', groupDone: 'Готово', groupEmpty: 'Не начато', groupBase: 'Язык оригинала',
+    left: 'осталось {count}', author: 'перевёл автор', oursShort: 'перевели мы', rest: 'осталось',
+    langWords: 'наших слов', modsComplete: 'модов готово', readyFrom: 'готово с {base}', readyAll: 'готово от всех строк',
+    baseHint: '{base} — язык оригинала, с него переводим.',
+    tabWork: 'С работой {count}', tabDone: 'Готовые {count}', tabAll: 'Все {count}',
+    search: 'Найти мод по названию или id', sortWork: 'больше работы', sortReady: 'меньше готово', sortTitle: 'по названию', sortKeys: 'больше строк',
+    colMod: 'Мод', colReady: 'готово', colLeft: 'осталось', colKeys: 'строк',
+    more: 'Показать ещё', shown: 'Показано {shown} из {total}', nothing: 'Ничего не нашлось.',
+    noWork: 'На {language} всё переведено — работы нет.',
+    matrixHint: 'Готовность каждого мода на каждом языке. * — язык оригинала (от всех строк мода). Прочерк — у мода нет строк, которые нужно переводить.',
+    footer: 'Здесь только числа о состоянии перевода, без самих текстов.',
+    wordsNever: 'ещё не посчитано',
+  },
+  en: {
+    title: '{game} mod translation', subtitle: 'statistics',
+    updated: 'Updated {date}', loading: 'Loading…', loadFailed: "Couldn't load the data.",
+    ours: 'strings translated by us', words: 'words translated', langsWithOurs: 'languages we translate', mods: 'mods in the base',
+    keys: 'strings in the mods', modsOf: 'fully read: {count}',
+    note: "Progress counts the strings where the mod author has {base} text: we translate from it. The author's own translation always comes first — we only translate what the author doesn't have.",
+    tabLanguages: 'Languages', tabMods: 'Mods × languages',
+    groupWorking: 'In progress', groupAlmost: 'Almost done', groupDone: 'Done', groupEmpty: 'Not started', groupBase: 'Original language',
+    left: '{count} left', author: 'by the author', oursShort: 'by us', rest: 'left',
+    langWords: 'our words', modsComplete: 'mods done', readyFrom: 'done from {base}', readyAll: 'done of all strings',
+    baseHint: '{base} is the original language we translate from.',
+    tabWork: 'With work {count}', tabDone: 'Done {count}', tabAll: 'All {count}',
+    search: 'Find a mod by title or id', sortWork: 'most work', sortReady: 'least done', sortTitle: 'by title', sortKeys: 'most strings',
+    colMod: 'Mod', colReady: 'done', colLeft: 'left', colKeys: 'strings',
+    more: 'Show more', shown: 'Showing {shown} of {total}', nothing: 'Nothing found.',
+    noWork: 'Everything is translated into {language} — no work left.',
+    matrixHint: 'Progress of every mod in every language. * is the original language (of all the mod strings). A dash means the mod has nothing to translate there.',
+    footer: 'Only numbers about the translation state are here, no texts.',
+    wordsNever: 'not counted yet',
+  },
+  uk: {
+    title: 'Переклад модів {game}', subtitle: 'статистика',
+    updated: 'Оновлено {date}', loading: 'Завантаження…', loadFailed: 'Не вдалося завантажити дані.',
+    ours: 'наших рядків перекладу', words: 'слів перекладено', langsWithOurs: 'мов перекладаємо', mods: 'модів у базі',
+    keys: 'рядків у модах', modsOf: 'з них прочитано повністю: {count}',
+    note: 'Готовність рахується від рядків, де в автора мода є текст мовою {base}: з неї ми перекладаємо. Переклад автора завжди в пріоритеті — ми перекладаємо лише те, чого в автора немає.',
+    tabLanguages: 'Мови', tabMods: 'Моди × мови',
+    groupWorking: 'У роботі', groupAlmost: 'Майже готово', groupDone: 'Готово', groupEmpty: 'Не почато', groupBase: 'Мова оригіналу',
+    left: 'залишилося {count}', author: 'переклав автор', oursShort: 'переклали ми', rest: 'залишилося',
+    langWords: 'наших слів', modsComplete: 'модів готово', readyFrom: 'готово з {base}', readyAll: 'готово від усіх рядків',
+    baseHint: '{base} — мова оригіналу, з неї перекладаємо.',
+    tabWork: 'З роботою {count}', tabDone: 'Готові {count}', tabAll: 'Усі {count}',
+    search: 'Знайти мод за назвою або id', sortWork: 'більше роботи', sortReady: 'менше готово', sortTitle: 'за назвою', sortKeys: 'більше рядків',
+    colMod: 'Мод', colReady: 'готово', colLeft: 'залишилося', colKeys: 'рядків',
+    more: 'Показати ще', shown: 'Показано {shown} з {total}', nothing: 'Нічого не знайшлося.',
+    noWork: '{language}: усе перекладено — роботи немає.',
+    matrixHint: 'Готовність кожного мода кожною мовою. * — мова оригіналу (від усіх рядків мода). Прочерк — у мода немає рядків, які потрібно перекладати.',
+    footer: 'Тут лише числа про стан перекладу, без самих текстів.',
+    wordsNever: 'ще не пораховано',
+  },
+  de: {
+    title: 'Übersetzung der {game}-Mods', subtitle: 'Statistik',
+    updated: 'Aktualisiert {date}', loading: 'Wird geladen…', loadFailed: 'Die Daten konnten nicht geladen werden.',
+    ours: 'von uns übersetzte Zeilen', words: 'übersetzte Wörter', langsWithOurs: 'Sprachen in Arbeit', mods: 'Mods in der Datenbank',
+    keys: 'Zeilen in den Mods', modsOf: 'davon vollständig gelesen: {count}',
+    note: 'Der Fortschritt zählt die Zeilen, in denen der Mod-Autor {base}-Text hat: daraus übersetzen wir. Die eigene Übersetzung des Autors hat immer Vorrang — wir übersetzen nur, was der Autor nicht hat.',
+    tabLanguages: 'Sprachen', tabMods: 'Mods × Sprachen',
+    groupWorking: 'In Arbeit', groupAlmost: 'Fast fertig', groupDone: 'Fertig', groupEmpty: 'Nicht begonnen', groupBase: 'Originalsprache',
+    left: '{count} offen', author: 'vom Autor', oursShort: 'von uns', rest: 'offen',
+    langWords: 'unsere Wörter', modsComplete: 'Mods fertig', readyFrom: 'fertig aus {base}', readyAll: 'fertig von allen Zeilen',
+    baseHint: '{base} ist die Originalsprache, aus der wir übersetzen.',
+    tabWork: 'Mit Arbeit {count}', tabDone: 'Fertig {count}', tabAll: 'Alle {count}',
+    search: 'Mod nach Titel oder ID suchen', sortWork: 'meiste Arbeit', sortReady: 'am wenigsten fertig', sortTitle: 'nach Titel', sortKeys: 'meiste Zeilen',
+    colMod: 'Mod', colReady: 'fertig', colLeft: 'offen', colKeys: 'Zeilen',
+    more: 'Mehr anzeigen', shown: '{shown} von {total} angezeigt', nothing: 'Nichts gefunden.',
+    noWork: '{language}: alles übersetzt — keine Arbeit mehr.',
+    matrixHint: 'Fortschritt jedes Mods in jeder Sprache. * ist die Originalsprache (von allen Zeilen des Mods). Ein Strich heißt: der Mod hat dort nichts zu übersetzen.',
+    footer: 'Hier stehen nur Zahlen zum Stand der Übersetzung, keine Texte.',
+    wordsNever: 'noch nicht gezählt',
+  },
+  fr: {
+    title: 'Traduction des mods {game}', subtitle: 'statistiques',
+    updated: 'Mis à jour {date}', loading: 'Chargement…', loadFailed: 'Impossible de charger les données.',
+    ours: 'lignes traduites par nous', words: 'mots traduits', langsWithOurs: 'langues traduites', mods: 'mods dans la base',
+    keys: 'lignes dans les mods', modsOf: 'dont entièrement lus : {count}',
+    note: "La progression compte les lignes où l'auteur du mod a un texte {base} : nous traduisons à partir de lui. La traduction de l'auteur passe toujours en premier — nous ne traduisons que ce qu'il n'a pas.",
+    tabLanguages: 'Langues', tabMods: 'Mods × langues',
+    groupWorking: 'En cours', groupAlmost: 'Presque fini', groupDone: 'Terminé', groupEmpty: 'Pas commencé', groupBase: "Langue d'origine",
+    left: '{count} restantes', author: "par l'auteur", oursShort: 'par nous', rest: 'restant',
+    langWords: 'nos mots', modsComplete: 'mods terminés', readyFrom: 'terminé depuis {base}', readyAll: 'terminé sur toutes les lignes',
+    baseHint: "{base} est la langue d'origine à partir de laquelle nous traduisons.",
+    tabWork: 'Avec travail {count}', tabDone: 'Terminés {count}', tabAll: 'Tous {count}',
+    search: 'Chercher un mod par titre ou id', sortWork: 'le plus de travail', sortReady: 'le moins terminé', sortTitle: 'par titre', sortKeys: 'le plus de lignes',
+    colMod: 'Mod', colReady: 'terminé', colLeft: 'restant', colKeys: 'lignes',
+    more: 'Afficher plus', shown: '{shown} affichés sur {total}', nothing: 'Aucun résultat.',
+    noWork: '{language} : tout est traduit — plus de travail.',
+    matrixHint: "Progression de chaque mod dans chaque langue. * est la langue d'origine (sur toutes les lignes du mod). Un tiret : le mod n'a rien à traduire dans cette langue.",
+    footer: "Ici, seulement des chiffres sur l'état de la traduction, sans les textes.",
+    wordsNever: 'pas encore compté',
+  },
+  pl: {
+    title: 'Tłumaczenie modów {game}', subtitle: 'statystyki',
+    updated: 'Zaktualizowano {date}', loading: 'Wczytywanie…', loadFailed: 'Nie udało się wczytać danych.',
+    ours: 'wierszy przetłumaczonych przez nas', words: 'przetłumaczonych słów', langsWithOurs: 'języków tłumaczymy', mods: 'modów w bazie',
+    keys: 'wierszy w modach', modsOf: 'w tym wczytanych w całości: {count}',
+    note: 'Postęp liczony jest od wierszy, w których autor moda ma tekst w {base}: z niego tłumaczymy. Tłumaczenie autora zawsze ma pierwszeństwo — tłumaczymy tylko to, czego autor nie ma.',
+    tabLanguages: 'Języki', tabMods: 'Mody × języki',
+    groupWorking: 'W trakcie', groupAlmost: 'Prawie gotowe', groupDone: 'Gotowe', groupEmpty: 'Nie rozpoczęto', groupBase: 'Język oryginału',
+    left: 'zostało {count}', author: 'przetłumaczył autor', oursShort: 'przetłumaczyliśmy my', rest: 'zostało',
+    langWords: 'naszych słów', modsComplete: 'modów gotowych', readyFrom: 'gotowe z {base}', readyAll: 'gotowe od wszystkich wierszy',
+    baseHint: '{base} — język oryginału, z niego tłumaczymy.',
+    tabWork: 'Z pracą {count}', tabDone: 'Gotowe {count}', tabAll: 'Wszystkie {count}',
+    search: 'Znajdź mod po tytule lub id', sortWork: 'najwięcej pracy', sortReady: 'najmniej gotowe', sortTitle: 'według tytułu', sortKeys: 'najwięcej wierszy',
+    colMod: 'Mod', colReady: 'gotowe', colLeft: 'zostało', colKeys: 'wierszy',
+    more: 'Pokaż więcej', shown: 'Pokazano {shown} z {total}', nothing: 'Nic nie znaleziono.',
+    noWork: '{language}: wszystko przetłumaczone — brak pracy.',
+    matrixHint: 'Postęp każdego moda w każdym języku. * — język oryginału (od wszystkich wierszy moda). Kreska — mod nie ma tam nic do tłumaczenia.',
+    footer: 'Tylko liczby o stanie tłumaczenia, bez samych tekstów.',
+    wordsNever: 'jeszcze nie policzono',
+  },
+  tr: {
+    title: '{game} mod çevirisi', subtitle: 'istatistikler',
+    updated: 'Güncellendi {date}', loading: 'Yükleniyor…', loadFailed: 'Veriler yüklenemedi.',
+    ours: 'bizim çevirdiğimiz satır', words: 'çevrilen kelime', langsWithOurs: 'çevirdiğimiz dil', mods: 'veritabanındaki mod',
+    keys: 'modlardaki satır', modsOf: 'tamamen okunan: {count}',
+    note: 'İlerleme, mod yazarının {base} metni olan satırlardan hesaplanır: ondan çeviriyoruz. Yazarın kendi çevirisi her zaman önceliklidir — yalnızca yazarda olmayanı çeviriyoruz.',
+    tabLanguages: 'Diller', tabMods: 'Modlar × diller',
+    groupWorking: 'Devam ediyor', groupAlmost: 'Neredeyse bitti', groupDone: 'Bitti', groupEmpty: 'Başlanmadı', groupBase: 'Orijinal dil',
+    left: '{count} kaldı', author: 'yazar çevirdi', oursShort: 'biz çevirdik', rest: 'kalan',
+    langWords: 'bizim kelime', modsComplete: 'biten mod', readyFrom: '{base} kaynağından bitti', readyAll: 'tüm satırlardan bitti',
+    baseHint: '{base} orijinal dil, ondan çeviriyoruz.',
+    tabWork: 'İşi olanlar {count}', tabDone: 'Bitenler {count}', tabAll: 'Tümü {count}',
+    search: 'Modu başlığa veya id’ye göre ara', sortWork: 'en çok iş', sortReady: 'en az biten', sortTitle: 'başlığa göre', sortKeys: 'en çok satır',
+    colMod: 'Mod', colReady: 'bitti', colLeft: 'kalan', colKeys: 'satır',
+    more: 'Daha fazla göster', shown: '{total} içinden {shown} gösteriliyor', nothing: 'Hiçbir şey bulunamadı.',
+    noWork: '{language}: her şey çevrildi — iş kalmadı.',
+    matrixHint: 'Her modun her dildeki ilerlemesi. * orijinal dildir (modun tüm satırlarından). Tire: modun o dilde çevrilecek bir şeyi yok.',
+    footer: 'Burada yalnızca çeviri durumuna dair sayılar var, metinlerin kendisi yok.',
+    wordsNever: 'henüz sayılmadı',
+  },
+  it: {
+    title: 'Traduzione delle mod di {game}', subtitle: 'statistiche',
+    updated: 'Aggiornato {date}', loading: 'Caricamento…', loadFailed: 'Impossibile caricare i dati.',
+    ours: 'righe tradotte da noi', words: 'parole tradotte', langsWithOurs: 'lingue tradotte', mods: 'mod nel database',
+    keys: 'righe nelle mod', modsOf: 'lette completamente: {count}',
+    note: "L'avanzamento conta le righe in cui l'autore della mod ha un testo {base}: traduciamo da quello. La traduzione dell'autore ha sempre la precedenza — traduciamo solo ciò che l'autore non ha.",
+    tabLanguages: 'Lingue', tabMods: 'Mod × lingue',
+    groupWorking: 'In corso', groupAlmost: 'Quasi finito', groupDone: 'Finito', groupEmpty: 'Non iniziato', groupBase: 'Lingua originale',
+    left: 'restano {count}', author: "dall'autore", oursShort: 'da noi', rest: 'restano',
+    langWords: 'nostre parole', modsComplete: 'mod finite', readyFrom: 'finito da {base}', readyAll: 'finito su tutte le righe',
+    baseHint: '{base} è la lingua originale da cui traduciamo.',
+    tabWork: 'Con lavoro {count}', tabDone: 'Finite {count}', tabAll: 'Tutte {count}',
+    search: 'Cerca una mod per titolo o id', sortWork: 'più lavoro', sortReady: 'meno finite', sortTitle: 'per titolo', sortKeys: 'più righe',
+    colMod: 'Mod', colReady: 'finito', colLeft: 'restano', colKeys: 'righe',
+    more: 'Mostra altro', shown: 'Mostrate {shown} su {total}', nothing: 'Nessun risultato.',
+    noWork: '{language}: tutto tradotto — niente lavoro.',
+    matrixHint: "Avanzamento di ogni mod in ogni lingua. * è la lingua originale (su tutte le righe della mod). Un trattino: la mod non ha niente da tradurre in quella lingua.",
+    footer: 'Qui ci sono solo numeri sullo stato della traduzione, senza i testi.',
+    wordsNever: 'non ancora contate',
+  },
+  'zh-Hans': {
+    title: '{game} 模组翻译', subtitle: '统计',
+    updated: '更新于 {date}', loading: '加载中…', loadFailed: '无法加载数据。',
+    ours: '我们翻译的字符串', words: '已翻译词数', langsWithOurs: '已翻译的语言', mods: '数据库中的模组',
+    keys: '模组中的字符串', modsOf: '完整读取：{count}',
+    note: '进度按模组作者有 {base} 文本的字符串计算：我们从它翻译。作者的翻译始终优先 —— 我们只翻译作者没有提供的内容。',
+    tabLanguages: '语言', tabMods: '模组 × 语言',
+    groupWorking: '进行中', groupAlmost: '即将完成', groupDone: '已完成', groupEmpty: '未开始', groupBase: '原文语言',
+    left: '剩余 {count}', author: '作者翻译', oursShort: '我们翻译', rest: '剩余',
+    langWords: '我们的词数', modsComplete: '已完成模组', readyFrom: '从 {base} 的完成度', readyAll: '全部字符串的完成度',
+    baseHint: '{base} 是我们翻译所依据的原文语言。',
+    tabWork: '有待翻译 {count}', tabDone: '已完成 {count}', tabAll: '全部 {count}',
+    search: '按标题或 id 查找模组', sortWork: '待翻译最多', sortReady: '完成度最低', sortTitle: '按标题', sortKeys: '字符串最多',
+    colMod: '模组', colReady: '完成度', colLeft: '剩余', colKeys: '字符串',
+    more: '显示更多', shown: '显示 {shown} / {total}', nothing: '未找到。',
+    noWork: '{language}：已全部翻译 —— 没有待翻译内容。',
+    matrixHint: '每个模组在每种语言中的进度。* 表示原文语言（按模组全部字符串计算）。短横线：该模组在这种语言中没有需要翻译的内容。',
+    footer: '这里只有翻译进度的数字，不含文本。',
+    wordsNever: '尚未统计',
+  },
+  'zh-Hant': {
+    title: '{game} 模組翻譯', subtitle: '統計',
+    updated: '更新於 {date}', loading: '載入中…', loadFailed: '無法載入資料。',
+    ours: '我們翻譯的字串', words: '已翻譯詞數', langsWithOurs: '已翻譯的語言', mods: '資料庫中的模組',
+    keys: '模組中的字串', modsOf: '完整讀取：{count}',
+    note: '進度按模組作者有 {base} 文字的字串計算：我們從它翻譯。作者的翻譯始終優先 —— 我們只翻譯作者沒有提供的內容。',
+    tabLanguages: '語言', tabMods: '模組 × 語言',
+    groupWorking: '進行中', groupAlmost: '即將完成', groupDone: '已完成', groupEmpty: '未開始', groupBase: '原文語言',
+    left: '剩餘 {count}', author: '作者翻譯', oursShort: '我們翻譯', rest: '剩餘',
+    langWords: '我們的詞數', modsComplete: '已完成模組', readyFrom: '從 {base} 的完成度', readyAll: '全部字串的完成度',
+    baseHint: '{base} 是我們翻譯所依據的原文語言。',
+    tabWork: '有待翻譯 {count}', tabDone: '已完成 {count}', tabAll: '全部 {count}',
+    search: '按標題或 id 尋找模組', sortWork: '待翻譯最多', sortReady: '完成度最低', sortTitle: '按標題', sortKeys: '字串最多',
+    colMod: '模組', colReady: '完成度', colLeft: '剩餘', colKeys: '字串',
+    more: '顯示更多', shown: '顯示 {shown} / {total}', nothing: '未找到。',
+    noWork: '{language}：已全部翻譯 —— 沒有待翻譯內容。',
+    matrixHint: '每個模組在每種語言中的進度。* 表示原文語言（按模組全部字串計算）。短橫線：該模組在這種語言中沒有需要翻譯的內容。',
+    footer: '這裡只有翻譯進度的數字，不含文字。',
+    wordsNever: '尚未統計',
+  },
+  'pt-BR': {
+    title: 'Tradução dos mods de {game}', subtitle: 'estatísticas',
+    updated: 'Atualizado {date}', loading: 'Carregando…', loadFailed: 'Não foi possível carregar os dados.',
+    ours: 'linhas traduzidas por nós', words: 'palavras traduzidas', langsWithOurs: 'idiomas traduzidos', mods: 'mods na base',
+    keys: 'linhas nos mods', modsOf: 'lidos por completo: {count}',
+    note: 'O progresso conta as linhas em que o autor do mod tem texto em {base}: traduzimos a partir dele. A tradução do autor sempre tem prioridade — traduzimos só o que o autor não tem.',
+    tabLanguages: 'Idiomas', tabMods: 'Mods × idiomas',
+    groupWorking: 'Em andamento', groupAlmost: 'Quase pronto', groupDone: 'Pronto', groupEmpty: 'Não iniciado', groupBase: 'Idioma original',
+    left: 'faltam {count}', author: 'do autor', oursShort: 'nossas', rest: 'faltam',
+    langWords: 'nossas palavras', modsComplete: 'mods prontos', readyFrom: 'pronto a partir de {base}', readyAll: 'pronto de todas as linhas',
+    baseHint: '{base} é o idioma original, de onde traduzimos.',
+    tabWork: 'Com trabalho {count}', tabDone: 'Prontos {count}', tabAll: 'Todos {count}',
+    search: 'Encontrar um mod por título ou id', sortWork: 'mais trabalho', sortReady: 'menos prontos', sortTitle: 'por título', sortKeys: 'mais linhas',
+    colMod: 'Mod', colReady: 'pronto', colLeft: 'faltam', colKeys: 'linhas',
+    more: 'Mostrar mais', shown: 'Mostrando {shown} de {total}', nothing: 'Nada encontrado.',
+    noWork: '{language}: tudo traduzido — sem trabalho.',
+    matrixHint: 'O progresso de cada mod em cada idioma. * é o idioma original (de todas as linhas do mod). Um traço: o mod não tem nada para traduzir nesse idioma.',
+    footer: 'Aqui há só números sobre o andamento da tradução, sem os textos.',
+    wordsNever: 'ainda não contadas',
+  },
+  'pt-PT': {
+    title: 'Tradução dos mods de {game}', subtitle: 'estatísticas',
+    updated: 'Atualizado {date}', loading: 'A carregar…', loadFailed: 'Não foi possível carregar os dados.',
+    ours: 'linhas traduzidas por nós', words: 'palavras traduzidas', langsWithOurs: 'idiomas traduzidos', mods: 'mods na base',
+    keys: 'linhas nos mods', modsOf: 'lidos por completo: {count}',
+    note: 'O progresso conta as linhas em que o autor do mod tem texto em {base}: traduzimos a partir dele. A tradução do autor tem sempre prioridade — traduzimos apenas o que o autor não tem.',
+    tabLanguages: 'Idiomas', tabMods: 'Mods × idiomas',
+    groupWorking: 'Em curso', groupAlmost: 'Quase pronto', groupDone: 'Pronto', groupEmpty: 'Não iniciado', groupBase: 'Idioma original',
+    left: 'faltam {count}', author: 'do autor', oursShort: 'nossas', rest: 'faltam',
+    langWords: 'as nossas palavras', modsComplete: 'mods prontos', readyFrom: 'pronto a partir de {base}', readyAll: 'pronto de todas as linhas',
+    baseHint: '{base} é o idioma original, a partir do qual traduzimos.',
+    tabWork: 'Com trabalho {count}', tabDone: 'Prontos {count}', tabAll: 'Todos {count}',
+    search: 'Encontrar um mod por título ou id', sortWork: 'mais trabalho', sortReady: 'menos prontos', sortTitle: 'por título', sortKeys: 'mais linhas',
+    colMod: 'Mod', colReady: 'pronto', colLeft: 'faltam', colKeys: 'linhas',
+    more: 'Mostrar mais', shown: 'A mostrar {shown} de {total}', nothing: 'Nada encontrado.',
+    noWork: '{language}: tudo traduzido — sem trabalho.',
+    matrixHint: 'O progresso de cada mod em cada idioma. * é o idioma original (de todas as linhas do mod). Um traço: o mod não tem nada para traduzir nesse idioma.',
+    footer: 'Aqui há apenas números sobre o andamento da tradução, sem os textos.',
+    wordsNever: 'ainda não contadas',
+  },
+  es: {
+    title: 'Traducción de mods de {game}', subtitle: 'estadísticas',
+    updated: 'Actualizado {date}', loading: 'Cargando…', loadFailed: 'No se pudieron cargar los datos.',
+    ours: 'cadenas traducidas por nosotros', words: 'palabras traducidas', langsWithOurs: 'idiomas traducidos', mods: 'mods en la base',
+    keys: 'cadenas en los mods', modsOf: 'leídos por completo: {count}',
+    note: 'El progreso cuenta las cadenas en las que el autor del mod tiene texto en {base}: traducimos desde él. La traducción del propio autor siempre va primero: solo traducimos lo que el autor no tiene.',
+    tabLanguages: 'Idiomas', tabMods: 'Mods × idiomas',
+    groupWorking: 'En curso', groupAlmost: 'Casi listo', groupDone: 'Listo', groupEmpty: 'Sin empezar', groupBase: 'Idioma original',
+    left: 'faltan {count}', author: 'del autor', oursShort: 'nuestras', rest: 'faltan',
+    langWords: 'nuestras palabras', modsComplete: 'mods listos', readyFrom: 'listo desde {base}', readyAll: 'listo de todas las cadenas',
+    baseHint: '{base} es el idioma original desde el que traducimos.',
+    tabWork: 'Con trabajo {count}', tabDone: 'Listos {count}', tabAll: 'Todos {count}',
+    search: 'Buscar un mod por título o id', sortWork: 'más trabajo', sortReady: 'menos listos', sortTitle: 'por título', sortKeys: 'más cadenas',
+    colMod: 'Mod', colReady: 'listo', colLeft: 'faltan', colKeys: 'cadenas',
+    more: 'Mostrar más', shown: 'Mostrando {shown} de {total}', nothing: 'No se encontró nada.',
+    noWork: 'Todo está traducido al {language}: no queda trabajo.',
+    matrixHint: 'El progreso de cada mod en cada idioma. * es el idioma original (de todas las cadenas del mod). Un guion significa que el mod no tiene nada que traducir ahí.',
+    footer: 'Aquí solo hay números sobre el estado de la traducción, sin textos.',
+    wordsNever: 'aún sin contar',
+  },
+  ja: {
+    title: '{game} MOD の翻訳', subtitle: '統計',
+    updated: '{date} 更新', loading: '読み込み中…', loadFailed: 'データを読み込めませんでした。',
+    ours: '私たちが翻訳した文字列', words: '翻訳した単語', langsWithOurs: '翻訳している言語', mods: 'データベースの MOD',
+    keys: 'MOD 内の文字列', modsOf: '完全に読み込み: {count}',
+    note: '進捗は、MOD 作者に {base} のテキストがある文字列で数えます。これを元に翻訳します。作者自身の翻訳が常に優先で、私たちは作者にないものだけを翻訳します。',
+    tabLanguages: '言語', tabMods: 'MOD × 言語',
+    groupWorking: '作業中', groupAlmost: 'ほぼ完了', groupDone: '完了', groupEmpty: '未着手', groupBase: '原文の言語',
+    left: '残り {count}', author: '作者', oursShort: '私たち', rest: '残り',
+    langWords: '私たちの単語', modsComplete: '完了した MOD', readyFrom: '{base} からの完了', readyAll: '全文字列のうち完了',
+    baseHint: '{base} は翻訳元の原文の言語です。',
+    tabWork: '作業あり {count}', tabDone: '完了 {count}', tabAll: 'すべて {count}',
+    search: 'タイトルまたは ID で MOD を検索', sortWork: '作業が多い順', sortReady: '完了が少ない順', sortTitle: 'タイトル順', sortKeys: '文字列が多い順',
+    colMod: 'MOD', colReady: '完了', colLeft: '残り', colKeys: '文字列',
+    more: 'さらに表示', shown: '{shown} / {total} を表示', nothing: '見つかりません。',
+    noWork: '{language} への翻訳はすべて完了しています。',
+    matrixHint: '各 MOD の言語ごとの進捗。* は原文の言語（MOD の全文字列で計算）。ダッシュはその言語で翻訳するものがないことを示します。',
+    footer: 'ここにあるのは翻訳状況の数字だけで、テキストは含みません。',
+    wordsNever: '未集計',
+  },
+  ko: {
+    title: '{game} 모드 번역', subtitle: '통계',
+    updated: '{date} 업데이트', loading: '불러오는 중…', loadFailed: '데이터를 불러오지 못했습니다.',
+    ours: '우리가 번역한 문자열', words: '번역한 단어', langsWithOurs: '번역하는 언어', mods: '데이터베이스의 모드',
+    keys: '모드의 문자열', modsOf: '완전히 읽음: {count}',
+    note: '진행률은 모드 제작자에게 {base} 텍스트가 있는 문자열로 셉니다. 이것을 바탕으로 번역합니다. 제작자 자신의 번역이 항상 우선이며, 우리는 제작자에게 없는 것만 번역합니다.',
+    tabLanguages: '언어', tabMods: '모드 × 언어',
+    groupWorking: '진행 중', groupAlmost: '거의 완료', groupDone: '완료', groupEmpty: '시작 안 함', groupBase: '원문 언어',
+    left: '{count} 남음', author: '제작자', oursShort: '우리', rest: '남음',
+    langWords: '우리의 단어', modsComplete: '완료한 모드', readyFrom: '{base} 기준 완료', readyAll: '전체 문자열 기준 완료',
+    baseHint: '{base}는 번역의 바탕이 되는 원문 언어입니다.',
+    tabWork: '작업 있음 {count}', tabDone: '완료 {count}', tabAll: '전체 {count}',
+    search: '제목 또는 ID로 모드 찾기', sortWork: '작업이 많은 순', sortReady: '완료가 적은 순', sortTitle: '제목순', sortKeys: '문자열이 많은 순',
+    colMod: '모드', colReady: '완료', colLeft: '남음', colKeys: '문자열',
+    more: '더 보기', shown: '{shown} / {total} 표시', nothing: '찾을 수 없습니다.',
+    noWork: '{language} 번역이 모두 끝났습니다. 남은 작업이 없습니다.',
+    matrixHint: '언어별 각 모드의 진행률. *는 원문 언어(모드의 모든 문자열 기준). 대시는 그 언어로 번역할 것이 없다는 뜻입니다.',
+    footer: '여기에는 번역 상태에 관한 숫자만 있고 텍스트는 없습니다.',
+    wordsNever: '아직 집계 안 됨',
+  },
+  nl: {
+    title: 'Vertaling van mods voor {game}', subtitle: 'statistieken',
+    updated: 'Bijgewerkt {date}', loading: 'Laden…', loadFailed: 'Kon de gegevens niet laden.',
+    ours: 'teksten door ons vertaald', words: 'woorden vertaald', langsWithOurs: 'talen die we vertalen', mods: 'mods in de database',
+    keys: 'teksten in de mods', modsOf: 'volledig gelezen: {count}',
+    note: 'De voortgang telt de teksten waarbij de auteur van de mod {base}-tekst heeft: daaruit vertalen we. De eigen vertaling van de auteur gaat altijd voor — we vertalen alleen wat de auteur niet heeft.',
+    tabLanguages: 'Talen', tabMods: 'Mods × talen',
+    groupWorking: 'Bezig', groupAlmost: 'Bijna klaar', groupDone: 'Klaar', groupEmpty: 'Niet begonnen', groupBase: 'Oorspronkelijke taal',
+    left: 'nog {count}', author: 'door de auteur', oursShort: 'door ons', rest: 'over',
+    langWords: 'onze woorden', modsComplete: 'mods klaar', readyFrom: 'klaar uit {base}', readyAll: 'klaar van alle teksten',
+    baseHint: '{base} is de oorspronkelijke taal waaruit we vertalen.',
+    tabWork: 'Met werk {count}', tabDone: 'Klaar {count}', tabAll: 'Alle {count}',
+    search: 'Een mod zoeken op titel of id', sortWork: 'meeste werk', sortReady: 'minst klaar', sortTitle: 'op titel', sortKeys: 'meeste teksten',
+    colMod: 'Mod', colReady: 'klaar', colLeft: 'over', colKeys: 'teksten',
+    more: 'Meer tonen', shown: '{shown} van {total} getoond', nothing: 'Niets gevonden.',
+    noWork: 'Alles is vertaald naar het {language} — geen werk meer.',
+    matrixHint: 'De voortgang van elke mod in elke taal. * is de oorspronkelijke taal (van alle teksten van de mod). Een streepje betekent dat de mod daar niets te vertalen heeft.',
+    footer: 'Hier staan alleen cijfers over de stand van de vertaling, geen teksten.',
+    wordsNever: 'nog niet geteld',
+  },
+  cs: {
+    title: 'Překlad módů pro {game}', subtitle: 'statistiky',
+    updated: 'Aktualizováno {date}', loading: 'Načítání…', loadFailed: 'Data se nepodařilo načíst.',
+    ours: 'řetězců přeložených námi', words: 'přeložených slov', langsWithOurs: 'jazyků, do kterých překládáme', mods: 'módů v databázi',
+    keys: 'řetězců v módech', modsOf: 'plně načteno: {count}',
+    note: 'Postup se počítá z řetězců, kde má autor módu text v jazyce {base}: z něj překládáme. Autorův vlastní překlad má vždy přednost — překládáme jen to, co autor nemá.',
+    tabLanguages: 'Jazyky', tabMods: 'Módy × jazyky',
+    groupWorking: 'Rozpracováno', groupAlmost: 'Skoro hotovo', groupDone: 'Hotovo', groupEmpty: 'Nezačato', groupBase: 'Původní jazyk',
+    left: 'zbývá {count}', author: 'od autora', oursShort: 'od nás', rest: 'zbývá',
+    langWords: 'naše slova', modsComplete: 'hotových módů', readyFrom: 'hotovo z {base}', readyAll: 'hotovo ze všech řetězců',
+    baseHint: '{base} je původní jazyk, ze kterého překládáme.',
+    tabWork: 'S prací {count}', tabDone: 'Hotové {count}', tabAll: 'Vše {count}',
+    search: 'Najít mód podle názvu nebo id', sortWork: 'nejvíc práce', sortReady: 'nejméně hotové', sortTitle: 'podle názvu', sortKeys: 'nejvíc řetězců',
+    colMod: 'Mód', colReady: 'hotovo', colLeft: 'zbývá', colKeys: 'řetězce',
+    more: 'Zobrazit víc', shown: 'Zobrazeno {shown} z {total}', nothing: 'Nic nenalezeno.',
+    noWork: 'Do jazyka {language} je přeloženo vše — žádná práce nezbývá.',
+    matrixHint: 'Postup každého módu v každém jazyce. * je původní jazyk (ze všech řetězců módu). Pomlčka znamená, že mód tam nemá co překládat.',
+    footer: 'Jsou tu jen čísla o stavu překladu, žádné texty.',
+    wordsNever: 'zatím nespočteno',
+  },
+  da: {
+    title: 'Oversættelse af mods til {game}', subtitle: 'statistik',
+    updated: 'Opdateret {date}', loading: 'Indlæser…', loadFailed: 'Kunne ikke indlæse dataene.',
+    ours: 'tekster oversat af os', words: 'oversatte ord', langsWithOurs: 'sprog vi oversætter til', mods: 'mods i databasen',
+    keys: 'tekster i mods', modsOf: 'fuldt læst: {count}',
+    note: 'Fremdriften tæller de tekster, hvor mod-forfatteren har tekst på {base}: vi oversætter fra den. Forfatterens egen oversættelse kommer altid først — vi oversætter kun det, forfatteren ikke har.',
+    tabLanguages: 'Sprog', tabMods: 'Mods × sprog',
+    groupWorking: 'I gang', groupAlmost: 'Næsten færdig', groupDone: 'Færdig', groupEmpty: 'Ikke startet', groupBase: 'Originalsprog',
+    left: '{count} tilbage', author: 'af forfatteren', oursShort: 'af os', rest: 'tilbage',
+    langWords: 'vores ord', modsComplete: 'færdige mods', readyFrom: 'færdig fra {base}', readyAll: 'færdig af alle tekster',
+    baseHint: '{base} er originalsproget, vi oversætter fra.',
+    tabWork: 'Med arbejde {count}', tabDone: 'Færdige {count}', tabAll: 'Alle {count}',
+    search: 'Find en mod på titel eller id', sortWork: 'mest arbejde', sortReady: 'mindst færdige', sortTitle: 'efter titel', sortKeys: 'flest tekster',
+    colMod: 'Mod', colReady: 'færdig', colLeft: 'tilbage', colKeys: 'tekster',
+    more: 'Vis flere', shown: 'Viser {shown} af {total}', nothing: 'Intet fundet.',
+    noWork: 'Alt er oversat til {language} — intet arbejde tilbage.',
+    matrixHint: 'Fremdriften for hver mod på hvert sprog. * er originalsproget (af alle mod\'ens tekster). En streg betyder, at mod\'en intet har at oversætte dér.',
+    footer: 'Her er kun tal om oversættelsens tilstand, ingen tekster.',
+    wordsNever: 'ikke talt endnu',
+  },
+  fi: {
+    title: 'Pelin {game} modien käännös', subtitle: 'tilastot',
+    updated: 'Päivitetty {date}', loading: 'Ladataan…', loadFailed: 'Tietoja ei voitu ladata.',
+    ours: 'meidän kääntämäämme tekstiä', words: 'käännettyä sanaa', langsWithOurs: 'kieltä, joille käännämme', mods: 'modia tietokannassa',
+    keys: 'tekstiä modeissa', modsOf: 'luettu kokonaan: {count}',
+    note: 'Edistyminen lasketaan teksteistä, joissa modin tekijällä on teksti (kieli: {base}): käännämme siitä. Tekijän oma käännös on aina etusijalla — käännämme vain sen, mitä tekijällä ei ole.',
+    tabLanguages: 'Kielet', tabMods: 'Modit × kielet',
+    groupWorking: 'Työn alla', groupAlmost: 'Melkein valmis', groupDone: 'Valmis', groupEmpty: 'Ei aloitettu', groupBase: 'Alkuperäinen kieli',
+    left: '{count} jäljellä', author: 'tekijältä', oursShort: 'meiltä', rest: 'jäljellä',
+    langWords: 'meidän sanamme', modsComplete: 'valmista modia', readyFrom: 'valmis lähteestä {base}', readyAll: 'valmis kaikista teksteistä',
+    baseHint: '{base} on alkuperäinen kieli, josta käännämme.',
+    tabWork: 'Työtä jäljellä {count}', tabDone: 'Valmiit {count}', tabAll: 'Kaikki {count}',
+    search: 'Etsi modi nimellä tai id:llä', sortWork: 'eniten työtä', sortReady: 'vähiten valmis', sortTitle: 'nimen mukaan', sortKeys: 'eniten tekstejä',
+    colMod: 'Modi', colReady: 'valmis', colLeft: 'jäljellä', colKeys: 'tekstejä',
+    more: 'Näytä lisää', shown: 'Näytetään {shown} / {total}', nothing: 'Ei tuloksia.',
+    noWork: 'Kaikki on käännetty (kieli: {language}) — työtä ei ole jäljellä.',
+    matrixHint: 'Jokaisen modin edistyminen jokaisella kielellä. * on alkuperäinen kieli (modin kaikista teksteistä). Viiva tarkoittaa, ettei modissa ole siinä mitään käännettävää.',
+    footer: 'Täällä on vain lukuja käännöksen tilasta, ei tekstejä.',
+    wordsNever: 'ei vielä laskettu',
+  },
+  hu: {
+    title: '{game} modok fordítása', subtitle: 'statisztika',
+    updated: 'Frissítve: {date}', loading: 'Betöltés…', loadFailed: 'Nem sikerült betölteni az adatokat.',
+    ours: 'általunk fordított szöveg', words: 'lefordított szó', langsWithOurs: 'nyelv, amelyre fordítunk', mods: 'mod az adatbázisban',
+    keys: 'szöveg a modokban', modsOf: 'teljesen beolvasva: {count}',
+    note: 'A haladás azokat a szövegeket számolja, ahol a mod szerzőjének van szövege (nyelv: {base}): abból fordítunk. A szerző saját fordítása mindig elsőbbséget élvez — csak azt fordítjuk, ami a szerzőnek nincs meg.',
+    tabLanguages: 'Nyelvek', tabMods: 'Modok × nyelvek',
+    groupWorking: 'Folyamatban', groupAlmost: 'Majdnem kész', groupDone: 'Kész', groupEmpty: 'Nincs elkezdve', groupBase: 'Eredeti nyelv',
+    left: 'hátra: {count}', author: 'a szerzőtől', oursShort: 'tőlünk', rest: 'hátra',
+    langWords: 'saját szavaink', modsComplete: 'kész mod', readyFrom: 'kész ({base} alapján)', readyAll: 'kész az összes szövegből',
+    baseHint: '{base} az eredeti nyelv, amelyből fordítunk.',
+    tabWork: 'Van munka {count}', tabDone: 'Kész {count}', tabAll: 'Mind {count}',
+    search: 'Mod keresése cím vagy azonosító alapján', sortWork: 'legtöbb munka', sortReady: 'legkevésbé kész', sortTitle: 'cím szerint', sortKeys: 'legtöbb szöveg',
+    colMod: 'Mod', colReady: 'kész', colLeft: 'hátra', colKeys: 'szöveg',
+    more: 'Több megjelenítése', shown: '{shown} / {total} megjelenítve', nothing: 'Nincs találat.',
+    noWork: 'Minden le van fordítva (nyelv: {language}) — nem maradt munka.',
+    matrixHint: 'Minden mod haladása minden nyelven. A * az eredeti nyelv (a mod összes szövegéből). A kötőjel azt jelenti, hogy ott a modban nincs mit fordítani.',
+    footer: 'Itt csak számok vannak a fordítás állapotáról, szövegek nincsenek.',
+    wordsNever: 'még nincs számolva',
+  },
+  id: {
+    title: 'Terjemahan mod {game}', subtitle: 'statistik',
+    updated: 'Diperbarui {date}', loading: 'Memuat…', loadFailed: 'Gagal memuat data.',
+    ours: 'teks yang kami terjemahkan', words: 'kata diterjemahkan', langsWithOurs: 'bahasa yang kami terjemahkan', mods: 'mod di basis data',
+    keys: 'teks di mod', modsOf: 'dibaca penuh: {count}',
+    note: 'Kemajuan dihitung dari teks yang punya teks {base} dari pembuat mod: kami menerjemahkan dari sana. Terjemahan pembuat sendiri selalu didahulukan — kami hanya menerjemahkan yang belum dimiliki pembuat.',
+    tabLanguages: 'Bahasa', tabMods: 'Mod × bahasa',
+    groupWorking: 'Sedang dikerjakan', groupAlmost: 'Hampir selesai', groupDone: 'Selesai', groupEmpty: 'Belum dimulai', groupBase: 'Bahasa asli',
+    left: 'sisa {count}', author: 'oleh pembuat', oursShort: 'oleh kami', rest: 'sisa',
+    langWords: 'kata kami', modsComplete: 'mod selesai', readyFrom: 'selesai dari {base}', readyAll: 'selesai dari semua teks',
+    baseHint: '{base} adalah bahasa asli yang kami terjemahkan.',
+    tabWork: 'Ada pekerjaan {count}', tabDone: 'Selesai {count}', tabAll: 'Semua {count}',
+    search: 'Cari mod berdasarkan judul atau id', sortWork: 'pekerjaan terbanyak', sortReady: 'paling sedikit selesai', sortTitle: 'menurut judul', sortKeys: 'teks terbanyak',
+    colMod: 'Mod', colReady: 'selesai', colLeft: 'sisa', colKeys: 'teks',
+    more: 'Tampilkan lagi', shown: 'Menampilkan {shown} dari {total}', nothing: 'Tidak ditemukan.',
+    noWork: 'Semuanya sudah diterjemahkan ke {language} — tidak ada pekerjaan tersisa.',
+    matrixHint: 'Kemajuan setiap mod di setiap bahasa. * adalah bahasa asli (dari semua teks mod). Tanda pisah berarti mod itu tidak punya apa pun untuk diterjemahkan di sana.',
+    footer: 'Di sini hanya ada angka tentang keadaan terjemahan, tanpa teks.',
+    wordsNever: 'belum dihitung',
+  },
+  nb: {
+    title: 'Oversettelse av modder til {game}', subtitle: 'statistikk',
+    updated: 'Oppdatert {date}', loading: 'Laster…', loadFailed: 'Kunne ikke laste dataene.',
+    ours: 'tekster oversatt av oss', words: 'oversatte ord', langsWithOurs: 'språk vi oversetter til', mods: 'modder i databasen',
+    keys: 'tekster i moddene', modsOf: 'fullt lest: {count}',
+    note: 'Fremdriften teller tekstene der moddforfatteren har tekst på {base}: vi oversetter fra den. Forfatterens egen oversettelse går alltid først — vi oversetter bare det forfatteren ikke har.',
+    tabLanguages: 'Språk', tabMods: 'Modder × språk',
+    groupWorking: 'Pågår', groupAlmost: 'Nesten ferdig', groupDone: 'Ferdig', groupEmpty: 'Ikke startet', groupBase: 'Originalspråk',
+    left: '{count} igjen', author: 'av forfatteren', oursShort: 'av oss', rest: 'igjen',
+    langWords: 'våre ord', modsComplete: 'ferdige modder', readyFrom: 'ferdig fra {base}', readyAll: 'ferdig av alle tekster',
+    baseHint: '{base} er originalspråket vi oversetter fra.',
+    tabWork: 'Med arbeid {count}', tabDone: 'Ferdige {count}', tabAll: 'Alle {count}',
+    search: 'Finn en modd på tittel eller id', sortWork: 'mest arbeid', sortReady: 'minst ferdige', sortTitle: 'etter tittel', sortKeys: 'flest tekster',
+    colMod: 'Modd', colReady: 'ferdig', colLeft: 'igjen', colKeys: 'tekster',
+    more: 'Vis flere', shown: 'Viser {shown} av {total}', nothing: 'Ingenting funnet.',
+    noWork: 'Alt er oversatt til {language} — ikke noe arbeid igjen.',
+    matrixHint: 'Fremdriften for hver modd på hvert språk. * er originalspråket (av alle moddens tekster). En strek betyr at modden ikke har noe å oversette der.',
+    footer: 'Her er det bare tall om oversettelsens tilstand, ingen tekster.',
+    wordsNever: 'ikke telt ennå',
+  },
+  ro: {
+    title: 'Traducerea modurilor pentru {game}', subtitle: 'statistici',
+    updated: 'Actualizat {date}', loading: 'Se încarcă…', loadFailed: 'Datele nu au putut fi încărcate.',
+    ours: 'texte traduse de noi', words: 'cuvinte traduse', langsWithOurs: 'limbi în care traducem', mods: 'moduri în baza de date',
+    keys: 'texte în moduri', modsOf: 'citite complet: {count}',
+    note: 'Progresul numără textele la care autorul modului are text în {base}: traducem din el. Traducerea autorului are mereu prioritate — traducem doar ce nu are autorul.',
+    tabLanguages: 'Limbi', tabMods: 'Moduri × limbi',
+    groupWorking: 'În lucru', groupAlmost: 'Aproape gata', groupDone: 'Gata', groupEmpty: 'Neînceput', groupBase: 'Limba originală',
+    left: 'rămase {count}', author: 'de la autor', oursShort: 'de la noi', rest: 'rămase',
+    langWords: 'cuvintele noastre', modsComplete: 'moduri gata', readyFrom: 'gata din {base}', readyAll: 'gata din toate textele',
+    baseHint: '{base} este limba originală din care traducem.',
+    tabWork: 'Cu lucru {count}', tabDone: 'Gata {count}', tabAll: 'Toate {count}',
+    search: 'Găsește un mod după titlu sau id', sortWork: 'cel mai mult de lucru', sortReady: 'cele mai puțin gata', sortTitle: 'după titlu', sortKeys: 'cele mai multe texte',
+    colMod: 'Mod', colReady: 'gata', colLeft: 'rămase', colKeys: 'texte',
+    more: 'Arată mai multe', shown: 'Se afișează {shown} din {total}', nothing: 'Nimic găsit.',
+    noWork: 'Totul e tradus în {language} — nu a mai rămas nimic de lucru.',
+    matrixHint: 'Progresul fiecărui mod în fiecare limbă. * este limba originală (din toate textele modului). O liniuță înseamnă că modul nu are nimic de tradus acolo.',
+    footer: 'Aici sunt doar cifre despre starea traducerii, fără texte.',
+    wordsNever: 'încă nenumărate',
+  },
+  th: {
+    title: 'การแปลม็อด {game}', subtitle: 'สถิติ',
+    updated: 'อัปเดต {date}', loading: 'กำลังโหลด…', loadFailed: 'โหลดข้อมูลไม่ได้',
+    ours: 'ข้อความที่เราแปล', words: 'คำที่แปลแล้ว', langsWithOurs: 'ภาษาที่เราแปล', mods: 'ม็อดในฐานข้อมูล',
+    keys: 'ข้อความในม็อด', modsOf: 'อ่านครบ: {count}',
+    note: 'ความคืบหน้านับจากข้อความที่ผู้สร้างม็อดมีข้อความ {base}: เราแปลจากข้อความนั้น คำแปลของผู้สร้างเองมาก่อนเสมอ — เราแปลเฉพาะสิ่งที่ผู้สร้างยังไม่มี',
+    tabLanguages: 'ภาษา', tabMods: 'ม็อด × ภาษา',
+    groupWorking: 'กำลังทำ', groupAlmost: 'เกือบเสร็จ', groupDone: 'เสร็จแล้ว', groupEmpty: 'ยังไม่เริ่ม', groupBase: 'ภาษาต้นฉบับ',
+    left: 'เหลือ {count}', author: 'โดยผู้สร้าง', oursShort: 'โดยเรา', rest: 'เหลือ',
+    langWords: 'คำของเรา', modsComplete: 'ม็อดที่เสร็จ', readyFrom: 'เสร็จจาก {base}', readyAll: 'เสร็จจากทุกข้อความ',
+    baseHint: '{base} คือภาษาต้นฉบับที่เราแปลจาก',
+    tabWork: 'มีงาน {count}', tabDone: 'เสร็จแล้ว {count}', tabAll: 'ทั้งหมด {count}',
+    search: 'ค้นหาม็อดด้วยชื่อหรือ id', sortWork: 'งานมากที่สุด', sortReady: 'เสร็จน้อยที่สุด', sortTitle: 'ตามชื่อ', sortKeys: 'ข้อความมากที่สุด',
+    colMod: 'ม็อด', colReady: 'เสร็จ', colLeft: 'เหลือ', colKeys: 'ข้อความ',
+    more: 'แสดงเพิ่ม', shown: 'แสดง {shown} จาก {total}', nothing: 'ไม่พบ',
+    noWork: 'แปลเป็น {language} ครบแล้ว — ไม่มีงานเหลือ',
+    matrixHint: 'ความคืบหน้าของแต่ละม็อดในแต่ละภาษา * คือภาษาต้นฉบับ (จากทุกข้อความของม็อด) ขีดหมายถึงม็อดนั้นไม่มีอะไรให้แปลในภาษานั้น',
+    footer: 'ที่นี่มีแต่ตัวเลขเกี่ยวกับสถานะการแปล ไม่มีข้อความ',
+    wordsNever: 'ยังไม่ได้นับ',
+  },
+  fil: {
+    title: 'Pagsasalin ng mga mod ng {game}', subtitle: 'estadistika',
+    updated: 'Na-update {date}', loading: 'Naglo-load…', loadFailed: 'Hindi ma-load ang datos.',
+    ours: 'tekstong isinalin namin', words: 'salitang naisalin', langsWithOurs: 'wikang isinasalin namin', mods: 'mod sa database',
+    keys: 'teksto sa mga mod', modsOf: 'buong nabasa: {count}',
+    note: 'Binibilang ng progreso ang mga tekstong may tekstong {base} ng may-akda ng mod: doon kami nagsasalin. Laging inuuna ang sariling salin ng may-akda — isinasalin lang namin ang wala pa sa may-akda.',
+    tabLanguages: 'Mga wika', tabMods: 'Mod × wika',
+    groupWorking: 'Ginagawa', groupAlmost: 'Halos tapos', groupDone: 'Tapos', groupEmpty: 'Hindi pa nasisimulan', groupBase: 'Orihinal na wika',
+    left: '{count} natitira', author: 'ng may-akda', oursShort: 'namin', rest: 'natitira',
+    langWords: 'aming salita', modsComplete: 'tapos na mod', readyFrom: 'tapos mula sa {base}', readyAll: 'tapos sa lahat ng teksto',
+    baseHint: 'Ang {base} ang orihinal na wikang pinagsasalinan namin.',
+    tabWork: 'May gawain {count}', tabDone: 'Tapos {count}', tabAll: 'Lahat {count}',
+    search: 'Maghanap ng mod ayon sa pamagat o id', sortWork: 'pinakamaraming gawain', sortReady: 'pinakakaunting tapos', sortTitle: 'ayon sa pamagat', sortKeys: 'pinakamaraming teksto',
+    colMod: 'Mod', colReady: 'tapos', colLeft: 'natitira', colKeys: 'teksto',
+    more: 'Magpakita pa', shown: 'Ipinapakita ang {shown} sa {total}', nothing: 'Walang nahanap.',
+    noWork: 'Naisalin na lahat sa {language} — wala nang gawain.',
+    matrixHint: 'Ang progreso ng bawat mod sa bawat wika. Ang * ay ang orihinal na wika (mula sa lahat ng teksto ng mod). Ang gitling ay nangangahulugang walang isasalin doon ang mod.',
+    footer: 'Mga numero lang tungkol sa kalagayan ng pagsasalin ang narito, walang teksto.',
+    wordsNever: 'hindi pa nabibilang',
+  },
+  ca: {
+    title: 'Traducció de mods de {game}', subtitle: 'estadístiques',
+    updated: 'Actualitzat {date}', loading: 'S\'està carregant…', loadFailed: 'No s\'han pogut carregar les dades.',
+    ours: 'cadenes traduïdes per nosaltres', words: 'paraules traduïdes', langsWithOurs: 'idiomes que traduïm', mods: 'mods a la base de dades',
+    keys: 'cadenes als mods', modsOf: 'llegits completament: {count}',
+    note: 'El progrés compta les cadenes en què l\'autor del mod té text en {base}: en traduïm a partir d\'aquest. La traducció de l\'autor sempre té prioritat: només traduïm el que l\'autor no té.',
+    tabLanguages: 'Idiomes', tabMods: 'Mods × idiomes',
+    groupWorking: 'En curs', groupAlmost: 'Gairebé enllestit', groupDone: 'Enllestit', groupEmpty: 'Sense començar', groupBase: 'Idioma original',
+    left: 'en falten {count}', author: 'de l\'autor', oursShort: 'nostres', rest: 'en falten',
+    langWords: 'paraules nostres', modsComplete: 'mods enllestits', readyFrom: 'enllestit des de {base}', readyAll: 'enllestit de totes les cadenes',
+    baseHint: '{base} és l\'idioma original des del qual traduïm.',
+    tabWork: 'Amb feina {count}', tabDone: 'Enllestits {count}', tabAll: 'Tots {count}',
+    search: 'Cerca un mod per títol o id', sortWork: 'més feina', sortReady: 'menys enllestits', sortTitle: 'per títol', sortKeys: 'més cadenes',
+    colMod: 'Mod', colReady: 'enllestit', colLeft: 'en falten', colKeys: 'cadenes',
+    more: 'Mostra\'n més', shown: 'Es mostren {shown} de {total}', nothing: 'No s\'ha trobat res.',
+    noWork: 'Tot està traduït al {language}: no queda feina.',
+    matrixHint: 'El progrés de cada mod en cada idioma. * és l\'idioma original (de totes les cadenes del mod). Un guió vol dir que el mod no hi té res per traduir.',
+    footer: 'Aquí només hi ha xifres sobre l\'estat de la traducció, sense textos.',
+    wordsNever: 'encara sense comptar',
+  },
+};
+
+/** Языки интерфейса страницы: название на самом языке (свой язык найдёт и тот, кто не читает текущий) и локаль Intl. */
+const UI_LANGUAGES = [
+  { code: 'ru', label: 'Русский', locale: 'ru-RU' },
+  { code: 'en', label: 'English', locale: 'en-US' },
+  { code: 'uk', label: 'Українська', locale: 'uk-UA' },
+  { code: 'de', label: 'Deutsch', locale: 'de-DE' },
+  { code: 'fr', label: 'Français', locale: 'fr-FR' },
+  { code: 'pl', label: 'Polski', locale: 'pl-PL' },
+  { code: 'tr', label: 'Türkçe', locale: 'tr-TR' },
+  { code: 'it', label: 'Italiano', locale: 'it-IT' },
+  { code: 'zh-Hans', label: '简体中文', locale: 'zh-CN' },
+  { code: 'zh-Hant', label: '繁體中文', locale: 'zh-TW' },
+  { code: 'pt-BR', label: 'Português (Brasil)', locale: 'pt-BR' },
+  { code: 'pt-PT', label: 'Português (Portugal)', locale: 'pt-PT' },
+  { code: 'es', label: 'Español', locale: 'es-ES' },
+  { code: 'ja', label: '日本語', locale: 'ja-JP' },
+  { code: 'ko', label: '한국어', locale: 'ko-KR' },
+  { code: 'nl', label: 'Nederlands', locale: 'nl-NL' },
+  { code: 'cs', label: 'Čeština', locale: 'cs-CZ' },
+  { code: 'da', label: 'Dansk', locale: 'da-DK' },
+  { code: 'fi', label: 'Suomi', locale: 'fi-FI' },
+  { code: 'hu', label: 'Magyar', locale: 'hu-HU' },
+  { code: 'id', label: 'Bahasa Indonesia', locale: 'id-ID' },
+  { code: 'nb', label: 'Norsk bokmål', locale: 'nb-NO' },
+  { code: 'ro', label: 'Română', locale: 'ro-RO' },
+  { code: 'th', label: 'ไทย', locale: 'th-TH' },
+  { code: 'fil', label: 'Filipino', locale: 'fil-PH' },
+  { code: 'ca', label: 'Català', locale: 'ca-ES' },
+];
+const isUiLanguage = (code) => UI_LANGUAGES.some((l) => l.code === code) && code in I18N;
+
+/** Коды языков игры (как папки PZ) → BCP 47 для Intl.DisplayNames. */
+const BCP47 = {
+  AR: 'es-AR', CA: 'ca', CH: 'zh-Hant', CN: 'zh-Hans', CS: 'cs', DA: 'da', DE: 'de', EN: 'en', ES: 'es', FI: 'fi',
+  FR: 'fr', HU: 'hu', ID: 'id', IT: 'it', JP: 'ja', KO: 'ko', NL: 'nl', NO: 'nb', PH: 'fil', PL: 'pl', PT: 'pt-PT',
+  PTBR: 'pt-BR', RO: 'ro', RU: 'ru', TH: 'th', TR: 'tr', UA: 'uk',
+};
+const ALMOST_DONE_SHARE = 0.01;
+const PAGE = { mods: 50, matrix: 100 };
+
+const state = {
+  lang: initialLang(), games: [], game: null, data: null, error: false,
+  tab: 'languages', language: null,
+  modsTab: 'work', modsSearch: '', modsSort: 'work', modsShown: PAGE.mods,
+  matrixSearch: '', matrixSort: 'title', matrixShown: PAGE.matrix,
+};
+
+function initialLang() {
+  try {
+    const saved = localStorage.getItem('pt.lang');
+    if (isUiLanguage(saved)) return saved;
+  } catch { /* без localStorage — по браузеру */ }
+  const known = UI_LANGUAGES.map((l) => l.code).filter(isUiLanguage);
+  return matchUiLanguage(navigator.languages || [navigator.language], known) ?? 'en';
+}
+
+/**
+ * Первый известный язык браузера — копия matchUiLanguage из @pt/core (language-match.ts), правила там; менять вместе.
+ * zh-TW / zh-HK / zh-MO / zh-Hant → zh-Hant, прочий zh → zh-Hans; pt-BR → pt-BR, прочий pt → pt-PT; иначе язык без
+ * региона; нет нужного варианта — соседний вариант того же языка.
+ */
+function matchUiLanguage(browserTags, known) {
+  const byLower = new Map(known.map((code) => [code.toLowerCase(), code]));
+  for (const raw of browserTags) {
+    const tag = String(raw ?? '').trim().toLowerCase();
+    if (!tag) continue;
+    const [rawBase, ...rest] = tag.split('-');
+    // Алиасы браузеров, как LANGUAGE_ALIASES в @pt/core: no/nn → nb, tl → fil, in → id
+    const base = ({ no: 'nb', nn: 'nb', tl: 'fil', in: 'id' })[rawBase] ?? rawBase;
+    const variant = base === 'zh'
+      ? (rest.includes('hant') ? 'zh-hant' : rest.includes('hans') ? 'zh-hans'
+        : rest.some((p) => ['tw', 'hk', 'mo'].includes(p)) ? 'zh-hant' : 'zh-hans')
+      : base === 'pt' ? (rest.includes('br') ? 'pt-br' : 'pt-pt') : base;
+    const found = byLower.get(tag) ?? byLower.get(variant)
+      ?? known.find((code) => code.toLowerCase().split('-')[0] === base);
+    if (found) return found;
+  }
+  return null;
+}
+
+function t(key, params) {
+  let text = I18N[state.lang]?.[key] ?? I18N.en[key] ?? key;
+  for (const [k, v] of Object.entries(params || {})) text = text.split('{' + k + '}').join(v);
+  return text;
+}
+const locale = () => UI_LANGUAGES.find((l) => l.code === state.lang)?.locale ?? 'en-US';
+const n = (v) => new Intl.NumberFormat(locale()).format(v);
+function pct(share) {
+  if (share === null || share === undefined || Number.isNaN(share)) return '—';
+  const p = share * 100;
+  return (share > 0 && share < 0.01 ? Math.round(p * 10) / 10 : Math.round(p)) + '%';
+}
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+let displayNames = null;
+function languageName(language) {
+  if (state.lang === 'en') return language.name;
+  try {
+    displayNames ??= new Intl.DisplayNames([locale()], { type: 'language' });
+    const name = displayNames.of(BCP47[language.code] || language.code);
+    return name ? name[0].toUpperCase() + name.slice(1) : language.name;
+  } catch {
+    return language.name;
+  }
+}
+
+// ---------- Данные ----------
+
+const ready = (a, o, m) => (a + o + m > 0 ? (a + o) / (a + o + m) : null);
+const langReady = (l) => (l.keys > 0 ? (l.author + l.ours) / l.keys : null);
+
+function groupOf(l) {
+  if (l.keys === 0 || l.missing === 0) return 'done';
+  if (l.author + l.ours === 0) return 'empty';
+  return l.missing <= l.keys * ALMOST_DONE_SHARE ? 'almost' : 'working';
+}
+
+function groups(data) {
+  const buckets = { working: [], almost: [], done: [], empty: [] };
+  for (const l of data.languages) if (l.code !== data.base) buckets[groupOf(l)].push(l);
+  const byMissing = (a, b) => b.missing - a.missing || a.code.localeCompare(b.code);
+  const byCode = (a, b) => a.code.localeCompare(b.code);
+  buckets.working.sort(byMissing); buckets.almost.sort(byMissing);
+  buckets.done.sort(byCode); buckets.empty.sort(byCode);
+  return buckets;
+}
+
+/** Моды языка: [{ item, a, o, m }] только с текстом на языке. */
+function modsOf(data, code) {
+  const i = data.languages.findIndex((l) => l.code === code);
+  const rows = [];
+  for (const item of data.items) {
+    const c = item.cells[i];
+    if (c && c[0] + c[1] + c[2] > 0) rows.push({ item, a: c[0], o: c[1], m: c[2] });
+  }
+  return rows;
+}
+
+function matchesSearch(item, query) {
+  if (!query) return true;
+  const q = query.trim().toLowerCase();
+  return String(item.id) === q || (item.title || '').toLowerCase().includes(q);
+}
+
+const title = (item) => item.title || '#' + item.id;
+const steamLink = (item) =>
+  `<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=${item.id}" target="_blank" rel="noopener" title="${esc(title(item))}">${esc(title(item))}</a>`;
+const bar = (a, o, total, cls = '') =>
+  `<div class="bar ${cls}"><i class="a" style="width:${total ? (a / total) * 100 : 0}%"></i><i class="o" style="width:${total ? (o / total) * 100 : 0}%"></i></div>`;
+
+// ---------- Отрисовка ----------
+
+function render() {
+  document.documentElement.lang = state.lang;
+  const langSelect = document.getElementById('ui-lang');
+  if (!langSelect.options.length)
+    langSelect.innerHTML = UI_LANGUAGES.map((l) => `<option value="${l.code}" lang="${l.code}">${esc(l.label)}</option>`).join('');
+  langSelect.value = state.lang;
+  const gameName = state.data?.game.name ?? state.games.find((g) => g.id === state.game)?.name ?? '';
+  document.title = t('title', { game: gameName }) + ' · ' + t('subtitle');
+  document.getElementById('brand').innerHTML = esc(t('title', { game: gameName })) + `<small>${esc(t('subtitle'))}</small>`;
+  document.getElementById('footer').textContent = t('footer');
+
+  const select = document.getElementById('game');
+  select.hidden = state.games.length < 2;
+  select.innerHTML = state.games.map((g) => `<option value="${esc(g.id)}"${g.id === state.game ? ' selected' : ''}>${esc(g.name)}</option>`).join('');
+
+  const app = document.getElementById('app');
+  if (state.error) { app.innerHTML = `<div class="loading">${esc(t('loadFailed'))}</div>`; return; }
+  if (!state.data) { app.innerHTML = `<div class="loading">${esc(t('loading'))}</div>`; return; }
+
+  const d = state.data;
+  // Итоги — как на странице статистики сайта (kpis в stats-page.ts): по всем языкам
+  const ours = d.languages.reduce((s, l) => s + l.ours, 0);
+  const langsWithOurs = d.languages.filter((l) => l.ours > 0).length;
+  const updated = new Intl.DateTimeFormat(locale(), { dateStyle: 'long', timeStyle: 'short' }).format(new Date(d.generatedAt));
+
+  app.innerHTML = `
+    <div class="totals">
+      <div class="tile"><b>${n(ours)}</b><span>${esc(t('ours'))}</span></div>
+      <div class="tile"><b>${d.words ? n(d.words.total) : '—'}</b><span>${esc(t('words'))}${d.words ? '' : ' · ' + esc(t('wordsNever'))}</span></div>
+      <div class="tile"><b>${n(langsWithOurs)}</b><span>${esc(t('langsWithOurs'))}</span></div>
+      <div class="tile"><b>${n(d.totals.items)}</b><span>${esc(t('mods'))}</span></div>
+      <div class="tile"><b>${n(d.totals.keys)}</b><span>${esc(t('keys'))}</span></div>
+    </div>
+    <p class="note">${esc(t('note', { base: d.base }))} <span class="faint">${esc(t('updated', { date: updated }))}</span></p>
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" data-tab="languages" aria-selected="${state.tab === 'languages'}">${esc(t('tabLanguages'))}</button>
+      <button type="button" role="tab" data-tab="mods" aria-selected="${state.tab === 'mods'}">${esc(t('tabMods'))}</button>
+    </nav>
+    <section id="tab-body">${state.tab === 'languages' ? renderLanguages(d) : renderMatrix(d)}</section>`;
+}
+
+function renderLanguages(d) {
+  const g = groups(d);
+  const all = [...g.working, ...g.almost, ...g.done, ...g.empty];
+  if (!state.language || !d.languages.some((l) => l.code === state.language)) state.language = all[0]?.code ?? d.base;
+  const base = d.languages.find((l) => l.code === d.base);
+
+  const row = (l) => {
+    const total = l.keys;
+    return `<button type="button" class="lang" data-language="${esc(l.code)}" aria-current="${l.code === state.language}">
+      <span class="code">${esc(l.code)}</span><span class="name">${esc(languageName(l))}</span><span class="pct">${pct(langReady(l))}</span>
+      ${bar(l.author, l.ours, total)}
+      ${l.missing > 0 ? `<span class="left">${esc(t('left', { count: n(l.missing) }))}</span>` : ''}
+    </button>`;
+  };
+  const section = (kind, key) => (g[kind].length ? `<div class="group-title">${esc(t(key))} · ${g[kind].length}</div>${g[kind].map(row).join('')}` : '');
+
+  return `<div class="cols">
+    <div class="panel">
+      ${section('working', 'groupWorking')}${section('almost', 'groupAlmost')}${section('done', 'groupDone')}${section('empty', 'groupEmpty')}
+      ${base ? `<div class="group-title">${esc(t('groupBase'))}</div>${row(base)}` : ''}
+      <div style="height:8px"></div>
+    </div>
+    <div class="panel detail">${renderLanguageDetail(d)}</div>
+  </div>`;
+}
+
+function renderLanguageDetail(d) {
+  const l = d.languages.find((x) => x.code === state.language);
+  if (!l) return '';
+  const isBase = l.code === d.base;
+  const rows = modsOf(d, l.code);
+  const work = rows.filter((r) => r.m > 0);
+  const done = rows.filter((r) => r.m === 0);
+  const tabRows = state.modsTab === 'work' ? work : state.modsTab === 'done' ? done : rows;
+  const filtered = tabRows.filter((r) => matchesSearch(r.item, state.modsSearch));
+  const sorters = {
+    work: (a, b) => b.m - a.m || title(a.item).localeCompare(title(b.item)),
+    ready: (a, b) => ready(a.a, a.o, a.m) - ready(b.a, b.o, b.m) || b.m - a.m,
+    title: (a, b) => title(a.item).localeCompare(title(b.item), locale()),
+  };
+  filtered.sort(sorters[state.modsSort] || sorters.work);
+  const shown = filtered.slice(0, state.modsShown);
+
+  const tab = (id, key, count) =>
+    `<button type="button" data-mods-tab="${id}" aria-pressed="${state.modsTab === id}">${esc(t(key, { count: n(count) }))}</button>`;
+  const option = (id, key) => `<option value="${id}"${state.modsSort === id ? ' selected' : ''}>${esc(t(key))}</option>`;
+
+  return `
+    <h2>${esc(l.code)} · ${esc(languageName(l))}</h2>
+    <div class="ready">${pct(langReady(l))} <span class="muted" style="font:400 14px var(--font)">${esc(isBase ? t('readyAll') : t('readyFrom', { base: d.base }))}</span></div>
+    ${bar(l.author, l.ours, l.keys, 'big')}
+    <div class="legend"><span><i style="background:var(--author)"></i>${esc(t('author'))}</span><span><i style="background:var(--ours)"></i>${esc(t('oursShort'))}</span><span><i style="background:var(--rest)"></i>${esc(t('rest'))}</span></div>
+    <div class="facts">
+      <div><b>${n(l.author)}</b><span>${esc(t('author'))}</span></div>
+      <div><b>${n(l.ours)}</b><span>${esc(t('oursShort'))}</span></div>
+      <div><b>${n(l.missing)}</b><span>${esc(t('rest'))}</span></div>
+      <div><b>${l.words === null || l.words === undefined ? '—' : n(l.words)}</b><span>${esc(t('langWords'))}</span></div>
+      <div><b>${n(l.itemsComplete)}</b><span>${esc(t('modsComplete'))}</span></div>
+    </div>
+    ${isBase ? `<p class="note">${esc(t('baseHint', { base: d.base }))}</p>` : ''}
+    <div class="tools">
+      <div class="seg" role="group">${tab('work', 'tabWork', work.length)}${tab('done', 'tabDone', done.length)}${tab('all', 'tabAll', rows.length)}</div>
+      <input type="search" id="mods-search" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}" value="${esc(state.modsSearch)}">
+      <select id="mods-sort" aria-label="sort">${option('work', 'sortWork')}${option('ready', 'sortReady')}${option('title', 'sortTitle')}</select>
+    </div>
+    ${shown.length === 0
+      ? `<div class="empty">${esc(state.modsSearch.trim() ? t('nothing') : state.modsTab === 'work' ? t('noWork', { language: l.code }) : t('nothing'))}</div>`
+      : `<table class="mods">
+          <thead><tr><th>${esc(t('colMod'))}</th><th></th><th class="r">${esc(t('colReady'))}</th><th class="r">${esc(t('colLeft'))}</th><th class="r">${esc(t('colKeys'))}</th></tr></thead>
+          <tbody>${shown.map((r) => `<tr>
+            <td class="t">${steamLink(r.item)}</td>
+            <td class="b">${bar(r.a, r.o, r.a + r.o + r.m)}</td>
+            <td class="r num">${pct(ready(r.a, r.o, r.m))}</td>
+            <td class="r num">${n(r.m)}</td>
+            <td class="r num">${n(r.a + r.o + r.m)}</td></tr>`).join('')}</tbody>
+        </table>
+        ${filtered.length > shown.length ? `<p class="note" style="text-align:center">${esc(t('shown', { shown: n(shown.length), total: n(filtered.length) }))}</p><button type="button" class="more" data-more="mods">${esc(t('more'))}</button>` : ''}`}`;
+}
+
+function renderMatrix(d) {
+  // Столбцы — языки, где есть хоть строка у автора или у нас: база первой, дальше по коду
+  const columns = d.languages
+    .map((l, i) => ({ l, i }))
+    .filter(({ l }) => l.author + l.ours > 0)
+    .sort((a, b) => (a.l.code === d.base ? -1 : b.l.code === d.base ? 1 : a.l.code.localeCompare(b.l.code)));
+  const items = d.items.filter((item) => matchesSearch(item, state.matrixSearch));
+  items.sort(state.matrixSort === 'keys'
+    ? (a, b) => b.keys - a.keys || title(a).localeCompare(title(b))
+    : (a, b) => title(a).localeCompare(title(b), locale()));
+  const shown = items.slice(0, state.matrixShown);
+
+  const cell = (c) => {
+    if (!c) return '<td class="c faint">—</td>';
+    const r = ready(c[0], c[1], c[2]);
+    if (r === null) return '<td class="c faint">—</td>';
+    // Чем ближе к 100 %, тем зеленее; 0 % без заливки
+    return `<td class="c" style="background:color-mix(in srgb, var(--ok) ${Math.round(r * 28)}%, transparent)" title="${n(c[0])} · ${n(c[1])} · ${n(c[2])}">${pct(r)}</td>`;
+  };
+  const option = (id, key) => `<option value="${id}"${state.matrixSort === id ? ' selected' : ''}>${esc(t(key))}</option>`;
+
+  return `
+    <p class="note">${esc(t('matrixHint'))}</p>
+    <div class="tools">
+      <input type="search" id="matrix-search" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}" value="${esc(state.matrixSearch)}">
+      <select id="matrix-sort" aria-label="sort">${option('title', 'sortTitle')}${option('keys', 'sortKeys')}</select>
+    </div>
+    ${shown.length === 0 ? `<div class="empty">${esc(t('nothing'))}</div>` : `
+    <div class="matrix-wrap"><table class="matrix">
+      <thead><tr><th>${esc(t('colMod'))}</th>${columns.map(({ l }) => `<th title="${esc(languageName(l))}">${esc(l.code)}${l.code === d.base ? '*' : ''}</th>`).join('')}</tr></thead>
+      <tbody>${shown.map((item) => `<tr><td>${steamLink(item)}</td>${columns.map(({ i }) => cell(item.cells[i])).join('')}</tr>`).join('')}</tbody>
+    </table></div>
+    ${items.length > shown.length ? `<p class="note" style="text-align:center">${esc(t('shown', { shown: n(shown.length), total: n(items.length) }))}</p><button type="button" class="more" data-more="matrix">${esc(t('more'))}</button>` : ''}`}`;
+}
+
+// ---------- События ----------
+
+/** Перерисовка с сохранением фокуса и курсора в поле поиска (innerHTML пересоздаёт поле). */
+function rerender() {
+  const active = document.activeElement;
+  const id = active && active.id;
+  const caret = active && 'selectionStart' in active ? active.selectionStart : null;
+  render();
+  saveUrl();
+  if (id) {
+    const el = document.getElementById(id);
+    if (el) { el.focus(); if (caret !== null && el.setSelectionRange) el.setSelectionRange(caret, caret); }
+  }
+}
+
+document.addEventListener('click', (e) => {
+  const target = e.target.closest('button');
+  if (!target) return;
+  if (target.dataset.tab) {
+    state.tab = target.dataset.tab;
+  } else if (target.dataset.language) {
+    state.language = target.dataset.language; state.modsShown = PAGE.mods;
+    if (window.matchMedia('(max-width: 820px)').matches) setTimeout(() => document.querySelector('.detail')?.scrollIntoView({ behavior: 'smooth' }));
+  } else if (target.dataset.modsTab) {
+    state.modsTab = target.dataset.modsTab; state.modsShown = PAGE.mods;
+  } else if (target.dataset.more === 'mods') {
+    state.modsShown += PAGE.mods;
+  } else if (target.dataset.more === 'matrix') {
+    state.matrixShown += PAGE.matrix;
+  } else return;
+  rerender();
+});
+
+document.addEventListener('input', (e) => {
+  if (e.target.id === 'mods-search') { state.modsSearch = e.target.value; state.modsShown = PAGE.mods; rerender(); }
+  if (e.target.id === 'matrix-search') { state.matrixSearch = e.target.value; state.matrixShown = PAGE.matrix; rerender(); }
+});
+
+document.addEventListener('change', (e) => {
+  if (e.target.id === 'mods-sort') { state.modsSort = e.target.value; rerender(); }
+  if (e.target.id === 'matrix-sort') { state.matrixSort = e.target.value; rerender(); }
+  if (e.target.id === 'game') { loadGame(e.target.value); }
+  if (e.target.id === 'ui-lang') {
+    state.lang = e.target.value; displayNames = null;
+    try { localStorage.setItem('pt.lang', state.lang); } catch { /* не запомнится */ }
+    rerender();
+  }
+});
+
+/** Игра, вкладка и язык — в адресе, чтобы ссылкой можно было поделиться. */
+function saveUrl() {
+  const p = new URLSearchParams();
+  if (state.game && state.games.length > 1) p.set('game', state.game);
+  if (state.tab !== 'languages') p.set('tab', state.tab);
+  if (state.language && state.tab === 'languages') p.set('language', state.language);
+  const query = p.toString();
+  history.replaceState(null, '', query ? '?' + query : location.pathname);
+}
+
+async function loadGame(id) {
+  state.game = id; state.data = null; state.error = false; render();
+  try {
+    const response = await fetch(`data/${encodeURIComponent(id)}.json`, { cache: 'no-cache' });
+    if (!response.ok) throw new Error(String(response.status));
+    state.data = await response.json();
+  } catch {
+    state.error = true;
+  }
+  rerender();
+}
+
+(async function start() {
+  const p = new URLSearchParams(location.search);
+  if (p.get('tab') === 'mods') state.tab = 'mods';
+  state.language = p.get('language');
+  render();
+  try {
+    const response = await fetch('data/games.json', { cache: 'no-cache' });
+    if (!response.ok) throw new Error(String(response.status));
+    state.games = await response.json();
+  } catch {
+    state.error = true; render(); return;
+  }
+  const wanted = p.get('game');
+  await loadGame(state.games.some((g) => g.id === wanted) ? wanted : state.games[0]?.id);
+})();
+</script>
+</body>
+</html>
