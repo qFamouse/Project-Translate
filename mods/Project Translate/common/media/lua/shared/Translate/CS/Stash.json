@@ -1,5 +1,9 @@
 {
   "Stash_AMRMap1_Text1": "Hřbitovní kněz byl velmi dobře ozbrojen!!!",
+  "Stash_BBurgMap2_Text1": "komunitní centrum",
+  "Stash_BBurgMap4_Text1": "maminčin karavan",
+  "Stash_BBurgMap8_Text1": "Olive, přestěhovala jsem se sem, blízko Moira Bend",
+  "Stash_BBurgMap8_Text2": "Máma byla nemocná. Nechtěl jsem, aby se proměnila",
   "Stash_EPR_Irvington_1": "TRANSFORMOVNA IRVINGTON",
   "Stash_EPR_Irvington_2": "celý západní konec",
   "Stash_EPR_Irvington_3": "jističe na severním dvoře",
@@ -19,6 +23,15 @@
   "Stash_EPR_RosewoodWater_2": "každý kohoutek v celém okrese",
   "Stash_EPR_RosewoodWater_3": "transformátory na západní zdi",
   "Stash_EPR_UtilityMap": "Mapa komunálních služeb",
+  "Stash_EkronMap7_Text1": "Arcadia",
+  "Stash_EkronMap8_Text1": "cesta do Arcadie",
+  "Stash_HeroRelicMap": "Hero_Relic_Map",
+  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
+  "Stash_LVMap2_Text1": "dárek od mámy",
+  "Stash_MarchRidgeMap5_Text2": "zdravotní středisko",
+  "Stash_MulMap17_Text3": "buď opatrná, mami, táta je pořád tady",
+  "Stash_RiversideStashMap9_Text2": "benzín",
+  "Stash_RosewoodStashMap3_Text11": "Mámino staré místo. uvidíme se tam x",
   "Stash_SandevistanBase_Text1": "zakázané pásmo",
   "Stash_SandevistanBase_Text2": "vstup zakázán",
   "Stash_SandevistanEkron_Text1": "komunitní vysoká škola",
@@ -27,5 +40,9 @@
   "Stash_SandevistanLSU_Text2": "hledáme dobrovolníky",
   "Stash_TableSawMap1_Text1": "Sexy!!!!",
   "Stash_TableSawMap2_Text2": "Ti vězeňští prasáci z hlídkové věže mi sebrali časopis!",
-  "Stash_TableSawMap2_Text3": "Dostanu ho zpátky, i kdyby mě to mělo stát život!"
+  "Stash_TableSawMap2_Text3": "Dostanu ho zpátky, i kdyby mě to mělo stát život!",
+  "Stash_WorldMap10_Text1": "BENZÍN",
+  "Stash_WorldMap3_Text1": "tady je benzín",
+  "Stash_WorldMap9_Text5": "Billabong Creek",
+  "Stash_WpMap2_Text2": "zdravotní středisko"
 }

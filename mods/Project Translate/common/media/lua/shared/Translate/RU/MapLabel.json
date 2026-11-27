@@ -1,3 +1,17 @@
 {
-  "MapLabel_Blackwood": "БЛЭКВУД"
+  "MapLabel_Blackwood": "БЛЭКВУД",
+  "MapLabel_Brandenburg": "МОЙРА-БЕНД",
+  "MapLabel_EchoCreek": "БРОКЕН-КРИК",
+  "MapLabel_Ekron": "АРКАДИЯ",
+  "MapLabel_FallasLake": "БАРМА-ЛЕЙКС",
+  "MapLabel_Irvington": "ТУЛАМБА",
+  "MapLabel_Louisville": "MURRAY JUNCTION",
+  "MapLabel_MarchRidge": "КИАЛЛА-ДАУНС",
+  "MapLabel_Muldraugh": "БИЛЛАБОНГ-КРИК",
+  "MapLabel_OhioRiver": "РЕКА МЮРРЕЙ",
+  "MapLabel_Riverside": "ГОЛБЕРН-РИЧ",
+  "MapLabel_Rosewood": "ВАРАНГА",
+  "MapLabel_SaltRiver": "РЕКА ГОЛБЕРН",
+  "MapLabel_ValleyStation": "КОНГУПНА",
+  "MapLabel_WestPoint": "РЕДГАМ-КРОССИНГ"
 }

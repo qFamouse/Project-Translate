@@ -19,5 +19,17 @@
   "SurvivalGuide_TICS_SafeHouse": " /safehouse ou /sh para falar no canal do abrigo <BR>",
   "SurvivalGuide_TICS_Say": " /say ou /s para falar em volume normal <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper ou /w para sussurrar <BR>",
-  "SurvivalGuide_TICS_Yell": " /yell ou /y para gritar <BR>"
+  "SurvivalGuide_TICS_Yell": " /yell ou /y para gritar <BR>",
+  "SurvivalGuide_burn_corpse_description": "Muitos cadáveres em uma mesma área causam Doença. Segure %1 ao lado de um cadáver para arrastá-lo. <LINE> Cadáveres podem ser enterrados em covas ou queimados com gasolina e uma fonte de fogo. <LINE> A segunda opção é melhor para a sua coluna!",
+  "SurvivalGuide_cleaning_area_description": "O apocalipse pode ser bagunçado. Use %1 com um líquido de limpeza (ex.: Água sanitária, Gasolina) e uma ferramenta de limpeza (ex.: uma Esponja) para ver as opções de limpeza.",
+  "SurvivalGuide_flashlights_description": "Lanternas equipadas podem ser ligadas ou desligadas com %1. <LINE> Todas as lanternas precisam de bateria para funcionar e deixam você mais visível no escuro. <LINE> Lanternas não afugentam os monstros.",
+  "SurvivalGuide_flashlights_title": "Lanternas",
+  "SurvivalGuide_gas_refill_description": "Sem gasolina, um veículo não anda! Use o menu %1 para adicionar gasolina, se você tiver um recipiente com gasolina no inventário ou estiver ao lado de uma bomba de gasolina. <LINE> Você pode encher qualquer Recipiente de líquido com gasolina de uma bomba com energia. <LINE> Lembre-se de conferir o indicador de combustível para ver de que lado fica a tampa do tanque.",
+  "SurvivalGuide_gas_refill_title": "Reabastecer gasolina",
+  "SurvivalGuide_mechanics_menu_description": "Pressione %1 junto ao capô do veículo, ou use o menu %2 e selecione %3, para ver a condição do veículo. Um veículo em más condições pode precisar de reparos. <LINE> A habilidade Mecânica facilita isso! E sem contas de reparo desagradáveis depois.",
+  "SurvivalGuide_seasons_and_weather_description": "Não são só os zumbis que representam uma ameaça no distrito de Murray Downs. <LINE> Chuva, neve, neblina e outras condições climáticas adversas podem deixar você com frio ou molhado e reduzir a visibilidade, especialmente no inverno. Não se resfrie!",
+  "SurvivalGuide_shouting_description": "Pressione %1 para gritar e atrair zumbis próximos. Faça isso agachado e você sussurrará. <LINE> Você pode usar alguns itens para fazer ruídos mais altos, como apitos, gaitas e outros. <LINE> Apesar dos relatos em contrário, gritar, infelizmente, não cura o Vírus Murray.",
+  "SurvivalGuide_shouting_description_joypad": "Pressione %1 e selecione %2 para gritar e atrair zumbis próximos. Faça isso agachado e você sussurrará. <LINE> Você pode usar alguns itens para fazer ruídos mais altos, como apitos, gaitas e outros. <LINE> Apesar dos relatos em contrário, gritar, infelizmente, não cura o Vírus Murray.",
+  "SurvivalGuide_start_vehicle_description": "Se estiver em um veículo e tiver a chave, use %1 para ligar o motor. Use %2%3%4%5 para dirigir e esterçar. Dirija com cuidado! O ruído do motor atrai zumbis. <LINE> O painel do veículo mostra informações importantes e permite destrancar as portas ou o porta-malas.",
+  "SurvivalGuide_vehicle_radial_menu_description": "Pressione %1 dentro ou perto de um veículo para ver suas opções. <LINE> Isso permite fazer coisas como adicionar gasolina, trancar as portas ou quebrar as janelas do carro."
 }

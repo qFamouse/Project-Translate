@@ -19,5 +19,17 @@
   "SurvivalGuide_TICS_SafeHouse": " /safehouse eller /sh for å snakke i tilfluktsstedkanalen <BR>",
   "SurvivalGuide_TICS_Say": " /say eller /s for å snakke med vanlig stemme <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper eller /w for å hviske <BR>",
-  "SurvivalGuide_TICS_Yell": " /yell eller /y for å rope <BR>"
+  "SurvivalGuide_TICS_Yell": " /yell eller /y for å rope <BR>",
+  "SurvivalGuide_burn_corpse_description": "For mange lik på ett sted gir sykdom. Hold %1 ved siden av et lik for å dra det. <LINE> Lik kan begraves i graver eller brennes med bensin og en brannkilde. <LINE> Det siste er bedre for ryggen din!",
+  "SurvivalGuide_cleaning_area_description": "Apokalypsen kan være et rotete sted. Bruk %1 med et rengjøringsmiddel (f.eks. blekemiddel, bensin) og et rengjøringsverktøy (f.eks. en svamp) for å se rengjøringsalternativer.",
+  "SurvivalGuide_flashlights_description": "Utstyrte lommelykter kan slås på og av med %1. <LINE> Alle lommelykter trenger batteristrøm for å fungere, og gjør deg mer synlig i mørket. <LINE> Lommelykter skremmer ikke bort monstrene.",
+  "SurvivalGuide_flashlights_title": "Lommelykter",
+  "SurvivalGuide_gas_refill_description": "Uten bensin kan ikke et kjøretøy kjøre! Bruk %1-menyen for å fylle bensin hvis du har en beholder med bensin i inventaret eller står ved siden av en bensinpumpe. <LINE> Du kan fylle en hvilken som helst væskebeholder med bensin fra en pumpe som har strøm. <LINE> Husk å sjekke drivstoffmåleren for å se hvilken side tanklokket er på.",
+  "SurvivalGuide_gas_refill_title": "Bensinpåfylling",
+  "SurvivalGuide_mechanics_menu_description": "Trykk %1 ved kjøretøyets panser, eller bruk %2-menyen og velg %3, for å se tilstanden til kjøretøyet. Et kjøretøy i dårlig stand kan trenge reparasjon. <LINE> Ferdigheten Mekaniker gjør dette enklere! Og ingen ubehagelige reparasjonsregninger etterpå.",
+  "SurvivalGuide_seasons_and_weather_description": "Det er ikke bare zombier som er en trussel i Murray Downs-distriktet. <LINE> Regn, snø, tåke og annet dårlig vær kan gjøre deg kald eller våt, og redusere sikten, spesielt om vinteren. Pass på at du ikke forkjøler deg!",
+  "SurvivalGuide_shouting_description": "Trykk %1 for å rope og tiltrekke zombier i nærheten. Gjør du dette mens du går på huk, hvisker du. <LINE> Du kan bruke noen gjenstander til å lage høyere lyder, som fløyter, munnspill og mer. <LINE> Til tross for rapporter om det motsatte, kurerer ikke ropning dessverre Murray-viruset.",
+  "SurvivalGuide_shouting_description_joypad": "Trykk %1 og velg %2 for å rope og tiltrekke zombier i nærheten. Gjør du dette mens du går på huk, hvisker du. <LINE> Du kan bruke noen gjenstander til å lage høyere lyder, som fløyter, munnspill og mer. <LINE> Til tross for rapporter om det motsatte, kurerer ikke ropning dessverre Murray-viruset.",
+  "SurvivalGuide_start_vehicle_description": "Hvis du er i et kjøretøy og har nøkkelen, bruk %1 for å starte motoren. Bruk %2%3%4%5 for å kjøre og styre. Kjør forsiktig! Motorlyd vil tiltrekke seg zombier. <LINE> Dashbordet i et kjøretøy viser viktig informasjon og lar deg låse opp dørene eller bagasjerommet.",
+  "SurvivalGuide_vehicle_radial_menu_description": "Trykk %1 i eller nær et kjøretøy for å se alternativene. <LINE> Her kan du blant annet fylle bensin, låse dører eller knuse bilens vinduer."
 }

@@ -19,5 +19,17 @@
   "SurvivalGuide_TICS_SafeHouse": " /safehouse 또는 /sh: 안전가옥 채널로 말하기 <BR>",
   "SurvivalGuide_TICS_Say": " /say 또는 /s: 보통 음량으로 말하기 <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper 또는 /w: 속삭이기 <BR>",
-  "SurvivalGuide_TICS_Yell": " /yell 또는 /y: 소리치기 <BR>"
+  "SurvivalGuide_TICS_Yell": " /yell 또는 /y: 소리치기 <BR>",
+  "SurvivalGuide_burn_corpse_description": "한 지역에 시체가 너무 많으면 질병에 걸립니다. 시체 옆에서 %1 키를 누르고 있으면 끌 수 있습니다. <LINE> 시체는 무덤에 묻거나 휘발유와 불씨로 태울 수 있습니다. <LINE> 후자가 허리에는 더 좋습니다!",
+  "SurvivalGuide_cleaning_area_description": "종말은 어질러지기 쉬운 곳입니다. 세정제(예: 표백제, 휘발유)와 청소 도구(예: 스펀지)를 든 채 %1 키를 누르면 청소 옵션이 표시됩니다.",
+  "SurvivalGuide_flashlights_description": "장착한 손전등은 %1 키로 켜고 끌 수 있습니다. <LINE> 모든 손전등은 작동하려면 배터리가 필요하며, 어둠 속에서 나를 더 눈에 띄게 만듭니다. <LINE> 손전등은 괴물을 쫓아내지 못합니다.",
+  "SurvivalGuide_flashlights_title": "손전등",
+  "SurvivalGuide_gas_refill_description": "휘발유가 없으면 차량은 움직일 수 없습니다! 인벤토리에 휘발유가 든 용기가 있거나 주유기 옆에 있다면 %1 메뉴로 휘발유를 추가하세요. <LINE> 전기가 들어오는 주유기에서 모든 액체 용기에 휘발유를 채울 수 있습니다. <LINE> 연료 게이지를 확인해 주유구가 어느 쪽에 있는지 꼭 확인하세요.",
+  "SurvivalGuide_gas_refill_title": "휘발유 주유",
+  "SurvivalGuide_mechanics_menu_description": "차량 보닛 옆에서 %1 키를 누르거나 %2 메뉴에서 %3 항목을 선택하면 차량 상태를 볼 수 있습니다. 상태가 나쁜 차량은 수리가 필요할 수 있습니다. <LINE> 정비 기술이 높을수록 더 쉽습니다! 게다가 나중에 끔찍한 수리비 청구서도 없습니다.",
+  "SurvivalGuide_seasons_and_weather_description": "머리 다운스 지역에서 위협이 되는 것은 좀비만이 아닙니다. <LINE> 비, 눈, 안개 등 악천후는 몸을 얼게 하거나 젖게 하고 시야를 좁히며, 특히 겨울에 심합니다. 감기 조심하세요!",
+  "SurvivalGuide_shouting_description": "%1 키를 누르면 소리를 질러 주변 좀비를 끌어들입니다. 웅크린 상태에서 누르면 속삭입니다. <LINE> 호루라기, 하모니카 등 일부 아이템으로 더 큰 소리를 낼 수도 있습니다. <LINE> 소문과 달리, 안타깝게도 소리를 지른다고 머리 바이러스가 치료되지는 않습니다.",
+  "SurvivalGuide_shouting_description_joypad": "%1 키를 누르고 %2 항목을 선택하면 소리를 질러 주변 좀비를 끌어들입니다. 웅크린 상태에서 하면 속삭입니다. <LINE> 호루라기, 하모니카 등 일부 아이템으로 더 큰 소리를 낼 수도 있습니다. <LINE> 소문과 달리, 안타깝게도 소리를 지른다고 머리 바이러스가 치료되지는 않습니다.",
+  "SurvivalGuide_start_vehicle_description": "차량에 탑승 중이고 열쇠가 있다면 %1 키로 시동을 걸 수 있습니다. %2%3%4%5 키로 운전하고 방향을 조종합니다. 조심해서 운전하세요! 엔진 소리는 좀비를 끌어들입니다. <LINE> 차량 계기판에는 중요한 정보가 표시되며, 문이나 트렁크의 잠금을 해제할 수도 있습니다.",
+  "SurvivalGuide_vehicle_radial_menu_description": "차량 안이나 근처에서 %1 키를 누르면 차량 옵션이 표시됩니다. <LINE> 휘발유 추가, 문 잠그기, 차 유리창 깨기 등을 할 수 있습니다."
 }

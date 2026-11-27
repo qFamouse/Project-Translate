@@ -1,8 +1,10 @@
 {
+  "RecipeGroup_AnruisiTown": "Anruisi Town",
   "RecipeGroup_CraftMechWindow": "Buat Jendela Kendaraan",
   "RecipeGroup_CraftTireStack": "Buat Tumpukan Ban",
   "RecipeGroup_CraftWheel": "Buat Roda",
   "RecipeGroup_CraftWindshield": "Buat Kaca Depan",
   "RecipeGroup_EXILIUM": "Toko Pakaian Exilium",
-  "RecipeGroup_EXILIUMWeapon": "Toko Senjata Exilium"
+  "RecipeGroup_EXILIUMWeapon": "Toko Senjata Exilium",
+  "RecipeGroup_OpenCannedFood": "Buka Makanan Kaleng"
 }

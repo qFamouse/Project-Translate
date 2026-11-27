@@ -1,4 +1,10 @@
 {
+  "AEBS_BTF_Bulletin_Cases": "%1已确认出现首批病例。卫生官员认为,感染是由离开%2的人带到那里的。",
+  "AEBS_BTF_Bulletin_Chaos": "据报道,%1出现大范围恐慌。出城道路已被封锁。请居民留在室内,并远离任何有患病迹象的人。",
+  "AEBS_BTF_Bulletin_Overwhelmed": "%1的医院已不再收治病人。警方表示,他们已无法回应每一个报警电话。",
+  "AEBS_Power_1": "墨累唐斯电网：检测到电力波动。",
+  "AEBS_Power_2": "墨累唐斯电网：系统故障。网络已受损。",
+  "AEBS_Power_3": "墨累唐斯电网：停电。",
   "AEBS_YANMC_SanitationActive": "清理小队正在隔离区内行动。未知目标将被清除。",
   "AEBS_YANMC_SanitationWithdrawal": "清理方案已中止。所有野外小队返回指定集合点。",
   "ImmersiveBlackouts_Radio_End": "传输结束。下一次自动检查将在一小时后进行。",

@@ -1,4 +1,10 @@
 {
+  "AEBS_BTF_Bulletin_Cases": "Erste Fälle in %1 bestätigt. Gesundheitsbehörden vermuten, dass die Infektion von Menschen eingeschleppt wurde, die %2 verlassen haben.",
+  "AEBS_BTF_Bulletin_Chaos": "Berichte über weitverbreitete Panik in %1. Die Straßen aus der Stadt sind blockiert. Die Bewohner werden dringend gebeten, in ihren Häusern zu bleiben und Abstand zu allen zu halten, die Anzeichen einer Krankheit zeigen.",
+  "AEBS_BTF_Bulletin_Overwhelmed": "Die Krankenhäuser in %1 nehmen keine Patienten mehr auf. Laut Polizei können nicht mehr alle Anrufe beantwortet werden.",
+  "AEBS_Power_1": "Stromnetz Murray Downs: Spannungsschwankungen festgestellt.",
+  "AEBS_Power_2": "Stromnetz Murray Downs: Systeme fallen aus. Netzwerk beeinträchtigt.",
+  "AEBS_Power_3": "Stromnetz Murray Downs: Stromausfall.",
   "AEBS_YANMC_SanitationActive": "Reinigungsteams sind innerhalb der Sperrzone im Einsatz. Unbekannte Kontakte werden liquidiert.",
   "AEBS_YANMC_SanitationWithdrawal": "Reinigungsprotokoll ausgesetzt. Alle Einsatzteams kehren zu den vorgesehenen Sammelpunkten zurück.",
   "ImmersiveBlackouts_Radio_End": "Ende der Übertragung. Nächste automatische Überprüfung in einer Stunde.",

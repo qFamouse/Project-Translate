@@ -1,4 +1,12 @@
 {
+  "AEBS_BTF_Bulletin_Cases": "%1에서 첫 감염 사례가 확인되었습니다. 보건 당국은 %2을(를) 떠난 사람들이 감염을 옮긴 것으로 보고 있습니다.",
+  "AEBS_BTF_Bulletin_Chaos": "%1에서 대규모 공황이 일어나고 있다는 보도가 이어지고 있습니다. 마을 밖으로 나가는 도로는 막혀 있습니다. 주민 여러분은 실내에 머물러 주시고, 증상이 있는 사람과 접촉하지 마시기 바랍니다.",
+  "AEBS_BTF_Bulletin_Overwhelmed": "%1의 병원들이 더 이상 환자를 받지 않고 있습니다. 경찰은 모든 신고에 응답할 수 없는 상황이라고 밝혔습니다.",
+  "AEBS_Power_1": "Murray Downs 전력망: 전력 변동이 감지되었습니다.",
+  "AEBS_Power_2": "머리 다운스 발전소망: 시스템 장애 발생. 네트워크 손상.",
+  "AEBS_Power_3": "머리 다운스 발전소망: 정전.",
+  "AEBS_YANMC_SanitationActive": "위생 팀이 격리 구역 내에서 작전 중입니다. 신원 미상의 접촉자는 모두 제거됩니다.",
+  "AEBS_YANMC_SanitationWithdrawal": "위생 프로토콜이 중단되었습니다. 모든 현장 팀은 지정된 집결 지점으로 복귀하십시오.",
   "ImmersiveBlackouts_Radio_End": "송신을 종료합니다. 다음 자동 점검은 한 시간 후입니다.",
   "ImmersiveBlackouts_Radio_Intro_01": "<bzzt> 하나, 다섯, 셋. <wzzt>.",
   "ImmersiveBlackouts_Radio_Intro_02": "녹스 비상 지역 기반시설 서비스입니다. 자동 비상 방송 시스템입니다.",

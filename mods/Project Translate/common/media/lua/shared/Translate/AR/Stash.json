@@ -1,5 +1,9 @@
 {
   "Stash_AMRMap1_Text1": "¡¡¡El cura del cementerio estaba muy bien armado!!!",
+  "Stash_BBurgMap2_Text1": "centro comunitario",
+  "Stash_BBurgMap4_Text1": "casa rodante de mamá",
+  "Stash_BBurgMap8_Text1": "Olive, me mudé acá, cerca de Moira Bend",
+  "Stash_BBurgMap8_Text2": "Mamá estaba enferma. No quería que se convirtiera",
   "Stash_EPR_Irvington_1": "SUBESTACIÓN DE IRVINGTON",
   "Stash_EPR_Irvington_2": "todo el extremo oeste",
   "Stash_EPR_Irvington_3": "disyuntores en el predio norte",
@@ -19,7 +23,20 @@
   "Stash_EPR_RosewoodWater_2": "todas las canillas del condado",
   "Stash_EPR_RosewoodWater_3": "transformadores en la pared oeste",
   "Stash_EPR_UtilityMap": "Mapa de servicios públicos",
+  "Stash_EkronMap7_Text1": "Arcadia",
+  "Stash_EkronMap8_Text1": "camino a Arcadia",
+  "Stash_HeroRelicMap": "Hero_Relic_Map",
+  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
+  "Stash_LVMap2_Text1": "regalo de mamá",
+  "Stash_MarchRidgeMap5_Text2": "centro médico",
+  "Stash_MulMap17_Text3": "cuidate mamá, papá sigue acá",
+  "Stash_RiversideStashMap9_Text2": "nafta",
+  "Stash_RosewoodStashMap3_Text11": "La vieja casa de mamá. nos vemos ahí x",
   "Stash_TableSawMap1_Text1": "¡¡¡¡Sexy!!!!",
   "Stash_TableSawMap2_Text2": "Esos cerdos carceleros de la torre de vigilancia se han quedado con mi revista!",
-  "Stash_TableSawMap2_Text3": "La recuperaré aunque me cueste la vida!"
+  "Stash_TableSawMap2_Text3": "La recuperaré aunque me cueste la vida!",
+  "Stash_WorldMap10_Text1": "NAFTA",
+  "Stash_WorldMap3_Text1": "nafta acá",
+  "Stash_WorldMap9_Text5": "Billabong Creek",
+  "Stash_WpMap2_Text2": "centro médico"
 }

@@ -1,5 +1,9 @@
 {
   "Stash_AMRMap1_Text1": "Kirkegårdens præst var meget velbevæbnet!!!",
+  "Stash_BBurgMap2_Text1": "forsamlingshus",
+  "Stash_BBurgMap4_Text1": "mors campingvogn",
+  "Stash_BBurgMap8_Text1": "Olive, jeg er flyttet hertil, tæt på Moira Bend",
+  "Stash_BBurgMap8_Text2": "Mor var syg. Jeg ville ikke have, at hun blev til en af dem",
   "Stash_EPR_Irvington_1": "IRVINGTON TRANSFORMERSTATION",
   "Stash_EPR_Irvington_2": "hele vestenden",
   "Stash_EPR_Irvington_3": "afbrydere op langs nordgården",
@@ -19,6 +23,15 @@
   "Stash_EPR_RosewoodWater_2": "hver eneste vandhane i countyet",
   "Stash_EPR_RosewoodWater_3": "transformere på vestvæggen",
   "Stash_EPR_UtilityMap": "Forsyningskort",
+  "Stash_EkronMap7_Text1": "Arcadia",
+  "Stash_EkronMap8_Text1": "vejen til Arcadia",
+  "Stash_HeroRelicMap": "Hero_Relic_Map",
+  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
+  "Stash_LVMap2_Text1": "gave fra mor",
+  "Stash_MarchRidgeMap5_Text2": "lægecenter",
+  "Stash_MulMap17_Text3": "pas på, mor, far er her stadig",
+  "Stash_RiversideStashMap9_Text2": "benzin",
+  "Stash_RosewoodStashMap3_Text11": "Mors gamle sted. ses der x",
   "Stash_SandevistanBase_Text1": "adgang forbudt",
   "Stash_SandevistanBase_Text2": "hold ude",
   "Stash_SandevistanEkron_Text1": "erhvervsskole",
@@ -27,5 +40,9 @@
   "Stash_SandevistanLSU_Text2": "frivillige søges",
   "Stash_TableSawMap1_Text1": "Lækkert!!!!",
   "Stash_TableSawMap2_Text2": "Esos cerdos carceleros de la torre de vigilancia se han quedado con mi revista!",
-  "Stash_TableSawMap2_Text3": "La recuperaré aunque me cueste la vida!"
+  "Stash_TableSawMap2_Text3": "La recuperaré aunque me cueste la vida!",
+  "Stash_WorldMap10_Text1": "BENZIN",
+  "Stash_WorldMap3_Text1": "benzin her",
+  "Stash_WorldMap9_Text5": "Billabong Creek",
+  "Stash_WpMap2_Text2": "lægecenter"
 }

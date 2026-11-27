@@ -1,5 +1,9 @@
 {
   "Stash_AMRMap1_Text1": "墓园的牧师装备精良得很!!!",
+  "Stash_BBurgMap2_Text1": "社区中心",
+  "Stash_BBurgMap4_Text1": "妈妈的房车",
+  "Stash_BBurgMap8_Text1": "奥莉芙，我搬到这里了，就在 Moira Bend 附近",
+  "Stash_BBurgMap8_Text2": "妈妈病了。我不想让她变成丧尸",
   "Stash_EPR_Irvington_1": "欧文顿变电站",
   "Stash_EPR_Irvington_2": "整个西端",
   "Stash_EPR_Irvington_3": "断路器在北院一带",
@@ -19,6 +23,15 @@
   "Stash_EPR_RosewoodWater_2": "全县的每个水龙头",
   "Stash_EPR_RosewoodWater_3": "变压器在西墙",
   "Stash_EPR_UtilityMap": "公共设施服务地图",
+  "Stash_EkronMap7_Text1": "ARCADIA",
+  "Stash_EkronMap8_Text1": "通往 ARCADIA 的路",
+  "Stash_HeroRelicMap": "Hero_Relic_Map",
+  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
+  "Stash_LVMap2_Text1": "妈妈送的礼物",
+  "Stash_MarchRidgeMap5_Text2": "医疗中心",
+  "Stash_MulMap17_Text3": "小心点，妈妈，爸爸还在这儿",
+  "Stash_RiversideStashMap9_Text2": "汽油",
+  "Stash_RosewoodStashMap3_Text11": "妈妈的老地方。到时见 x",
   "Stash_SandevistanBase_Text1": "禁区",
   "Stash_SandevistanBase_Text2": "禁止入内",
   "Stash_SandevistanEkron_Text1": "社区大学",
@@ -27,5 +40,9 @@
   "Stash_SandevistanLSU_Text2": "招募志愿者",
   "Stash_TableSawMap1_Text1": "性感!!!!",
   "Stash_TableSawMap2_Text2": "瞭望塔上那些狱警猪猡把我的杂志扣下了!",
-  "Stash_TableSawMap2_Text3": "就算拼上性命,我也要把它夺回来!"
+  "Stash_TableSawMap2_Text3": "就算拼上性命,我也要把它夺回来!",
+  "Stash_WorldMap10_Text1": "汽油",
+  "Stash_WorldMap3_Text1": "这里有汽油",
+  "Stash_WorldMap9_Text5": "BILLABONG CREEK",
+  "Stash_WpMap2_Text2": "医疗中心"
 }

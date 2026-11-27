@@ -1,3 +1,17 @@
 {
-  "MapLabel_Blackwood": "BLACKWOOD"
+  "MapLabel_Blackwood": "BLACKWOOD",
+  "MapLabel_Brandenburg": "MOIRA BEND",
+  "MapLabel_EchoCreek": "BROKEN CREEK",
+  "MapLabel_Ekron": "ARCADIA",
+  "MapLabel_FallasLake": "BARMAH LAKES",
+  "MapLabel_Irvington": "TOOLAMBA",
+  "MapLabel_Louisville": "MURRAY JUNCTION",
+  "MapLabel_MarchRidge": "KIALLA DOWNS",
+  "MapLabel_Muldraugh": "BILLABONG CREEK",
+  "MapLabel_OhioRiver": "MURRAY NEHRİ",
+  "MapLabel_Riverside": "GOULBURN REACH",
+  "MapLabel_Rosewood": "WARANGA",
+  "MapLabel_SaltRiver": "GOULBURN NEHRİ",
+  "MapLabel_ValleyStation": "CONGUPNA",
+  "MapLabel_WestPoint": "REDGUM CROSSING"
 }

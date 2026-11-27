@@ -1,8 +1,10 @@
 {
+  "RecipeGroup_AnruisiTown": "Anruisi Town",
   "RecipeGroup_CraftMechWindow": "Gumawa ng Bintana ng Sasakyan",
   "RecipeGroup_CraftTireStack": "Gumawa ng Tire Stack",
   "RecipeGroup_CraftWheel": "Gumawa ng Gulong",
   "RecipeGroup_CraftWindshield": "Gumawa ng Windshield",
   "RecipeGroup_EXILIUM": "Tindahan ng Kasuotan ng Exilium",
-  "RecipeGroup_EXILIUMWeapon": "Tindahan ng Sandata ng Exilium"
+  "RecipeGroup_EXILIUMWeapon": "Tindahan ng Sandata ng Exilium",
+  "RecipeGroup_OpenCannedFood": "Buksan ang De-lata"
 }

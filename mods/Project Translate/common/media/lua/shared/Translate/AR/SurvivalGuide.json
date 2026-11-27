@@ -19,5 +19,17 @@
   "SurvivalGuide_TICS_SafeHouse": " /safehouse o /sh para hablar en el canal del refugio <BR>",
   "SurvivalGuide_TICS_Say": " /say o /s para hablar con volumen normal <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper o /w para susurrar <BR>",
-  "SurvivalGuide_TICS_Yell": " /yell o /y para gritar <BR>"
+  "SurvivalGuide_TICS_Yell": " /yell o /y para gritar <BR>",
+  "SurvivalGuide_burn_corpse_description": "Demasiados cadáveres en una misma zona causan Enfermedad. Mantené %1 junto a un cadáver para arrastrarlo. <LINE> Los cadáveres se pueden enterrar en tumbas o quemar con nafta y una fuente de fuego. <LINE> ¡Lo segundo es mejor para tu espalda!",
+  "SurvivalGuide_cleaning_area_description": "El apocalipsis puede ser un lugar desordenado. Usá %1 con un líquido de limpieza (p. ej., lavandina, nafta) y una herramienta de limpieza (p. ej., una esponja) para ver las opciones de limpieza.",
+  "SurvivalGuide_flashlights_description": "Las linternas equipadas se pueden encender o apagar con %1. <LINE> Todas las linternas necesitan batería para funcionar y te hacen más visible en la oscuridad. <LINE> Las linternas no ahuyentan a los monstruos.",
+  "SurvivalGuide_flashlights_title": "Linternas",
+  "SurvivalGuide_gas_refill_description": "¡Sin nafta, un vehículo no puede moverse! Usá el menú %1 para agregar nafta, si tenés un recipiente con nafta en tu inventario o estás junto a un surtidor de nafta. <LINE> Podés llenar cualquier recipiente de líquidos con nafta de un surtidor con electricidad. <LINE> Acordate de mirar el indicador de combustible para ver de qué lado está la tapa del tanque.",
+  "SurvivalGuide_gas_refill_title": "Recarga de nafta",
+  "SurvivalGuide_mechanics_menu_description": "Presioná %1 junto al capó de tu vehículo, o usá el menú %2 y seleccioná %3, para ver el estado de tu vehículo. Un vehículo en mal estado puede necesitar reparaciones. <LINE> ¡La habilidad de Mecánica lo hace más fácil! Y después no hay facturas de reparación desagradables.",
+  "SurvivalGuide_seasons_and_weather_description": "Los zombis no son la única amenaza en el distrito de Murray Downs. <LINE> La lluvia, la nieve, la niebla y otras condiciones climáticas adversas pueden congelarte o mojarte y reducir la visibilidad, sobre todo en invierno. ¡No te resfríes!",
+  "SurvivalGuide_shouting_description": "Presioná %1 para gritar y atraer a los zombis cercanos. Hacelo agachado y vas a susurrar. <LINE> Podés usar algunos objetos para hacer ruidos más fuertes, como silbatos, armónicas y más. <LINE> A pesar de lo que dicen los informes, lamentablemente gritar no cura el virus Murray.",
+  "SurvivalGuide_shouting_description_joypad": "Presioná %1 y seleccioná %2 para gritar y atraer a los zombis cercanos. Hacelo agachado y vas a susurrar. <LINE> Podés usar algunos objetos para hacer ruidos más fuertes, como silbatos, armónicas y más. <LINE> A pesar de lo que dicen los informes, lamentablemente gritar no cura el virus Murray.",
+  "SurvivalGuide_start_vehicle_description": "Si estás en un vehículo y tenés la llave, usá %1 para encender el motor. Usá %2%3%4%5 para conducir y girar. ¡Conducí con cuidado! El ruido del motor atrae a los zombis. <LINE> El tablero de un vehículo te muestra información importante y te permite destrabar las puertas o el baúl.",
+  "SurvivalGuide_vehicle_radial_menu_description": "Presioná %1 dentro o cerca de un vehículo para ver sus opciones. <LINE> Esto te permite hacer cosas como agregar nafta, trabar las puertas o romper las ventanillas del auto."
 }

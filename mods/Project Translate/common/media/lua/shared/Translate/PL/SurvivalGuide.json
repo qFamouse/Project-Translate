@@ -19,5 +19,17 @@
   "SurvivalGuide_TICS_SafeHouse": " /safehouse lub /sh, aby mówić na kanale kryjówki <BR>",
   "SurvivalGuide_TICS_Say": " /say lub /s, aby mówić normalnym głosem <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper lub /w, aby szeptać <BR>",
-  "SurvivalGuide_TICS_Yell": " /yell lub /y, aby krzyczeć <BR>"
+  "SurvivalGuide_TICS_Yell": " /yell lub /y, aby krzyczeć <BR>",
+  "SurvivalGuide_burn_corpse_description": "Zbyt wiele zwłok w jednym miejscu powoduje Chorobę. Przytrzymaj %1 przy zwłokach, aby je ciągnąć. <LINE> Zwłoki można pochować w grobach albo spalić za pomocą benzyny i źródła ognia. <LINE> To drugie jest lepsze dla twoich pleców!",
+  "SurvivalGuide_cleaning_area_description": "Apokalipsa bywa bałaganiarska. Użyj %1 z płynem czyszczącym (np. wybielaczem, benzyną) i narzędziem do czyszczenia (np. gąbką), aby zobaczyć opcje sprzątania.",
+  "SurvivalGuide_flashlights_description": "Trzymane w rękach latarki można włączać i wyłączać za pomocą %1. <LINE> Wszystkie latarki potrzebują baterii do działania i sprawiają, że jesteś lepiej widoczny w ciemności. <LINE> Latarki nie odstraszają potworów.",
+  "SurvivalGuide_flashlights_title": "Latarki",
+  "SurvivalGuide_gas_refill_description": "Bez benzyny pojazd nie ruszy! Użyj menu %1, aby dodać benzynę, jeśli masz w ekwipunku pojemnik z benzyną lub stoisz obok dystrybutora paliwa. <LINE> Dowolny pojemnik na płyny możesz napełnić benzyną z zasilanego dystrybutora. <LINE> Pamiętaj, aby sprawdzić wskaźnik paliwa i zobaczyć, po której stronie znajduje się wlew paliwa.",
+  "SurvivalGuide_gas_refill_title": "Tankowanie benzyny",
+  "SurvivalGuide_mechanics_menu_description": "Naciśnij %1 przy masce pojazdu lub użyj menu %2 i wybierz %3, aby sprawdzić stan pojazdu. Pojazd w złym stanie może wymagać napraw. <LINE> Umiejętność Mechanika to ułatwia! I żadnych nieprzyjemnych rachunków za naprawę.",
+  "SurvivalGuide_seasons_and_weather_description": "W okręgu Murray Downs zagrożeniem są nie tylko zombie. <LINE> Deszcz, śnieg, mgła i inne niekorzystne warunki pogodowe mogą cię wychłodzić lub zmoczyć oraz ograniczyć widoczność, zwłaszcza zimą. Uważaj, żeby się nie przeziębić!",
+  "SurvivalGuide_shouting_description": "Naciśnij %1, aby krzyczeć i przyciągnąć pobliskie zombie. Zrób to w przysiadzie, a będziesz szeptać. <LINE> Możesz użyć niektórych przedmiotów do robienia głośniejszych dźwięków, takich jak gwizdki, harmonijki i inne. <LINE> Wbrew doniesieniom krzyk niestety nie leczy wirusa Murray.",
+  "SurvivalGuide_shouting_description_joypad": "Naciśnij %1 i wybierz %2, aby krzyczeć i przyciągnąć pobliskie zombie. Zrób to w przysiadzie, a będziesz szeptać. <LINE> Możesz użyć niektórych przedmiotów do robienia głośniejszych dźwięków, takich jak gwizdki, harmonijki i inne. <LINE> Wbrew doniesieniom krzyk niestety nie leczy wirusa Murray.",
+  "SurvivalGuide_start_vehicle_description": "Jeśli jesteś w pojeździe i masz do niego kluczyk, użyj %1, aby uruchomić silnik. Użyj %2%3%4%5, aby jechać i skręcać. Jedź ostrożnie! Hałas silnika przyciąga zombie. <LINE> Deska rozdzielcza pojazdu pokazuje ważne informacje i pozwala odblokować drzwi lub bagażnik.",
+  "SurvivalGuide_vehicle_radial_menu_description": "Naciśnij %1 w pojeździe lub w jego pobliżu, aby zobaczyć dostępne opcje. <LINE> Pozwala to m.in. dodać benzynę, zablokować drzwi lub rozbić szyby samochodu."
 }

@@ -1,8 +1,10 @@
 {
+  "RecipeGroup_AnruisiTown": "Anruisi Town",
   "RecipeGroup_CraftMechWindow": "Voertuigraam maken",
   "RecipeGroup_CraftTireStack": "Bandenstapel maken",
   "RecipeGroup_CraftWheel": "Wiel maken",
   "RecipeGroup_CraftWindshield": "Voorruit maken",
   "RecipeGroup_EXILIUM": "Exilium-kledingwinkel",
-  "RecipeGroup_EXILIUMWeapon": "Exilium-wapenwinkel"
+  "RecipeGroup_EXILIUMWeapon": "Exilium-wapenwinkel",
+  "RecipeGroup_OpenCannedFood": "Blikvoedsel openen"
 }

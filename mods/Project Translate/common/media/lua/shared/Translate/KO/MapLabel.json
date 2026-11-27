@@ -1,3 +1,17 @@
 {
-  "MapLabel_Blackwood": "BLACKWOOD"
+  "MapLabel_Blackwood": "BLACKWOOD",
+  "MapLabel_Brandenburg": "모이라 벤드",
+  "MapLabel_EchoCreek": "브로큰 크릭",
+  "MapLabel_Ekron": "아르카디아",
+  "MapLabel_FallasLake": "바마 레이크스",
+  "MapLabel_Irvington": "툴람바",
+  "MapLabel_Louisville": "머리 정션",
+  "MapLabel_MarchRidge": "키알라 다운스",
+  "MapLabel_Muldraugh": "빌라봉 크릭",
+  "MapLabel_OhioRiver": "머리강",
+  "MapLabel_Riverside": "골번 리치",
+  "MapLabel_Rosewood": "와랑가",
+  "MapLabel_SaltRiver": "골번강",
+  "MapLabel_ValleyStation": "콩업나",
+  "MapLabel_WestPoint": "레드검 크로싱"
 }

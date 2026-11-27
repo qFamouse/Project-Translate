@@ -1,8 +1,10 @@
 {
+  "RecipeGroup_AnruisiTown": "Anruisi Town",
   "RecipeGroup_CraftMechWindow": "Valmista ajoneuvon ikkuna",
   "RecipeGroup_CraftTireStack": "Valmista rengaspino",
   "RecipeGroup_CraftWheel": "Valmista pyörä",
   "RecipeGroup_CraftWindshield": "Valmista tuulilasi",
   "RecipeGroup_EXILIUM": "Exilium-asukauppa",
-  "RecipeGroup_EXILIUMWeapon": "Exilium-asekauppa"
+  "RecipeGroup_EXILIUMWeapon": "Exilium-asekauppa",
+  "RecipeGroup_OpenCannedFood": "Avaa säilykkeet"
 }

@@ -1,3 +1,17 @@
 {
-  "MapLabel_Blackwood": "BLACKWOOD"
+  "MapLabel_Blackwood": "BLACKWOOD",
+  "MapLabel_Brandenburg": "モイラ・ベンド",
+  "MapLabel_EchoCreek": "ブロークン・クリーク",
+  "MapLabel_Ekron": "アルカディア",
+  "MapLabel_FallasLake": "バーマー・レイクス",
+  "MapLabel_Irvington": "トゥーラムバ",
+  "MapLabel_Louisville": "マレー・ジャンクション",
+  "MapLabel_MarchRidge": "キアラ・ダウンズ",
+  "MapLabel_Muldraugh": "ビラボン・クリーク",
+  "MapLabel_OhioRiver": "マレー川",
+  "MapLabel_Riverside": "ゴールバーン・リーチ",
+  "MapLabel_Rosewood": "ワランガ",
+  "MapLabel_SaltRiver": "ゴールバーン川",
+  "MapLabel_ValleyStation": "コングプナ",
+  "MapLabel_WestPoint": "レッドガム・クロッシング"
 }

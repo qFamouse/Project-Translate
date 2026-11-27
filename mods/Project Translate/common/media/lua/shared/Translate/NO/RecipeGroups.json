@@ -1,8 +1,10 @@
 {
+  "RecipeGroup_AnruisiTown": "Anruisi Town",
   "RecipeGroup_CraftMechWindow": "Lag kjøretøyvindu",
   "RecipeGroup_CraftTireStack": "Lag dekkstabel",
   "RecipeGroup_CraftWheel": "Lag hjul",
   "RecipeGroup_CraftWindshield": "Lag frontrute",
   "RecipeGroup_EXILIUM": "Exilium-antrekksbutikk",
-  "RecipeGroup_EXILIUMWeapon": "Exilium-våpenbutikk"
+  "RecipeGroup_EXILIUMWeapon": "Exilium-våpenbutikk",
+  "RecipeGroup_OpenCannedFood": "Åpne hermetikk"
 }

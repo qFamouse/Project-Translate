@@ -1,4 +1,10 @@
 {
+  "AEBS_BTF_Bulletin_Cases": "Potvrzeny první případy v %1. Zdravotnické úřady se domnívají, že nákazu tam zavlekli lidé, kteří odjeli z %2.",
+  "AEBS_BTF_Bulletin_Chaos": "Hlášena rozsáhlá panika v %1. Silnice vedoucí z města jsou zablokované. Obyvatelé jsou vyzváni, aby zůstali doma a drželi se stranou od každého, kdo vykazuje známky nemoci.",
+  "AEBS_BTF_Bulletin_Overwhelmed": "Nemocnice v %1 již nepřijímají pacienty. Policie uvádí, že už nestíhá reagovat na všechna volání.",
+  "AEBS_Power_1": "Elektrická síť Murray Downs: Zjištěny kolísání napětí.",
+  "AEBS_Power_2": "Elektrická síť Murray Downs: Selhávání systémů. Síť narušena.",
+  "AEBS_Power_3": "Elektrická síť Murray Downs: Výpadek proudu.",
   "AEBS_YANMC_SanitationActive": "Asanační týmy působí uvnitř uzavřené zóny. Neznámé kontakty budou zlikvidovány.",
   "AEBS_YANMC_SanitationWithdrawal": "Asanační protokol pozastaven. Všechny terénní týmy se vrátí na určená sběrná místa.",
   "ImmersiveBlackouts_Radio_End": "Konec přenosu. Další automatická kontrola za jednu hodinu.",

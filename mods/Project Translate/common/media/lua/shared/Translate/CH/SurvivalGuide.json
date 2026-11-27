@@ -19,5 +19,17 @@
   "SurvivalGuide_TICS_SafeHouse": " 使用 /safehouse 或 /sh 在安全屋頻道說話 <BR>",
   "SurvivalGuide_TICS_Say": " 使用 /say 或 /s 以正常音量說話 <BR>",
   "SurvivalGuide_TICS_Whisper": " 使用 /whisper 或 /w 來低語 <BR>",
-  "SurvivalGuide_TICS_Yell": " 使用 /yell 或 /y 來大喊 <BR>"
+  "SurvivalGuide_TICS_Yell": " 使用 /yell 或 /y 來大喊 <BR>",
+  "SurvivalGuide_burn_corpse_description": "同一區域內屍體過多會導致生病。在屍體旁按住 %1 可拖動屍體。<LINE> 屍體可以埋進墳墓，也可以用汽油和火源焚燒。<LINE> 後者對你的腰比較好！",
+  "SurvivalGuide_cleaning_area_description": "末日可能一團亂。使用 %1 搭配清潔液（例如漂白水、汽油）和清潔工具（例如海綿）即可查看清潔選項。",
+  "SurvivalGuide_flashlights_description": "已裝備的手電筒可用 %1 開關。<LINE> 所有手電筒都需要電池才能運作，並會讓你在黑暗中更顯眼。<LINE> 手電筒嚇不走怪物。",
+  "SurvivalGuide_flashlights_title": "手電筒",
+  "SurvivalGuide_gas_refill_description": "沒有汽油，載具就動不了！如果物品欄中有裝著汽油的容器，或你在加油機旁，可使用 %1 選單加入汽油。<LINE> 你可以從通電的加油機將汽油裝進任何液體容器。<LINE> 記得查看油量表，確認油箱蓋在哪一側。",
+  "SurvivalGuide_gas_refill_title": "加油",
+  "SurvivalGuide_mechanics_menu_description": "在載具引擎蓋旁按 %1，或使用 %2 選單並選擇 %3，即可查看載具狀況。狀況不佳的載具可能需要維修。<LINE> 機械技能能讓這件事更輕鬆！事後還不用收維修帳單。",
+  "SurvivalGuide_seasons_and_weather_description": "在 Murray Downs 一帶，威脅不只有喪屍。<LINE> 雨、雪、霧和其他惡劣天氣會讓你著涼或淋濕，並降低能見度，尤其是在冬天。小心別感冒！",
+  "SurvivalGuide_shouting_description": "按 %1 可大喊並吸引附近的喪屍。蹲下時這麼做則會變成低語。<LINE> 你可以使用一些物品製造更大的噪音，例如哨子、口琴等。<LINE> 儘管有相反的傳聞，大喊遺憾地並不能治好 Murray 病毒。",
+  "SurvivalGuide_shouting_description_joypad": "按 %1 並選擇 %2 可大喊並吸引附近的喪屍。蹲下時這麼做則會變成低語。<LINE> 你可以使用一些物品製造更大的噪音，例如哨子、口琴等。<LINE> 儘管有相反的傳聞，大喊遺憾地並不能治好 Murray 病毒。",
+  "SurvivalGuide_start_vehicle_description": "如果你在載具內並持有鑰匙，使用 %1 啟動引擎。使用 %2%3%4%5 駕駛和轉向。請小心駕駛！引擎聲會吸引喪屍。<LINE> 載具的儀表板會顯示重要資訊，並可讓你解鎖車門或後車廂。",
+  "SurvivalGuide_vehicle_radial_menu_description": "在載具內或附近按 %1 可查看其選項。<LINE> 你可以進行加入汽油、鎖門或砸破車窗等操作。"
 }

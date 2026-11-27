@@ -1,8 +1,10 @@
 {
+  "RecipeGroup_AnruisiTown": "Anruisi Town",
   "RecipeGroup_CraftMechWindow": "Fabrică geam de vehicul",
   "RecipeGroup_CraftTireStack": "Fabrică stivă de anvelope",
   "RecipeGroup_CraftWheel": "Fabrică roată",
   "RecipeGroup_CraftWindshield": "Fabrică parbriz",
   "RecipeGroup_EXILIUM": "Magazin de ținute Exilium",
-  "RecipeGroup_EXILIUMWeapon": "Magazin de arme Exilium"
+  "RecipeGroup_EXILIUMWeapon": "Magazin de arme Exilium",
+  "RecipeGroup_OpenCannedFood": "Deschide conserve"
 }

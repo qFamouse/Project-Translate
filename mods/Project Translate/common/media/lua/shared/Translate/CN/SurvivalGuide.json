@@ -19,5 +19,17 @@
   "SurvivalGuide_TICS_SafeHouse": " 使用 /safehouse 或 /sh 在安全屋频道发言 <BR>",
   "SurvivalGuide_TICS_Say": " 使用 /say 或 /s 以正常音量说话 <BR>",
   "SurvivalGuide_TICS_Whisper": " 使用 /whisper 或 /w 低声耳语 <BR>",
-  "SurvivalGuide_TICS_Yell": " 使用 /yell 或 /y 大声喊叫 <BR>"
+  "SurvivalGuide_TICS_Yell": " 使用 /yell 或 /y 大声喊叫 <BR>",
+  "SurvivalGuide_burn_corpse_description": "同一区域内尸体过多会导致疾病。按住 %1 可拖动尸体。 <LINE> 尸体可以埋入坟墓，或用汽油和火源焚烧。 <LINE> 后者对你的腰更好！",
+  "SurvivalGuide_cleaning_area_description": "末日的世界可能一片狼藉。将 %1 与清洁液（例如漂白剂、汽油）和清洁工具（例如海绵）搭配使用，即可查看清洁选项。",
+  "SurvivalGuide_flashlights_description": "装备的手电筒可通过 %1 开关。 <LINE> 所有手电筒都需要电池供电，并会让你在黑暗中更显眼。 <LINE> 手电筒吓不跑怪物。",
+  "SurvivalGuide_flashlights_title": "手电筒",
+  "SurvivalGuide_gas_refill_description": "没有汽油，载具就动不了！如果物品栏中有装着汽油的容器，或者就在加油泵旁，可通过 %1 菜单加入汽油。 <LINE> 你可以用通电的加油泵为任何液体容器灌满汽油。 <LINE> 记得查看油量表，确认油箱盖在哪一侧。",
+  "SurvivalGuide_gas_refill_title": "汽油补给",
+  "SurvivalGuide_mechanics_menu_description": "在载具引擎盖旁按下 %1，或使用 %2 菜单并选择 %3，即可查看载具状况。状况不佳的载具可能需要维修。 <LINE> 机械技能可让这件事更轻松！事后也不会收到讨厌的维修账单。",
+  "SurvivalGuide_seasons_and_weather_description": "在默里唐斯地区，威胁你的不只有丧尸。 <LINE> 雨、雪、雾及其他恶劣天气会让你受冻或被淋湿，还会降低能见度，冬季尤甚。小心别感冒！",
+  "SurvivalGuide_shouting_description": "按下 %1 可呼喊并吸引附近的丧尸。蹲伏时呼喊则变为低语。 <LINE> 你可以使用口哨、口琴等物品发出更大的声响。 <LINE> 尽管有传言称并非如此，但很遗憾，呼喊并不能治愈默里病毒。",
+  "SurvivalGuide_shouting_description_joypad": "按下 %1 并选择 %2 可呼喊并吸引附近的丧尸。蹲伏时呼喊则变为低语。 <LINE> 你可以使用口哨、口琴等物品发出更大的声响。 <LINE> 尽管有传言称并非如此，但很遗憾，呼喊并不能治愈默里病毒。",
+  "SurvivalGuide_start_vehicle_description": "如果你在载具中并持有钥匙，使用 %1 启动引擎。使用 %2%3%4%5 驾驶和转向。小心驾驶！引擎噪音会吸引丧尸。 <LINE> 载具的仪表盘会显示重要信息，并可让你解锁车门或后备箱。",
+  "SurvivalGuide_vehicle_radial_menu_description": "在载具内或载具附近按下 %1 可查看其选项。 <LINE> 你可以执行加入汽油、锁门或砸碎车窗等操作。"
 }

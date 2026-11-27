@@ -18,6 +18,7 @@
   "EC_Artel_WellHand": "手动水泵",
   "EC_Artel_WellMotor": "电动水泵",
   "EC_Artel_WellPipe": "井管",
+  "EC_TCA_MorgueDrawers": "停尸柜抽屉",
   "EC_Weight": "重量",
   "Entity_AVS_ImprovisedBatteryHotplate": "放置简易电池电热板",
   "Entity_AVS_ImprovisedBatteryHotplate_BuildDescription": "放置一个背包中已制作完成的简易电池电热板。下方显示烤面包机改装配方及其材料图标。",

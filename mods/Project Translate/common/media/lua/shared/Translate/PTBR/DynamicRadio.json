@@ -1,4 +1,12 @@
 {
+  "AEBS_BTF_Bulletin_Cases": "Primeiros casos confirmados em %1. Autoridades de saúde acreditam que a infecção foi levada até lá por pessoas que saíram de %2.",
+  "AEBS_BTF_Bulletin_Chaos": "Relatos de pânico generalizado em %1. As estradas que saem da cidade estão bloqueadas. Os moradores são orientados a ficar em casa e longe de qualquer pessoa com sinais de doença.",
+  "AEBS_BTF_Bulletin_Overwhelmed": "Os hospitais de %1 não estão mais admitindo pacientes. A polícia diz que não consegue mais atender a todas as chamadas.",
+  "AEBS_Power_1": "Rede elétrica de Murray Downs: flutuações de energia detectadas.",
+  "AEBS_Power_2": "Rede elétrica de Murray Downs: sistemas falhando. Rede comprometida.",
+  "AEBS_Power_3": "Rede elétrica de Murray Downs: apagão.",
+  "AEBS_YANMC_SanitationActive": "Equipes de saneamento operando dentro da zona de exclusão. Contatos desconhecidos serão liquidados.",
+  "AEBS_YANMC_SanitationWithdrawal": "Protocolo de saneamento suspenso. Todas as equipes de campo, retornem aos pontos de coleta designados.",
   "ImmersiveBlackouts_Radio_End": "Fim da transmissão. Próxima verificação automática em uma hora.",
   "ImmersiveBlackouts_Radio_Intro_01": "<bzzt> Um, cinco, três. <wzzt>.",
   "ImmersiveBlackouts_Radio_Intro_02": "Serviço Regional de Infraestrutura de Emergência de Knox. Sistema automatizado de transmissão de emergência.",

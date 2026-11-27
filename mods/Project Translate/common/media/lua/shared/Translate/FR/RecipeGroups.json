@@ -1,8 +1,10 @@
 {
+  "RecipeGroup_AnruisiTown": "Anruisi Town",
   "RecipeGroup_CraftMechWindow": "Fabriquer une vitre de véhicule",
   "RecipeGroup_CraftTireStack": "Fabriquer une pile de pneus",
   "RecipeGroup_CraftWheel": "Fabriquer une roue",
   "RecipeGroup_CraftWindshield": "Fabriquer un pare-brise",
   "RecipeGroup_EXILIUM": "Boutique de tenues Exilium",
-  "RecipeGroup_EXILIUMWeapon": "Boutique d'armes Exilium"
+  "RecipeGroup_EXILIUMWeapon": "Boutique d'armes Exilium",
+  "RecipeGroup_OpenCannedFood": "Ouvrir une conserve"
 }

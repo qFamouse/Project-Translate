@@ -3,6 +3,7 @@
   "GameSound_AlarmClockRingingLoop": "闹钟铃声",
   "GameSound_AnimalInMetalTrap": "金属陷阱中的动物",
   "GameSound_AnimalInWoodTrap": "木制陷阱中的动物",
+  "GameSound_BatHit": "板球棒击打",
   "GameSound_BeginRemoveBarricadeMetal": "开始拆除金属路障",
   "GameSound_BeginRemoveBarricadePlank": "开始拆除木制路障",
   "GameSound_BirdInTree": "树上的鸟",

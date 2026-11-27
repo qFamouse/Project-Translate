@@ -19,5 +19,17 @@
   "SurvivalGuide_TICS_SafeHouse": " /safehouse または /sh でセーフハウスチャンネルに発言 <BR>",
   "SurvivalGuide_TICS_Say": " /say または /s で通常の声量で話す <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper または /w でささやく <BR>",
-  "SurvivalGuide_TICS_Yell": " /yell または /y で叫ぶ <BR>"
+  "SurvivalGuide_TICS_Yell": " /yell または /y で叫ぶ <BR>",
+  "SurvivalGuide_burn_corpse_description": "一か所に死体が多すぎると、病気になります。死体の横で%1を押し続けると、引きずることができます。 <LINE> 死体は墓に埋めるか、ガソリンと火元で燃やすことができます。 <LINE> 後者のほうが腰に優しいですよ!",
+  "SurvivalGuide_cleaning_area_description": "終末世界は散らかりがちです。%1を使い、洗浄液(例:漂白剤、ガソリン)と掃除道具(例:スポンジ)があれば、掃除の選択肢が表示されます。",
+  "SurvivalGuide_flashlights_description": "装備した懐中電灯は%1でオン/オフできます。 <LINE> 懐中電灯はすべて電池で動き、暗い場所でより目立つようになります。 <LINE> 懐中電灯では怪物を追い払えません。",
+  "SurvivalGuide_flashlights_title": "懐中電灯",
+  "SurvivalGuide_gas_refill_description": "ガソリンがなければ、車両は動きません!インベントリにガソリン入りの容器があるか、ガソリンポンプのそばにいる場合は、%1メニューでガソリンを入れることができます。 <LINE> 電力が通ったポンプから、あらゆる液体容器にガソリンを入れられます。 <LINE> 燃料計を確認して、給油口がどちら側にあるか確かめましょう。",
+  "SurvivalGuide_gas_refill_title": "ガソリン補給",
+  "SurvivalGuide_mechanics_menu_description": "車両のボンネットのそばで%1を押すか、%2メニューから%3を選ぶと、車両の状態を確認できます。状態の悪い車両は修理が必要かもしれません。 <LINE> メカニックのスキルがあれば、これも楽になります!しかも、後で嫌な修理費を請求されることもありません。",
+  "SurvivalGuide_seasons_and_weather_description": "マレー・ダウンズ地区で脅威となるのはゾンビだけではありません。 <LINE> 雨、雪、霧などの悪天候は、体を冷やしたり濡らしたりし、特に冬は視界も悪くなります。風邪をひかないように!",
+  "SurvivalGuide_shouting_description": "%1を押すと叫んで、近くのゾンビを引き寄せます。しゃがんでいるとささやき声になります。 <LINE> 笛やハーモニカなど、より大きな音を出せるアイテムもあります。 <LINE> 噂とは裏腹に、残念ながら叫んでもマレーウイルスは治りません。",
+  "SurvivalGuide_shouting_description_joypad": "%1を押して%2を選ぶと叫んで、近くのゾンビを引き寄せます。しゃがんでいるとささやき声になります。 <LINE> 笛やハーモニカなど、より大きな音を出せるアイテムもあります。 <LINE> 噂とは裏腹に、残念ながら叫んでもマレーウイルスは治りません。",
+  "SurvivalGuide_start_vehicle_description": "車両に乗っていて鍵を持っている場合は、%1でエンジンをかけます。%2%3%4%5で運転・操舵します。慎重に運転しましょう!エンジン音はゾンビを引き寄せます。 <LINE> 車両のダッシュボードには重要な情報が表示され、ドアやトランクのロックを解除することもできます。",
+  "SurvivalGuide_vehicle_radial_menu_description": "車両の中または近くで%1を押すと、オプションが表示されます。 <LINE> ガソリンを入れる、ドアをロックする、車の窓を割るといった操作ができます。"
 }

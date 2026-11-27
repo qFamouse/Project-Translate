@@ -1,4 +1,10 @@
 {
+  "AEBS_BTF_Bulletin_Cases": "De første tilfælde er bekræftet i %1. Sundhedsmyndighederne mener, at smitten blev bragt dertil af folk, der forlod %2.",
+  "AEBS_BTF_Bulletin_Chaos": "Der meldes om udbredt panik i %1. Vejene ud af byen er blokeret. Beboerne opfordres til at blive indendørs og holde sig væk fra enhver, der viser tegn på sygdom.",
+  "AEBS_BTF_Bulletin_Overwhelmed": "Hospitalerne i %1 indlægger ikke længere patienter. Politiet siger, at de ikke længere kan besvare alle opkald.",
+  "AEBS_Power_1": "Murray Downs elnet: Strømudsving registreret.",
+  "AEBS_Power_2": "Murray Downs elnet: Systemerne svigter. Netværket er kompromitteret.",
+  "AEBS_Power_3": "Murray Downs elnet: Strømsvigt.",
   "AEBS_YANMC_SanitationActive": "Saneringshold opererer inden for udelukkelseszonen. Ukendte kontakter vil blive likvideret.",
   "AEBS_YANMC_SanitationWithdrawal": "Saneringsprotokollen er suspenderet. Alle feltteams vender tilbage til de udpegede indsamlingspunkter.",
   "ImmersiveBlackouts_Radio_End": "Transmissionen er slut. Næste automatiske kontrol om en time.",

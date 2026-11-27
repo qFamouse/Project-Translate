@@ -19,5 +19,17 @@
   "SurvivalGuide_TICS_SafeHouse": " Sığınak kanalıyla konuşmak için /safehouse veya /sh <BR>",
   "SurvivalGuide_TICS_Say": " Normal ses tonunda konuşmak için /say veya /s <BR>",
   "SurvivalGuide_TICS_Whisper": " Fısıldamak için /whisper veya /w <BR>",
-  "SurvivalGuide_TICS_Yell": " Bağırmak için /yell veya /y <BR>"
+  "SurvivalGuide_TICS_Yell": " Bağırmak için /yell veya /y <BR>",
+  "SurvivalGuide_burn_corpse_description": "Bir bölgede çok fazla ceset Hastalığa neden olur. Bir cesedi sürüklemek için yanında %1 tuşunu basılı tutun. <LINE> Cesetler mezarlara gömülebilir veya benzin ve bir ateş kaynağıyla yakılabilir. <LINE> İkincisi belinize daha iyi gelir!",
+  "SurvivalGuide_cleaning_area_description": "Kıyamet dağınık bir yer olabilir. Temizlik seçeneklerini görmek için %1 tuşunu bir temizlik sıvısıyla (ör. Çamaşır Suyu, Benzin) ve bir temizlik aletiyle (ör. Sünger) birlikte kullanın.",
+  "SurvivalGuide_flashlights_description": "Kuşanılmış el fenerleri %1 ile açılıp kapatılabilir. <LINE> Tüm el fenerlerinin çalışması için pil gücü gerekir ve karanlıkta sizi daha görünür kılar. <LINE> El fenerleri canavarları korkutup kaçırmaz.",
+  "SurvivalGuide_flashlights_title": "El Fenerleri",
+  "SurvivalGuide_gas_refill_description": "Benzin olmadan araç hareket edemez! Envanterinizde benzin dolu bir kap varsa veya bir benzin pompasının yanındaysanız, Benzin eklemek için %1 menüsünü kullanın. <LINE> Çalışan bir pompadan herhangi bir Sıvı Kabını Benzinle doldurabilirsiniz. <LINE> Benzin kapağının hangi tarafta olduğunu görmek için yakıt göstergenizi kontrol etmeyi unutmayın.",
+  "SurvivalGuide_gas_refill_title": "Benzin Doldurma",
+  "SurvivalGuide_mechanics_menu_description": "Aracınızın motor kaputunun yanında %1 tuşuna basın veya %2 menüsünü kullanıp %3 seçeneğini seçerek aracınızın durumunu görün. Kötü durumdaki bir araç onarım gerektirebilir. <LINE> Tamircilik becerisi bunu kolaylaştırır! Üstelik sonradan nahoş tamir faturaları da gelmez.",
+  "SurvivalGuide_seasons_and_weather_description": "Murray Downs bölgesinde tehdit yalnızca zombiler değil. <LINE> Yağmur, kar, sis ve diğer olumsuz hava koşulları sizi dondurabilir veya ıslatabilir ve görüş mesafesini düşürebilir, özellikle kışın. Üşütmeyin!",
+  "SurvivalGuide_shouting_description": "Bağırıp yakındaki zombileri çekmek için %1 tuşuna basın. Bunu çömelirken yaparsanız fısıldarsınız. <LINE> Düdük, mızıka gibi bazı eşyalarla daha yüksek sesler çıkarabilirsiniz. <LINE> Aksi yöndeki söylentilere rağmen, bağırmak maalesef Murray Virüsü'nü iyileştirmez.",
+  "SurvivalGuide_shouting_description_joypad": "Bağırıp yakındaki zombileri çekmek için %1 tuşuna basın ve %2 seçeneğini seçin. Bunu çömelirken yaparsanız fısıldarsınız. <LINE> Düdük, mızıka gibi bazı eşyalarla daha yüksek sesler çıkarabilirsiniz. <LINE> Aksi yöndeki söylentilere rağmen, bağırmak maalesef Murray Virüsü'nü iyileştirmez.",
+  "SurvivalGuide_start_vehicle_description": "Bir araçtaysanız ve anahtarı sizdeyse motoru çalıştırmak için %1 tuşunu kullanın. Sürmek ve direksiyonu çevirmek için %2%3%4%5 tuşlarını kullanın. Dikkatli sürün! Motor sesi zombileri çeker. <LINE> Aracın gösterge paneli size önemli bilgiler gösterir ve kapıların veya bagajın kilidini açmanıza olanak tanır.",
+  "SurvivalGuide_vehicle_radial_menu_description": "Seçeneklerini görmek için bir aracın içindeyken veya yakınındayken %1 tuşuna basın. <LINE> Bu sayede Benzin ekleme, kapıları kilitleme veya aracın camlarını kırma gibi işlemler yapabilirsiniz."
 }

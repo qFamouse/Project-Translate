@@ -19,5 +19,17 @@
   "SurvivalGuide_TICS_SafeHouse": " /safehouse tai /sh puhumiseen turvapaikan kanavalla <BR>",
   "SurvivalGuide_TICS_Say": " /say tai /s normaalilla äänenvoimakkuudella puhumiseen <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper tai /w kuiskaamiseen <BR>",
-  "SurvivalGuide_TICS_Yell": " /yell tai /y huutamiseen <BR>"
+  "SurvivalGuide_TICS_Yell": " /yell tai /y huutamiseen <BR>",
+  "SurvivalGuide_burn_corpse_description": "Liian monta ruumista samalla alueella aiheuttaa Sairautta. Pidä %1 painettuna ruumiin vieressä vetääksesi sitä. <LINE> Ruumiita voi haudata hautoihin tai polttaa bensiinillä ja sytytyslähteellä. <LINE> Jälkimmäinen on selälle parempi!",
+  "SurvivalGuide_cleaning_area_description": "Maailmanlopun jäljet voivat olla sotkuisia. Käytä %1 puhdistusnesteen (esim. Valkaisuaine, Bensiini) ja puhdistusvälineen (esim. Sieni) kanssa nähdäksesi siivousvaihtoehdot.",
+  "SurvivalGuide_flashlights_description": "Varusteena olevat taskulamput voi sytyttää ja sammuttaa näppäimellä %1. <LINE> Kaikki taskulamput tarvitsevat toimiakseen akkuvirtaa ja tekevät sinut näkyvämmäksi pimeässä. <LINE> Taskulamput eivät pelota hirviöitä pois.",
+  "SurvivalGuide_flashlights_title": "Taskulamput",
+  "SurvivalGuide_gas_refill_description": "Ilman bensiiniä ajoneuvo ei liiku! Käytä %1-valikkoa lisätäksesi bensiiniä, jos inventaariossasi on bensiiniastia tai olet bensiinipumpun vieressä. <LINE> Voit täyttää minkä tahansa nestesäiliön bensiinillä sähköllä toimivasta pumpusta. <LINE> Muista tarkistaa polttoainemittarista, kummalla puolella tankin korkki on.",
+  "SurvivalGuide_gas_refill_title": "Bensiinin tankkaus",
+  "SurvivalGuide_mechanics_menu_description": "Paina %1 ajoneuvon konepellin vieressä tai käytä %2-valikkoa ja valitse %3 nähdäksesi ajoneuvon kunnon. Huonokuntoinen ajoneuvo voi tarvita korjauksia. <LINE> Mekaanikkotaito helpottaa tätä! Eikä jälkikäteen tule ikäviä korjauslaskuja.",
+  "SurvivalGuide_seasons_and_weather_description": "Zombit eivät ole ainoa uhka Murray Downsin alueella. <LINE> Sade, lumi, sumu ja muut huonot sääolosuhteet voivat jäädyttää tai kastella sinut ja heikentää näkyvyyttä, etenkin talvella. Älä vilustu!",
+  "SurvivalGuide_shouting_description": "Paina %1 huutaaksesi ja houkutellaksesi lähellä olevia zombeja. Jos teet sen kyyristyneenä, kuiskaat. <LINE> Voit käyttää joitakin esineitä kovempien äänien tuottamiseen, kuten pillejä, huuliharppuja ja muuta. <LINE> Vastakkaisista tiedoista huolimatta huutaminen ei valitettavasti paranna Murray-virusta.",
+  "SurvivalGuide_shouting_description_joypad": "Paina %1 ja valitse %2 huutaaksesi ja houkutellaksesi lähellä olevia zombeja. Jos teet sen kyyristyneenä, kuiskaat. <LINE> Voit käyttää joitakin esineitä kovempien äänien tuottamiseen, kuten pillejä, huuliharppuja ja muuta. <LINE> Vastakkaisista tiedoista huolimatta huutaminen ei valitettavasti paranna Murray-virusta.",
+  "SurvivalGuide_start_vehicle_description": "Jos olet ajoneuvossa ja sinulla on sen avain, käynnistä moottori painamalla %1. Aja ja ohjaa painikkeilla %2%3%4%5. Aja varovasti! Moottorin ääni houkuttelee zombeja. <LINE> Ajoneuvon kojelauta näyttää tärkeitä tietoja ja antaa avata ovien tai tavaratilan lukon.",
+  "SurvivalGuide_vehicle_radial_menu_description": "Paina %1 ajoneuvossa tai sen lähellä nähdäksesi sen toiminnot. <LINE> Niiden avulla voit esimerkiksi lisätä bensiiniä, lukita ovia tai rikkoa auton ikkunoita."
 }

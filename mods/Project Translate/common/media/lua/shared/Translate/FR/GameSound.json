@@ -1,4 +1,6 @@
 {
+  "GameSound_BatHit": "Coup de batte de cricket",
+  "GameSound_CatchTrashWithRod": "Pêcher des déchets avec une canne",
   "GameSound_Category_Ice and Fire Dialogue": "Dialogues de tâches",
   "GameSound_IF_CampaignMusic_forge": "Musique d'histoire : forge",
   "GameSound_IF_CampaignMusic_mystery": "Musique d'histoire : mystère",
@@ -294,5 +296,13 @@
   "GameSound_IF_Voice_TravelVoice": "Dialogue de quête : Le travail ici est terminé. Votre journal indique où",
   "GameSound_IF_Voice_TravelVoice_Female": "Dialogue de quête : Le travail ici est terminé. Votre journal indique où",
   "GameSound_IF_Voice_Weapon_Complete": "Dialogue de quête : Votre arme est livrée. Puisse-t-elle vous garder en sécurité sur la",
-  "GameSound_IF_Voice_Weapon_Open": "Dialogue de quête : Vos leçons sont terminées. Choisissez une lance, une lame longue"
+  "GameSound_IF_Voice_Weapon_Open": "Dialogue de quête : Vos leçons sont terminées. Choisissez une lance, une lame longue",
+  "GameSound_MaoMaoDianLanZhuZuiShoot": "Son de tir du DianLanZhuZui",
+  "GameSound_MaoMaoDianLanZhuZuiShootFullAuto": "Son de tir en mode automatique du DianLanZhuZui",
+  "GameSound_MaoMaoFansStickSound": "Son du bâton d'éventails MaoMao",
+  "GameSound_VehicleHoodClose": "Fermeture du capot du véhicule",
+  "GameSound_VehicleHoodOpen": "Ouverture du capot du véhicule",
+  "GameSound_VehicleRunningOutOfGas": "Véhicule en panne d'essence",
+  "GameSound_VehicleTrunkClose": "Fermeture du coffre du véhicule",
+  "GameSound_VehicleTrunkOpen": "Ouverture du coffre du véhicule"
 }
