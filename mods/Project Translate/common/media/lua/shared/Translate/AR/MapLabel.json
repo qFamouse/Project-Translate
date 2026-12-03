@@ -1,17 +1,9 @@
 {
   "MapLabel_Blackwood": "BLACKWOOD",
-  "MapLabel_Brandenburg": "MOIRA BEND",
-  "MapLabel_EchoCreek": "BROKEN CREEK",
-  "MapLabel_Ekron": "ARCADIA",
-  "MapLabel_FallasLake": "BARMAH LAKES",
-  "MapLabel_Irvington": "TOOLAMBA",
-  "MapLabel_Louisville": "MURRAY JUNCTION",
-  "MapLabel_MarchRidge": "KIALLA DOWNS",
-  "MapLabel_Muldraugh": "BILLABONG CREEK",
-  "MapLabel_OhioRiver": "RÍO MURRAY",
-  "MapLabel_Riverside": "GOULBURN REACH",
-  "MapLabel_Rosewood": "WARANGA",
-  "MapLabel_SaltRiver": "RÍO GOULBURN",
-  "MapLabel_ValleyStation": "CONGUPNA",
-  "MapLabel_WestPoint": "REDGUM CROSSING"
+  "MapLabel_MaryWalker": "CENTRO MÉDICO<BR>MARY WALKER",
+  "MapLabel_Tikitown": "TIKITOWN",
+  "MapLabel_Tikitown_Courthouse": "TRIBUNALES<BR>DE TIKITOWN",
+  "MapLabel_Tikitown_Fairgrounds": "PREDIO FERIAL<BR>DE TIKITOWN",
+  "MapLabel_Tikitown_Railyard": "PLAYA DE VÍAS<BR>DE TIKITOWN",
+  "MapLabel_Tikitown_Uni": "KENTUCKY COLLEGE<BR>CAMPUS TIKITOWN"
 }

@@ -1,9 +1,5 @@
 {
   "Stash_AMRMap1_Text1": "Hautausmaan pappi oli erittäin hyvin aseistautunut!!!",
-  "Stash_BBurgMap2_Text1": "yhteisökeskus",
-  "Stash_BBurgMap4_Text1": "äidin asuntovaunu",
-  "Stash_BBurgMap8_Text1": "Olive, olen muuttanut tänne, lähelle Moira Bendiä",
-  "Stash_BBurgMap8_Text2": "Äiti oli sairas. En halunnut hänen muuttuvan",
   "Stash_EPR_Irvington_1": "IRVINGTONIN SÄHKÖASEMA",
   "Stash_EPR_Irvington_2": "koko läntinen pää",
   "Stash_EPR_Irvington_3": "katkaisijat pohjoisen sähkökentän päässä",
@@ -23,15 +19,7 @@
   "Stash_EPR_RosewoodWater_2": "jokainen hana koko piirikunnassa",
   "Stash_EPR_RosewoodWater_3": "muuntajat länsiseinällä",
   "Stash_EPR_UtilityMap": "Yhteiskunnallisten palvelujen kartta",
-  "Stash_EkronMap7_Text1": "Arcadia",
-  "Stash_EkronMap8_Text1": "tie Arcadiaan",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
-  "Stash_LVMap2_Text1": "lahja äidiltä",
-  "Stash_MarchRidgeMap5_Text2": "terveyskeskus",
-  "Stash_MulMap17_Text3": "ole varovainen äiti, isä on vielä täällä",
-  "Stash_RiversideStashMap9_Text2": "bensiini",
-  "Stash_RosewoodStashMap3_Text11": "Äidin vanha koti. nähdään siellä x",
   "Stash_SandevistanBase_Text1": "alueelle pääsy kielletty",
   "Stash_SandevistanBase_Text2": "pysy poissa",
   "Stash_SandevistanEkron_Text1": "kansalaisopisto",
@@ -40,9 +28,5 @@
   "Stash_SandevistanLSU_Text2": "vapaaehtoisia haetaan",
   "Stash_TableSawMap1_Text1": "Seksikästä!!!!",
   "Stash_TableSawMap2_Text2": "Esos cerdos carceleros de la torre de vigilancia se han quedado con mi revista!",
-  "Stash_TableSawMap2_Text3": "La recuperaré aunque me cueste la vida!",
-  "Stash_WorldMap10_Text1": "BENSIINI",
-  "Stash_WorldMap3_Text1": "bensiiniä täällä",
-  "Stash_WorldMap9_Text5": "Billabong Creek",
-  "Stash_WpMap2_Text2": "terveyskeskus"
+  "Stash_TableSawMap2_Text3": "La recuperaré aunque me cueste la vida!"
 }

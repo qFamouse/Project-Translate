@@ -1,17 +1,9 @@
 {
   "MapLabel_Blackwood": "BLACKWOOD",
-  "MapLabel_Brandenburg": "모이라 벤드",
-  "MapLabel_EchoCreek": "브로큰 크릭",
-  "MapLabel_Ekron": "아르카디아",
-  "MapLabel_FallasLake": "바마 레이크스",
-  "MapLabel_Irvington": "툴람바",
-  "MapLabel_Louisville": "머리 정션",
-  "MapLabel_MarchRidge": "키알라 다운스",
-  "MapLabel_Muldraugh": "빌라봉 크릭",
-  "MapLabel_OhioRiver": "머리강",
-  "MapLabel_Riverside": "골번 리치",
-  "MapLabel_Rosewood": "와랑가",
-  "MapLabel_SaltRiver": "골번강",
-  "MapLabel_ValleyStation": "콩업나",
-  "MapLabel_WestPoint": "레드검 크로싱"
+  "MapLabel_MaryWalker": "메리 워커<BR>메디컬 센터",
+  "MapLabel_Tikitown": "티키타운",
+  "MapLabel_Tikitown_Courthouse": "티키타운<BR>법원",
+  "MapLabel_Tikitown_Fairgrounds": "티키타운<BR>박람회장",
+  "MapLabel_Tikitown_Railyard": "티키타운<BR>철도 조차장",
+  "MapLabel_Tikitown_Uni": "켄터키 대학<BR>티키타운 캠퍼스"
 }

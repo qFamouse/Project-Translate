@@ -20,16 +20,7 @@
   "SurvivalGuide_TICS_Say": " /say of /s om op normaal volume te praten <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper of /w om te fluisteren <BR>",
   "SurvivalGuide_TICS_Yell": " /yell of /y om te schreeuwen <BR>",
-  "SurvivalGuide_burn_corpse_description": "Te veel lijken in één gebied veroorzaken ziekte. Houd %1 ingedrukt naast een lijk om het te slepen. <LINE> Lijken kunnen worden begraven in graven of verbrand met benzine en een vuurbron. <LINE> Het laatste is beter voor je rug!",
-  "SurvivalGuide_cleaning_area_description": "De apocalyps kan een rommelige plek zijn. Gebruik %1 met een schoonmaakmiddel (bijv. bleekmiddel, benzine) en een schoonmaakgereedschap (bijv. een spons) om de schoonmaakopties te zien.",
-  "SurvivalGuide_flashlights_description": "Uitgeruste zaklampen kun je aan- of uitzetten met %1. <LINE> Alle zaklampen hebben batterijen nodig om te werken en maken je beter zichtbaar in het donker. <LINE> Zaklampen schrikken de monsters niet af.",
-  "SurvivalGuide_flashlights_title": "Zaklampen",
-  "SurvivalGuide_gas_refill_description": "Zonder benzine kan een voertuig niet rijden! Gebruik het menu %1 om benzine toe te voegen, als je een container met benzine in je inventaris hebt of naast een benzinepomp staat. <LINE> Je kunt elke vloeistofcontainer vullen met benzine uit een pomp met stroom. <LINE> Vergeet niet je brandstofmeter te controleren om te zien aan welke kant de tankdop zit.",
-  "SurvivalGuide_gas_refill_title": "Benzine tanken",
-  "SurvivalGuide_mechanics_menu_description": "Druk op %1 bij de motorkap van je voertuig, of gebruik het menu %2 en selecteer %3, om de staat van je voertuig te bekijken. Een voertuig in slechte staat heeft misschien reparaties nodig. <LINE> De vaardigheid Monteur maakt dit makkelijker! En geen vervelende reparatierekeningen achteraf.",
-  "SurvivalGuide_seasons_and_weather_description": "Niet alleen zombies vormen een bedreiging in het district Murray Downs. <LINE> Regen, sneeuw, mist en ander slecht weer kunnen je doen bevriezen of nat maken en het zicht verminderen, vooral in de winter. Vat geen kou!",
-  "SurvivalGuide_shouting_description": "Druk op %1 om te schreeuwen en zombies in de buurt aan te trekken. Doe dit terwijl je gehurkt zit en je fluistert. <LINE> Je kunt sommige voorwerpen gebruiken om meer lawaai te maken, zoals fluitjes, mondharmonica's en meer. <LINE> Ondanks berichten van het tegendeel geneest schreeuwen helaas het Murray-virus niet.",
-  "SurvivalGuide_shouting_description_joypad": "Druk op %1 en selecteer %2 om te schreeuwen en zombies in de buurt aan te trekken. Doe dit terwijl je gehurkt zit en je fluistert. <LINE> Je kunt sommige voorwerpen gebruiken om meer lawaai te maken, zoals fluitjes, mondharmonica's en meer. <LINE> Ondanks berichten van het tegendeel geneest schreeuwen helaas het Murray-virus niet.",
-  "SurvivalGuide_start_vehicle_description": "Als je in een voertuig zit en de sleutel hebt, gebruik dan %1 om de motor te starten. Gebruik %2%3%4%5 om te rijden en te sturen. Rij voorzichtig! Motorgeluid trekt zombies aan. <LINE> Het dashboard van een voertuig toont belangrijke informatie en laat je de deuren of de kofferbak ontgrendelen.",
-  "SurvivalGuide_vehicle_radial_menu_description": "Druk op %1 in of bij een voertuig om de opties te zien. <LINE> Hiermee kun je bijvoorbeeld benzine toevoegen, deuren vergrendelen of de ramen van de auto inslaan."
+  "SurvivalGuide_entrie15title": "#15 - NPC'S IN DE WERELD",
+  "SurvivalGuide_entrie16title": "#16 - JOUW NPC'S",
+  "SurvivalGuide_entrie17title": "#17 - NPC-FACTIES"
 }

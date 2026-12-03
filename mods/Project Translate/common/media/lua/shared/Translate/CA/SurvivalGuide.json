@@ -20,16 +20,7 @@
   "SurvivalGuide_TICS_Say": " /say o /s per parlar a volum normal <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper o /w per xiuxiuejar <BR>",
   "SurvivalGuide_TICS_Yell": " /yell o /y per cridar <BR>",
-  "SurvivalGuide_burn_corpse_description": "Massa cadàvers en una mateixa zona provoquen Malaltia. Manteniu %1 al costat d'un cadàver per arrossegar-lo. <LINE> Els cadàvers es poden enterrar en tombes o cremar amb benzina i una font de foc. <LINE> Això últim és millor per a l'esquena!",
-  "SurvivalGuide_cleaning_area_description": "L'apocalipsi pot ser un lloc ben brut. Feu servir %1 amb un líquid de neteja (p. ex., lleixiu, benzina) i una eina de neteja (p. ex., una esponja) per veure les opcions de neteja.",
-  "SurvivalGuide_flashlights_description": "Les llanternes equipades es poden encendre o apagar amb %1. <LINE> Totes les llanternes necessiten piles per funcionar i us fan més visibles a la foscor. <LINE> Les llanternes no espanten els monstres.",
-  "SurvivalGuide_flashlights_title": "Llanternes",
-  "SurvivalGuide_gas_refill_description": "Sense benzina, un vehicle no es pot moure! Feu servir el menú %1 per afegir benzina, si teniu un recipient amb benzina a l'inventari o sou al costat d'un sortidor de benzina. <LINE> Podeu omplir qualsevol recipient de líquids amb benzina d'un sortidor amb corrent. <LINE> Recordeu mirar l'indicador de combustible per saber a quin costat és el tap del dipòsit.",
-  "SurvivalGuide_gas_refill_title": "Reompliment de benzina",
-  "SurvivalGuide_mechanics_menu_description": "Premeu %1 al costat del capó del vostre vehicle, o feu servir el menú %2 i seleccioneu %3, per veure'n l'estat. Un vehicle en mal estat pot necessitar reparacions. <LINE> L'habilitat de Mecànica ho fa més fàcil! I després, cap factura de reparació desagradable.",
-  "SurvivalGuide_seasons_and_weather_description": "No només els zombis són una amenaça al districte de Murray Downs. <LINE> La pluja, la neu, la boira i altres condicions meteorològiques adverses us poden gelar o mullar, i reduir la visibilitat, sobretot a l'hivern. No us refredeu!",
-  "SurvivalGuide_shouting_description": "Premeu %1 per cridar i atraure els zombis propers. Si ho feu ajupit, xiuxiuejareu. <LINE> Podeu fer servir alguns objectes per fer sorolls més forts, com xiulets, harmòniques i més. <LINE> Malgrat els informes en sentit contrari, cridar, per desgràcia, no cura el virus Murray.",
-  "SurvivalGuide_shouting_description_joypad": "Premeu %1 i seleccioneu %2 per cridar i atraure els zombis propers. Si ho feu ajupit, xiuxiuejareu. <LINE> Podeu utilitzar alguns objectes per fer sorolls més forts, com xiulets, harmòniques i més. <LINE> Malgrat els rumors que diuen el contrari, cridar, per desgràcia, no cura el virus del Murray.",
-  "SurvivalGuide_start_vehicle_description": "Si sou en un vehicle i teniu la clau, feu servir %1 per arrencar el motor. Feu servir %2%3%4%5 per conduir i girar. Conduïu amb precaució! El soroll del motor atraurà els zombis. <LINE> El tauler d'un vehicle us mostrarà informació important i us permetrà desbloquejar les portes o el maleter.",
-  "SurvivalGuide_vehicle_radial_menu_description": "Premeu %1 dins o a prop d'un vehicle per veure'n les opcions. <LINE> Això us permetrà fer coses com afegir benzina, tancar les portes amb clau o trencar les finestres del cotxe."
+  "SurvivalGuide_entrie15title": "#15 - ELS NPC AL MÓN",
+  "SurvivalGuide_entrie16title": "#16 - ELS TEUS NPC",
+  "SurvivalGuide_entrie17title": "#17 - FACCIONS D'NPC"
 }

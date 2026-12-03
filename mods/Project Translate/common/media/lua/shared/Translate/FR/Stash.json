@@ -1,9 +1,5 @@
 {
   "Stash_AMRMap1_Text1": "Le prêtre du cimetière était très bien armé !!!",
-  "Stash_BBurgMap2_Text1": "centre communautaire",
-  "Stash_BBurgMap4_Text1": "caravane de maman",
-  "Stash_BBurgMap8_Text1": "Olive, j'ai déménagé ici, près de Moira Bend",
-  "Stash_BBurgMap8_Text2": "Maman était malade. Je ne voulais pas qu'elle se transforme",
   "Stash_EPR_Irvington_1": "SOUS-STATION D'IRVINGTON",
   "Stash_EPR_Irvington_2": "tout l'ouest de la ville",
   "Stash_EPR_Irvington_3": "disjoncteurs dans la cour nord",
@@ -23,15 +19,7 @@
   "Stash_EPR_RosewoodWater_2": "chaque robinet du comté",
   "Stash_EPR_RosewoodWater_3": "transformateurs sur le mur ouest",
   "Stash_EPR_UtilityMap": "Carte des services publics",
-  "Stash_EkronMap7_Text1": "Arcadia",
-  "Stash_EkronMap8_Text1": "route d'Arcadia",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
-  "Stash_LVMap2_Text1": "cadeau de maman",
-  "Stash_MarchRidgeMap5_Text2": "centre médical",
-  "Stash_MulMap17_Text3": "fais attention maman, papa est encore là",
-  "Stash_RiversideStashMap9_Text2": "essence",
-  "Stash_RosewoodStashMap3_Text11": "Ancienne maison de maman. on se retrouve là-bas x",
   "Stash_SandevistanBase_Text1": "zone interdite",
   "Stash_SandevistanBase_Text2": "défense d'entrer",
   "Stash_SandevistanEkron_Text1": "collège communautaire",
@@ -40,9 +28,5 @@
   "Stash_SandevistanLSU_Text2": "volontaires recherchés",
   "Stash_TableSawMap1_Text1": "Sexy !!!!",
   "Stash_TableSawMap2_Text2": "Ces porcs de gardiens de la tour de guet m'ont piqué mon magazine !",
-  "Stash_TableSawMap2_Text3": "Je le récupérerai, même si ça doit me coûter la vie !",
-  "Stash_WorldMap10_Text1": "ESSENCE",
-  "Stash_WorldMap3_Text1": "essence ici",
-  "Stash_WorldMap9_Text5": "Billabong Creek",
-  "Stash_WpMap2_Text2": "centre médical"
+  "Stash_TableSawMap2_Text3": "Je le récupérerai, même si ça doit me coûter la vie !"
 }

@@ -20,16 +20,7 @@
   "SurvivalGuide_TICS_Say": " /say eller /s for at tale med normal styrke <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper eller /w for at hviske <BR>",
   "SurvivalGuide_TICS_Yell": " /yell eller /y for at skrige <BR>",
-  "SurvivalGuide_burn_corpse_description": "For mange lig i ét område forårsager sygdom. Hold %1 nede ved siden af et lig for at trække det. <LINE> Lig kan begraves i grave eller brændes med benzin og en brandkilde. <LINE> Det sidste er bedre for din ryg!",
-  "SurvivalGuide_cleaning_area_description": "Apokalypsen kan være et rodet sted. Brug %1 med en rengøringsvæske (f.eks. blegemiddel, benzin) og et rengøringsredskab (f.eks. en svamp) for at se rengøringsmuligheder.",
-  "SurvivalGuide_flashlights_description": "Udrustede lommelygter kan tændes og slukkes med %1. <LINE> Alle lommelygter skal bruge batteri for at virke, og de gør dig mere synlig i mørket. <LINE> Lommelygter skræmmer ikke monstrene væk.",
-  "SurvivalGuide_flashlights_title": "Lommelygter",
-  "SurvivalGuide_gas_refill_description": "Uden benzin kan et køretøj ikke køre! Brug menuen %1 til at tilføje benzin, hvis du har en beholder med benzin i dit inventar eller står ved siden af en benzinpumpe. <LINE> Du kan fylde enhver væskebeholder med benzin fra en pumpe med strøm. <LINE> Husk at tjekke din brændstofmåler for at se, hvilken side tankdækslet sidder på.",
-  "SurvivalGuide_gas_refill_title": "Påfyldning af benzin",
-  "SurvivalGuide_mechanics_menu_description": "Tryk på %1 ved dit køretøjs motorhjelm, eller brug menuen %2 og vælg %3, for at se dit køretøjs stand. Et køretøj i dårlig stand kan trænge til reparation. <LINE> Færdigheden Mekaniker gør det nemmere! Og ingen ubehagelige reparationsregninger bagefter.",
-  "SurvivalGuide_seasons_and_weather_description": "Det er ikke kun zombier, der er en trussel i Murray Downs-distriktet. <LINE> Regn, sne, tåge og andre dårlige vejrforhold kan gøre dig kold eller våd og nedsætte sigtbarheden, især om vinteren. Pas på, du ikke bliver forkølet!",
-  "SurvivalGuide_shouting_description": "Tryk på %1 for at råbe og tiltrække zombier i nærheden. Gør du det, mens du sniger dig, hvisker du. <LINE> Du kan bruge nogle genstande til at lave højere lyde, f.eks. fløjter, mundharmonikaer og mere. <LINE> På trods af rygter om det modsatte kan råb desværre ikke kurere Murray-virussen.",
-  "SurvivalGuide_shouting_description_joypad": "Tryk på %1 og vælg %2 for at råbe og tiltrække zombier i nærheden. Gør du det, mens du sniger dig, hvisker du. <LINE> Du kan bruge nogle genstande til at lave højere lyde, f.eks. fløjter, mundharmonikaer og mere. <LINE> På trods af rygter om det modsatte kan råb desværre ikke kurere Murray-virussen.",
-  "SurvivalGuide_start_vehicle_description": "Hvis du sidder i et køretøj og har nøglen, så brug %1 til at starte motoren. Brug %2%3%4%5 til at køre og styre. Kør forsigtigt! Motorstøj tiltrækker zombier. <LINE> Et køretøjs instrumentbræt viser dig vigtige oplysninger og lader dig låse dørene eller bagagerummet op.",
-  "SurvivalGuide_vehicle_radial_menu_description": "Tryk på %1 i eller ved et køretøj for at se dets muligheder. <LINE> Her kan du blandt andet tilføje benzin, låse dørene eller smadre bilens ruder."
+  "SurvivalGuide_entrie15title": "#15 - NPC'ER I VERDENEN",
+  "SurvivalGuide_entrie16title": "#16 - DINE NPC'ER",
+  "SurvivalGuide_entrie17title": "#17 - NPC-FRAKTIONER"
 }

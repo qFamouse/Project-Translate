@@ -20,16 +20,7 @@
   "SurvivalGuide_TICS_Say": " /say oder /s zum Sprechen in normaler Lautstärke <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper oder /w zum Flüstern <BR>",
   "SurvivalGuide_TICS_Yell": " /yell oder /y zum Schreien <BR>",
-  "SurvivalGuide_burn_corpse_description": "Zu viele Leichen in einem Gebiet verursachen Krankheit. Halte %1 neben einer Leiche gedrückt, um sie zu ziehen. <LINE> Leichen können in Gräbern bestattet oder mit Benzin und einer Feuerquelle verbrannt werden. <LINE> Letzteres ist besser für deinen Rücken!",
-  "SurvivalGuide_cleaning_area_description": "Die Apokalypse kann ein schmutziger Ort sein. Verwende %1 mit einer Reinigungsflüssigkeit (z. B. Bleichmittel, Benzin) und einem Reinigungswerkzeug (z. B. einem Schwamm), um Reinigungsoptionen anzuzeigen.",
-  "SurvivalGuide_flashlights_description": "Ausgerüstete Taschenlampen können mit %1 an- oder ausgeschaltet werden. <LINE> Alle Taschenlampen benötigen Batteriestrom und machen dich im Dunkeln sichtbarer. <LINE> Taschenlampen schrecken die Monster nicht ab.",
-  "SurvivalGuide_flashlights_title": "Taschenlampen",
-  "SurvivalGuide_gas_refill_description": "Ohne Benzin kann sich ein Fahrzeug nicht bewegen! Verwende das %1-Menü, um Benzin hinzuzufügen, wenn du einen Behälter mit Benzin im Inventar hast oder neben einer Zapfsäule stehst. <LINE> Du kannst jeden Flüssigkeitsbehälter an einer mit Strom versorgten Zapfsäule mit Benzin füllen. <LINE> Denk daran, auf der Kraftstoffanzeige nachzusehen, auf welcher Seite sich der Tankdeckel befindet.",
-  "SurvivalGuide_gas_refill_title": "Benzin tanken",
-  "SurvivalGuide_mechanics_menu_description": "Drücke %1 an der Fahrzeughaube deines Fahrzeugs oder verwende das %2-Menü und wähle %3, um den Zustand deines Fahrzeugs anzuzeigen. Ein Fahrzeug in schlechtem Zustand muss eventuell repariert werden. <LINE> Die Fertigkeit Mechanik macht das leichter! Und danach gibt es keine bösen Reparaturrechnungen.",
-  "SurvivalGuide_seasons_and_weather_description": "Nicht nur Zombies sind eine Bedrohung im Bezirk Murray Downs. <LINE> Regen, Schnee, Nebel und andere widrige Wetterbedingungen können Sie auskühlen oder durchnässen und die Sicht verschlechtern, besonders im Winter. Erkälten Sie sich nicht!",
-  "SurvivalGuide_shouting_description": "Drücken Sie %1, um zu schreien und Zombies in der Nähe anzulocken. Wenn Sie dies geduckt tun, flüstern Sie stattdessen. <LINE> Mit manchen Gegenständen wie Pfeifen, Mundharmonikas und mehr können Sie lautere Geräusche erzeugen. <LINE> Entgegen anderslautenden Berichten heilt Schreien das Murray-Virus leider nicht.",
-  "SurvivalGuide_shouting_description_joypad": "Drücken Sie %1 und wählen Sie %2, um zu schreien und Zombies in der Nähe anzulocken. Wenn Sie dies geduckt tun, flüstern Sie stattdessen. <LINE> Mit manchen Gegenständen wie Pfeifen, Mundharmonikas und mehr können Sie lautere Geräusche erzeugen. <LINE> Entgegen anderslautenden Berichten heilt Schreien das Murray-Virus leider nicht.",
-  "SurvivalGuide_start_vehicle_description": "Wenn Sie in einem Fahrzeug sitzen und den Schlüssel haben, starten Sie den Motor mit %1. Mit %2%3%4%5 fahren und lenken Sie. Fahren Sie vorsichtig! Motorgeräusche locken Zombies an. <LINE> Das Armaturenbrett eines Fahrzeugs zeigt wichtige Informationen an und lässt Sie die Türen oder den Kofferraum entriegeln.",
-  "SurvivalGuide_vehicle_radial_menu_description": "Drücken Sie %1 in oder in der Nähe eines Fahrzeugs, um dessen Optionen anzuzeigen. <LINE> Damit können Sie unter anderem Benzin hinzufügen, Türen abschließen oder die Fenster des Autos einschlagen."
+  "SurvivalGuide_entrie15title": "#15 - NPCS IN DER WELT",
+  "SurvivalGuide_entrie16title": "#16 - DEINE NPCS",
+  "SurvivalGuide_entrie17title": "#17 - NPC-FRAKTIONEN"
 }

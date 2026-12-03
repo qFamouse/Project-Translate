@@ -1,17 +1,9 @@
 {
   "MapLabel_Blackwood": "BLACKWOOD",
-  "MapLabel_Brandenburg": "MOIRA BEND",
-  "MapLabel_EchoCreek": "BROKEN CREEK",
-  "MapLabel_Ekron": "ARCADIA",
-  "MapLabel_FallasLake": "BARMAH LAKES",
-  "MapLabel_Irvington": "TOOLAMBA",
-  "MapLabel_Louisville": "MURRAY JUNCTION",
-  "MapLabel_MarchRidge": "KIALLA DOWNS",
-  "MapLabel_Muldraugh": "BILLABONG CREEK",
-  "MapLabel_OhioRiver": "MURRAYJOKI",
-  "MapLabel_Riverside": "GOULBURN REACH",
-  "MapLabel_Rosewood": "WARANGA",
-  "MapLabel_SaltRiver": "GOULBURNJOKI",
-  "MapLabel_ValleyStation": "CONGUPNA",
-  "MapLabel_WestPoint": "REDGUM CROSSING"
+  "MapLabel_MaryWalker": "MARY WALKERIN<BR>LÄÄKEKESKUS",
+  "MapLabel_Tikitown": "TIKITOWN",
+  "MapLabel_Tikitown_Courthouse": "TIKITOWNIN<BR>OIKEUSTALO",
+  "MapLabel_Tikitown_Fairgrounds": "TIKITOWNIN<BR>MESSUALUE",
+  "MapLabel_Tikitown_Railyard": "TIKITOWNIN<BR>RADAN VARIKKO",
+  "MapLabel_Tikitown_Uni": "KENTUCKYN KORKEAKOULU<BR>TIKITOWNIN KAMPUS"
 }

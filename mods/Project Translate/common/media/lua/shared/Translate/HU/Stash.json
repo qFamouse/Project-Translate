@@ -1,9 +1,5 @@
 {
   "Stash_AMRMap1_Text1": "A temető papja nagyon jól fel volt fegyverkezve!!!",
-  "Stash_BBurgMap2_Text1": "közösségi központ",
-  "Stash_BBurgMap4_Text1": "anya lakókocsija",
-  "Stash_BBurgMap8_Text1": "Olive, ideköltöztem, Moira Bend közelébe",
-  "Stash_BBurgMap8_Text2": "Anya beteg volt. Nem akartam, hogy átforduljon",
   "Stash_EPR_Irvington_1": "IRVINGTON-I ALÁLLOMÁS",
   "Stash_EPR_Irvington_2": "az egész nyugati városrész",
   "Stash_EPR_Irvington_3": "megszakítók az északi telep mentén",
@@ -23,15 +19,7 @@
   "Stash_EPR_RosewoodWater_2": "minden csap a megyében",
   "Stash_EPR_RosewoodWater_3": "transzformátorok a nyugati falon",
   "Stash_EPR_UtilityMap": "Közműszolgáltatási térkép",
-  "Stash_EkronMap7_Text1": "Arcadia",
-  "Stash_EkronMap8_Text1": "út Arcadiába",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
-  "Stash_LVMap2_Text1": "ajándék anyától",
-  "Stash_MarchRidgeMap5_Text2": "orvosi központ",
-  "Stash_MulMap17_Text3": "vigyázz, anya, apa még itt van",
-  "Stash_RiversideStashMap9_Text2": "benzin",
-  "Stash_RosewoodStashMap3_Text11": "Anya régi háza. találkozunk ott x",
   "Stash_SandevistanBase_Text1": "korlátozott terület",
   "Stash_SandevistanBase_Text2": "belépni tilos",
   "Stash_SandevistanEkron_Text1": "közösségi főiskola",
@@ -40,9 +28,5 @@
   "Stash_SandevistanLSU_Text2": "önkéntesek jelentkezését várjuk",
   "Stash_TableSawMap1_Text1": "Dögös!!!!",
   "Stash_TableSawMap2_Text2": "Azok a mocskos börtönőrök az őrtoronyból elvették a magazinomat!",
-  "Stash_TableSawMap2_Text3": "Visszaszerzem, még ha az életembe kerül is!",
-  "Stash_WorldMap10_Text1": "BENZIN",
-  "Stash_WorldMap3_Text1": "benzin itt",
-  "Stash_WorldMap9_Text5": "Billabong Creek",
-  "Stash_WpMap2_Text2": "orvosi központ"
+  "Stash_TableSawMap2_Text3": "Visszaszerzem, még ha az életembe kerül is!"
 }

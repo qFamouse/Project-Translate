@@ -1,9 +1,5 @@
 {
   "Stash_AMRMap1_Text1": "Mezarlığın rahibi çok iyi silahlanmıştı!!!",
-  "Stash_BBurgMap2_Text1": "toplum merkezi",
-  "Stash_BBurgMap4_Text1": "annemin karavanı",
-  "Stash_BBurgMap8_Text1": "Olive, buraya taşındım, Moira Bend yakınlarına",
-  "Stash_BBurgMap8_Text2": "Annem hastaydı. Dönüşmesini istemedim",
   "Stash_EPR_Irvington_1": "IRVINGTON TRAFO MERKEZİ",
   "Stash_EPR_Irvington_2": "tüm batı yakası",
   "Stash_EPR_Irvington_3": "devre kesiciler kuzey sahasında",
@@ -23,15 +19,7 @@
   "Stash_EPR_RosewoodWater_2": "ilçedeki her musluk",
   "Stash_EPR_RosewoodWater_3": "trafolar batı duvarında",
   "Stash_EPR_UtilityMap": "Hizmet Şebekesi Haritası",
-  "Stash_EkronMap7_Text1": "Arcadia",
-  "Stash_EkronMap8_Text1": "Arcadia yolu",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
-  "Stash_LVMap2_Text1": "annemden hediye",
-  "Stash_MarchRidgeMap5_Text2": "sağlık merkezi",
-  "Stash_MulMap17_Text3": "dikkatli ol anne, baba hâlâ burada",
-  "Stash_RiversideStashMap9_Text2": "benzin",
-  "Stash_RosewoodStashMap3_Text11": "Annemin eski evi. orada görüşürüz x",
   "Stash_SandevistanBase_Text1": "yasak bölge",
   "Stash_SandevistanBase_Text2": "girmek yasak",
   "Stash_SandevistanEkron_Text1": "toplum koleji",
@@ -40,9 +28,5 @@
   "Stash_SandevistanLSU_Text2": "gönüllüler aranıyor",
   "Stash_TableSawMap1_Text1": "Seksi!!!!",
   "Stash_TableSawMap2_Text2": "Gözetleme kulesindeki şu hapishane domuzları dergimi aldı!",
-  "Stash_TableSawMap2_Text3": "Hayatım pahasına olsa da onu geri alacağım!",
-  "Stash_WorldMap10_Text1": "BENZİN",
-  "Stash_WorldMap3_Text1": "benzin burada",
-  "Stash_WorldMap9_Text5": "Billabong Creek",
-  "Stash_WpMap2_Text2": "sağlık merkezi"
+  "Stash_TableSawMap2_Text3": "Hayatım pahasına olsa da onu geri alacağım!"
 }

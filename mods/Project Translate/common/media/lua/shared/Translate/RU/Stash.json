@@ -1,9 +1,5 @@
 {
   "Stash_AMRMap1_Text1": "Кладбищенский священник был очень хорошо вооружён!!!",
-  "Stash_BBurgMap2_Text1": "общественный центр",
-  "Stash_BBurgMap4_Text1": "мамин трейлер",
-  "Stash_BBurgMap8_Text1": "Олив, я переехал сюда, недалеко от Мойра-Бенд",
-  "Stash_BBurgMap8_Text2": "Мама заболела. Я не хотел, чтобы она обратилась",
   "Stash_EPR_Irvington_1": "ПОДСТАНЦИЯ ИРВИНГТОНА",
   "Stash_EPR_Irvington_2": "весь западный край",
   "Stash_EPR_Irvington_3": "автоматы в северном дворе",
@@ -23,20 +19,8 @@
   "Stash_EPR_RosewoodWater_2": "каждый кран в округе",
   "Stash_EPR_RosewoodWater_3": "трансформаторы у западной стены",
   "Stash_EPR_UtilityMap": "Карта коммунальных служб",
-  "Stash_EkronMap7_Text1": "Аркадия",
-  "Stash_EkronMap8_Text1": "дорога на Аркадию",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "ТУЛАМБА",
-  "Stash_LVMap2_Text1": "подарок от мамы",
-  "Stash_MarchRidgeMap5_Text2": "медицинский центр",
-  "Stash_MulMap17_Text3": "будь осторожна, мама, папа всё ещё здесь",
-  "Stash_RiversideStashMap9_Text2": "бензин",
-  "Stash_RosewoodStashMap3_Text11": "Старый мамин дом. увидимся там x",
   "Stash_TableSawMap1_Text1": "Секси!!!!",
   "Stash_TableSawMap2_Text2": "Эти свиньи-тюремщики со сторожевой башни забрали мой журнал!",
-  "Stash_TableSawMap2_Text3": "Я верну его, даже если это будет стоить мне жизни!",
-  "Stash_WorldMap10_Text1": "БЕНЗИН",
-  "Stash_WorldMap3_Text1": "здесь бензин",
-  "Stash_WorldMap9_Text5": "Биллабонг-Крик",
-  "Stash_WpMap2_Text2": "медицинский центр"
+  "Stash_TableSawMap2_Text3": "Я верну его, даже если это будет стоить мне жизни!"
 }

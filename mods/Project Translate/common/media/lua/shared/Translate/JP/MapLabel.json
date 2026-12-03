@@ -1,17 +1,9 @@
 {
   "MapLabel_Blackwood": "BLACKWOOD",
-  "MapLabel_Brandenburg": "モイラ・ベンド",
-  "MapLabel_EchoCreek": "ブロークン・クリーク",
-  "MapLabel_Ekron": "アルカディア",
-  "MapLabel_FallasLake": "バーマー・レイクス",
-  "MapLabel_Irvington": "トゥーラムバ",
-  "MapLabel_Louisville": "マレー・ジャンクション",
-  "MapLabel_MarchRidge": "キアラ・ダウンズ",
-  "MapLabel_Muldraugh": "ビラボン・クリーク",
-  "MapLabel_OhioRiver": "マレー川",
-  "MapLabel_Riverside": "ゴールバーン・リーチ",
-  "MapLabel_Rosewood": "ワランガ",
-  "MapLabel_SaltRiver": "ゴールバーン川",
-  "MapLabel_ValleyStation": "コングプナ",
-  "MapLabel_WestPoint": "レッドガム・クロッシング"
+  "MapLabel_MaryWalker": "MARY WALKER<BR>医療センター",
+  "MapLabel_Tikitown": "TIKITOWN",
+  "MapLabel_Tikitown_Courthouse": "TIKITOWN<BR>裁判所",
+  "MapLabel_Tikitown_Fairgrounds": "TIKITOWN<BR>フェアグラウンド",
+  "MapLabel_Tikitown_Railyard": "TIKITOWN<BR>操車場",
+  "MapLabel_Tikitown_Uni": "ケンタッキー大学<BR>TIKITOWNキャンパス"
 }

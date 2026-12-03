@@ -1,16 +1,8 @@
 {
-  "MapLabel_Brandenburg": "MOIRA BEND",
-  "MapLabel_EchoCreek": "BROKEN CREEK",
-  "MapLabel_Ekron": "ARCADIA",
-  "MapLabel_FallasLake": "BARMAH LAKES",
-  "MapLabel_Irvington": "TOOLAMBA",
-  "MapLabel_Louisville": "默里枢纽",
-  "MapLabel_MarchRidge": "KIALLA DOWNS",
-  "MapLabel_Muldraugh": "BILLABONG CREEK",
-  "MapLabel_OhioRiver": "默里河",
-  "MapLabel_Riverside": "GOULBURN REACH",
-  "MapLabel_Rosewood": "WARANGA",
-  "MapLabel_SaltRiver": "GOULBURN RIVER",
-  "MapLabel_ValleyStation": "CONGUPNA",
-  "MapLabel_WestPoint": "REDGUM CROSSING"
+  "MapLabel_MaryWalker": "MARY WALKER<BR>医疗中心",
+  "MapLabel_Tikitown": "TIKITOWN",
+  "MapLabel_Tikitown_Courthouse": "TIKITOWN<BR>法院",
+  "MapLabel_Tikitown_Fairgrounds": "TIKITOWN<BR>游乐场",
+  "MapLabel_Tikitown_Railyard": "TIKITOWN<BR>铁路调车场",
+  "MapLabel_Tikitown_Uni": "肯塔基学院<BR>TIKITOWN校区"
 }

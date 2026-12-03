@@ -20,16 +20,7 @@
   "SurvivalGuide_TICS_Say": " /say o /s per parlare a volume normale <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper o /w per sussurrare <BR>",
   "SurvivalGuide_TICS_Yell": " /yell o /y per urlare <BR>",
-  "SurvivalGuide_burn_corpse_description": "Troppi cadaveri in una zona causano Malessere. Tieni premuto %1 accanto a un cadavere per trascinarlo. <LINE> I cadaveri possono essere seppelliti in una fossa o bruciati con benzina e una fonte di fuoco. <LINE> La seconda opzione fa meglio alla schiena!",
-  "SurvivalGuide_cleaning_area_description": "L'apocalisse può essere un posto sporco. Usa %1 con un detergente (ad es. Candeggina, Benzina) e uno strumento per pulire (ad es. una Spugna) per vedere le opzioni di pulizia.",
-  "SurvivalGuide_flashlights_description": "Le torce equipaggiate si possono accendere o spegnere con %1. <LINE> Tutte le torce hanno bisogno di batterie per funzionare e ti rendono più visibile al buio. <LINE> Le torce non spaventano i mostri.",
-  "SurvivalGuide_flashlights_title": "Torce",
-  "SurvivalGuide_gas_refill_description": "Senza benzina, un veicolo non può muoversi! Usa il menu %1 per aggiungere benzina, se hai nell'inventario un contenitore con benzina o ti trovi accanto a una pompa di benzina. <LINE> Puoi riempire qualsiasi Contenitore di liquidi con benzina da una pompa alimentata. <LINE> Ricordati di controllare l'indicatore del carburante per sapere da che lato si trova il tappo del serbatoio.",
-  "SurvivalGuide_gas_refill_title": "Rifornimento di benzina",
-  "SurvivalGuide_mechanics_menu_description": "Premi %1 accanto al cofano del veicolo, oppure usa il menu %2 e seleziona %3, per vedere le condizioni del veicolo. Un veicolo in cattive condizioni potrebbe aver bisogno di riparazioni. <LINE> L'abilità Meccanica rende tutto più facile! E niente brutte sorprese dal meccanico dopo.",
-  "SurvivalGuide_seasons_and_weather_description": "Non sono solo gli zombie a essere una minaccia nel distretto di Murray Downs. <LINE> Pioggia, neve, nebbia e altre condizioni meteorologiche avverse possono farti gelare o bagnare e ridurre la visibilità, soprattutto in inverno. Non prendere freddo!",
-  "SurvivalGuide_shouting_description": "Premi %1 per gridare e attirare gli zombie vicini. Fallo mentre sei accovacciato e sussurrerai. <LINE> Puoi usare alcuni oggetti per fare rumori più forti, come fischietti, armoniche e altro. <LINE> Nonostante le voci contrarie, purtroppo gridare non cura il virus di Murray.",
-  "SurvivalGuide_shouting_description_joypad": "Premi %1 e seleziona %2 per gridare e attirare gli zombie vicini. Fallo mentre sei accovacciato e sussurrerai. <LINE> Puoi usare alcuni oggetti per fare rumori più forti, come fischietti, armoniche e altro. <LINE> Nonostante le voci contrarie, purtroppo gridare non cura il virus di Murray.",
-  "SurvivalGuide_start_vehicle_description": "Se sei in un veicolo e hai la chiave, usa %1 per avviare il motore. Usa %2%3%4%5 per guidare e sterzare. Guida con prudenza! Il rumore del motore attirerà gli zombie. <LINE> Il cruscotto del veicolo ti mostrerà informazioni importanti e ti permetterà di sbloccare le portiere o il bagagliaio.",
-  "SurvivalGuide_vehicle_radial_menu_description": "Premi %1 dentro o vicino a un veicolo per vedere le sue opzioni. <LINE> Ti permetterà di fare cose come aggiungere benzina, chiudere le portiere o rompere i finestrini dell'auto."
+  "SurvivalGuide_entrie15title": "#15 - PNG NEL MONDO",
+  "SurvivalGuide_entrie16title": "#16 - I TUOI PNG",
+  "SurvivalGuide_entrie17title": "#17 - FAZIONI DEI PNG"
 }

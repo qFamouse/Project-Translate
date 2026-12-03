@@ -1,9 +1,5 @@
 {
   "Stash_AMRMap1_Text1": "Der Friedhofspriester war sehr gut bewaffnet!!!",
-  "Stash_BBurgMap2_Text1": "Gemeindezentrum",
-  "Stash_BBurgMap4_Text1": "Mamas Wohnwagen",
-  "Stash_BBurgMap8_Text1": "Olive, ich bin hierher gezogen, in die Nähe von Moira Bend",
-  "Stash_BBurgMap8_Text2": "Mama war krank. Ich wollte nicht, dass sie sich verwandelt",
   "Stash_EPR_Irvington_1": "UMSPANNWERK IRVINGTON",
   "Stash_EPR_Irvington_2": "das ganze Westende",
   "Stash_EPR_Irvington_3": "Sicherungen im Nordhof hinauf",
@@ -23,15 +19,7 @@
   "Stash_EPR_RosewoodWater_2": "jeder Wasserhahn im Landkreis",
   "Stash_EPR_RosewoodWater_3": "Transformatoren an der Westwand",
   "Stash_EPR_UtilityMap": "Karte der Versorgungsbetriebe",
-  "Stash_EkronMap7_Text1": "Arcadia",
-  "Stash_EkronMap8_Text1": "Straße nach Arcadia",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
-  "Stash_LVMap2_Text1": "Geschenk von Mama",
-  "Stash_MarchRidgeMap5_Text2": "Ärztezentrum",
-  "Stash_MulMap17_Text3": "sei vorsichtig, Mama, Papa ist immer noch hier",
-  "Stash_RiversideStashMap9_Text2": "Benzin",
-  "Stash_RosewoodStashMap3_Text11": "Mamas altes Zuhause. Wir sehen uns dort x",
   "Stash_SandevistanBase_Text1": "Sperrgebiet",
   "Stash_SandevistanBase_Text2": "Zutritt verboten",
   "Stash_SandevistanEkron_Text1": "Community College",
@@ -40,9 +28,5 @@
   "Stash_SandevistanLSU_Text2": "Freiwillige gesucht",
   "Stash_TableSawMap1_Text1": "Sexy!!!!",
   "Stash_TableSawMap2_Text2": "Diese Schweine von Wärtern im Wachturm haben mir meine Zeitschrift weggenommen!",
-  "Stash_TableSawMap2_Text3": "Ich hole sie mir zurück, koste es, was es wolle!",
-  "Stash_WorldMap10_Text1": "BENZIN",
-  "Stash_WorldMap3_Text1": "Benzin hier",
-  "Stash_WorldMap9_Text5": "Billabong Creek",
-  "Stash_WpMap2_Text2": "Ärztezentrum"
+  "Stash_TableSawMap2_Text3": "Ich hole sie mir zurück, koste es, was es wolle!"
 }

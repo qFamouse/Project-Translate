@@ -1,8 +1,4 @@
 {
-  "Stash_BBurgMap2_Text1": "centro comunitário",
-  "Stash_BBurgMap4_Text1": "trailer da mãe",
-  "Stash_BBurgMap8_Text1": "Olive, me mudei para cá, perto de Moira Bend",
-  "Stash_BBurgMap8_Text2": "A mãe estava doente. Eu não queria que ela virasse",
   "Stash_EPR_Irvington_1": "SUBESTAÇÃO DE IRVINGTON",
   "Stash_EPR_Irvington_2": "todo o lado oeste",
   "Stash_EPR_Irvington_3": "disjuntores no pátio norte",
@@ -22,23 +18,11 @@
   "Stash_EPR_RosewoodWater_2": "cada torneira do condado",
   "Stash_EPR_RosewoodWater_3": "transformadores na parede oeste",
   "Stash_EPR_UtilityMap": "Mapa de serviços públicos",
-  "Stash_EkronMap7_Text1": "Arcadia",
-  "Stash_EkronMap8_Text1": "estrada para Arcadia",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
-  "Stash_LVMap2_Text1": "presente da mãe",
-  "Stash_MarchRidgeMap5_Text2": "centro médico",
-  "Stash_MulMap17_Text3": "cuidado, mãe, o pai ainda está aqui",
-  "Stash_RiversideStashMap9_Text2": "gasolina",
-  "Stash_RosewoodStashMap3_Text11": "A velha casa da mãe. te vejo lá x",
   "Stash_SandevistanBase_Text1": "área restrita",
   "Stash_SandevistanBase_Text2": "entrada proibida",
   "Stash_SandevistanEkron_Text1": "faculdade comunitária",
   "Stash_SandevistanEkron_Text2": "estudo neural: voluntários",
   "Stash_SandevistanLSU_Text1": "estudo neural",
-  "Stash_SandevistanLSU_Text2": "voluntários procurados",
-  "Stash_WorldMap10_Text1": "GASOLINA",
-  "Stash_WorldMap3_Text1": "gasolina aqui",
-  "Stash_WorldMap9_Text5": "Billabong Creek",
-  "Stash_WpMap2_Text2": "centro médico"
+  "Stash_SandevistanLSU_Text2": "voluntários procurados"
 }

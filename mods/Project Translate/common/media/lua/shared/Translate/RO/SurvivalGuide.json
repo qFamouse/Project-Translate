@@ -20,16 +20,7 @@
   "SurvivalGuide_TICS_Say": " /say sau /s pentru a vorbi cu volum normal <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper sau /w pentru a șopti <BR>",
   "SurvivalGuide_TICS_Yell": " /yell sau /y pentru a țipa <BR>",
-  "SurvivalGuide_burn_corpse_description": "Prea multe cadavre într-o zonă provoacă Boală. Ține apăsat %1 lângă un cadavru pentru a-l trage. <LINE> Cadavrele pot fi îngropate în morminte sau arse cu benzină și o sursă de foc. <LINE> A doua variantă e mai bună pentru spatele tău!",
-  "SurvivalGuide_cleaning_area_description": "Apocalipsa poate fi un loc murdar. Folosește %1 cu un lichid de curățat (de ex. înălbitor, benzină) și o unealtă de curățat (de ex. un burete) pentru a vedea opțiunile de curățare.",
-  "SurvivalGuide_flashlights_description": "Lanternele echipate pot fi pornite sau oprite cu %1. <LINE> Toate lanternele au nevoie de baterie pentru a funcționa și te fac mai vizibil în întuneric. <LINE> Lanternele nu sperie monștrii.",
-  "SurvivalGuide_flashlights_title": "Lanterne",
-  "SurvivalGuide_gas_refill_description": "Fără benzină, un vehicul nu se poate mișca! Folosește meniul %1 pentru a adăuga benzină, dacă ai în inventar un recipient cu benzină sau ești lângă o pompă de benzină. <LINE> Poți umple orice recipient pentru lichide cu benzină de la o pompă alimentată cu curent. <LINE> Nu uita să te uiți la indicatorul de combustibil pentru a vedea de ce parte se află capacul rezervorului.",
-  "SurvivalGuide_gas_refill_title": "Alimentare cu benzină",
-  "SurvivalGuide_mechanics_menu_description": "Apasă %1 lângă capota vehiculului sau folosește meniul %2 și selectează %3 pentru a vedea starea vehiculului. Un vehicul în stare proastă poate avea nevoie de reparații. <LINE> Abilitatea Mecanică face asta mai ușor! Și fără facturi neplăcute de reparații după aceea.",
-  "SurvivalGuide_seasons_and_weather_description": "Nu doar zombii sunt o amenințare în districtul Murray Downs. <LINE> Ploaia, ninsoarea, ceața și alte condiții meteo nefavorabile te pot îngheța sau uda și scad vizibilitatea, mai ales iarna. Ai grijă să nu răcești!",
-  "SurvivalGuide_shouting_description": "Apasă %1 pentru a striga și a atrage zombii din apropiere. Dacă faci asta ghemuit, vei șoptit. <LINE> Poți folosi anumite obiecte pentru a face zgomote mai puternice, precum fluiere, muzicuțe și altele. <LINE> În ciuda zvonurilor contrare, strigatul, din păcate, nu vindecă virusul Murray.",
-  "SurvivalGuide_shouting_description_joypad": "Apasă %1 și selectează %2 pentru a striga și a atrage zombii din apropiere. Dacă faci asta ghemuit, vei șoptit. <LINE> Poți folosi anumite obiecte pentru a face zgomote mai puternice, precum fluiere, muzicuțe și altele. <LINE> În ciuda zvonurilor contrare, strigatul, din păcate, nu vindecă virusul Murray.",
-  "SurvivalGuide_start_vehicle_description": "Dacă ești într-un vehicul și ai cheia lui, folosește %1 pentru a porni motorul. Folosește %2%3%4%5 pentru a conduce și a vira. Condu cu precauție! Zgomotul motorului va atrage zombii. <LINE> Bordul vehiculului îți va arăta informații importante și îți va permite să deblochezi ușile sau portbagajul.",
-  "SurvivalGuide_vehicle_radial_menu_description": "Apasă %1 în sau lângă un vehicul pentru a vedea opțiunile acestuia. <LINE> Astfel poți face lucruri precum adăugarea de benzină, încuierea ușilor sau spargerea geamurilor mașinii."
+  "SurvivalGuide_entrie15title": "#15 - NPC-URI ÎN LUME",
+  "SurvivalGuide_entrie16title": "#16 - NPC-URILE TALE",
+  "SurvivalGuide_entrie17title": "#17 - FACȚIUNI NPC"
 }

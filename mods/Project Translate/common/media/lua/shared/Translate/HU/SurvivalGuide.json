@@ -20,16 +20,7 @@
   "SurvivalGuide_TICS_Say": " /say vagy /s a normál hangerejű beszédhez <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper vagy /w a suttogáshoz <BR>",
   "SurvivalGuide_TICS_Yell": " /yell vagy /y a kiabáláshoz <BR>",
-  "SurvivalGuide_burn_corpse_description": "Ha túl sok holttest van egy területen, betegséget okoz. Tartsd lenyomva a(z) %1 gombot egy holttest mellett, hogy elhúzd. <LINE> A holttesteket sírba lehet temetni, vagy benzinnel és tűzforrással el lehet égetni. <LINE> Az utóbbi jobb a hátadnak!",
-  "SurvivalGuide_cleaning_area_description": "Az apokalipszis koszos hely lehet. Használd a(z) %1 gombot tisztítófolyadékkal (pl. fehérítő, benzin) és tisztítóeszközzel (pl. szivacs) a takarítási lehetőségek megtekintéséhez.",
-  "SurvivalGuide_flashlights_description": "A felszerelt zseblámpákat a(z) %1 gombbal lehet be- vagy kikapcsolni. <LINE> Minden zseblámpának elemre van szüksége a működéshez, és láthatóbbá tesznek a sötétben. <LINE> A zseblámpák nem riasztják el a szörnyeket.",
-  "SurvivalGuide_flashlights_title": "Zseblámpák",
-  "SurvivalGuide_gas_refill_description": "Benzin nélkül a jármű nem tud mozogni! A(z) %1 menüvel adj hozzá benzint, ha van benzines tárolód a készletedben, vagy egy benzinkút-töltőoszlop mellett állsz. <LINE> Bármilyen folyadéktárolót megtölthetsz benzinnel egy áram alatt lévő töltőoszlopból. <LINE> Ne felejtsd el ellenőrizni az üzemanyagszintjelzőt, hogy lásd, a jármű melyik oldalán van a tanksapka.",
-  "SurvivalGuide_gas_refill_title": "Benzin utántöltése",
-  "SurvivalGuide_mechanics_menu_description": "Nyomd meg a(z) %1 gombot a jármű motorháztetője mellett, vagy használd a(z) %2 menüt, és válaszd a(z) %3 lehetőséget a jármű állapotának megtekintéséhez. A rossz állapotú járműnek javításra lehet szüksége. <LINE> A Szerelő képesség ezt megkönnyíti! És utána nincsenek kellemetlen javítási számlák.",
-  "SurvivalGuide_seasons_and_weather_description": "Nem csak a zombik jelentenek veszélyt Murray Downs körzetében. <LINE> Az eső, a hó, a köd és más kedvezőtlen időjárási körülmények átfagyaszthatnak vagy megáztathatnak, és csökkentik a látótávolságot, főleg télen. Ne fázzon meg!",
-  "SurvivalGuide_shouting_description": "Nyomja meg a(z) %1 gombot a kiabáláshoz, ami odacsalogatja a közelben lévő zombikat. Guggolva suttogni fog. <LINE> Egyes tárgyakkal hangosabb zajt is csaphat, például sípokkal, szájharmonikákkal és másokkal. <LINE> A szóbeszéddel ellentétben a kiabálás sajnos nem gyógyítja a Murray-vírust.",
-  "SurvivalGuide_shouting_description_joypad": "Nyomja meg a(z) %1 gombot, és válassza a(z) %2 lehetőséget a kiabáláshoz, ami odacsalogatja a közelben lévő zombikat. Guggolva suttogni fog. <LINE> Egyes tárgyakkal hangosabb zajt is csaphat, például sípokkal, szájharmonikákkal és másokkal. <LINE> A szóbeszéddel ellentétben a kiabálás sajnos nem gyógyítja a Murray-vírust.",
-  "SurvivalGuide_start_vehicle_description": "Ha járműben ül, és megvan a kulcsa, a(z) %1 gombbal indíthatja be a motort. A(z) %2%3%4%5 gombokkal vezethet és kormányozhat. Vezessen óvatosan! A motorzaj odacsalogatja a zombikat. <LINE> A jármű műszerfala fontos információkat mutat, és lehetővé teszi az ajtók vagy a csomagtartó nyitását.",
-  "SurvivalGuide_vehicle_radial_menu_description": "Nyomja meg a(z) %1 gombot járműben vagy annak közelében a lehetőségek megtekintéséhez. <LINE> Ezzel például benzint adhat hozzá, zárhatja az ajtókat, vagy betörheti az autó ablakait."
+  "SurvivalGuide_entrie15title": "#15 - NPC-K A VILÁGBAN",
+  "SurvivalGuide_entrie16title": "#16 - AZ ÖN NPC-I",
+  "SurvivalGuide_entrie17title": "#17 - NPC-FRAKCIÓK"
 }

@@ -1,9 +1,5 @@
 {
   "Stash_AMRMap1_Text1": "Presten på kirkegården var veldig godt bevæpnet!!!",
-  "Stash_BBurgMap2_Text1": "samfunnshus",
-  "Stash_BBurgMap4_Text1": "mammas campingvogn",
-  "Stash_BBurgMap8_Text1": "Olive, jeg har flyttet hit, nær Moira Bend",
-  "Stash_BBurgMap8_Text2": "Mamma var syk. Jeg ville ikke at hun skulle bli smittet",
   "Stash_EPR_Irvington_1": "IRVINGTON TRANSFORMATORSTASJON",
   "Stash_EPR_Irvington_2": "hele vestenden",
   "Stash_EPR_Irvington_3": "sikringer oppover nordtomta",
@@ -23,15 +19,7 @@
   "Stash_EPR_RosewoodWater_2": "hver eneste kran i fylket",
   "Stash_EPR_RosewoodWater_3": "transformatorer på vestveggen",
   "Stash_EPR_UtilityMap": "Kart over tekniske tjenester",
-  "Stash_EkronMap7_Text1": "Arcadia",
-  "Stash_EkronMap8_Text1": "veien til Arcadia",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
-  "Stash_LVMap2_Text1": "gave fra mamma",
-  "Stash_MarchRidgeMap5_Text2": "legesenter",
-  "Stash_MulMap17_Text3": "vær forsiktig mamma, pappa er fortsatt her",
-  "Stash_RiversideStashMap9_Text2": "bensin",
-  "Stash_RosewoodStashMap3_Text11": "Mammas gamle sted. sees der x",
   "Stash_SandevistanBase_Text1": "avsperret område",
   "Stash_SandevistanBase_Text2": "adgang forbudt",
   "Stash_SandevistanEkron_Text1": "lokal høyskole",
@@ -40,9 +28,5 @@
   "Stash_SandevistanLSU_Text2": "frivillige ønskes",
   "Stash_TableSawMap1_Text1": "Sexy!!!!",
   "Stash_TableSawMap2_Text2": "Esos cerdos carceleros de la torre de vigilancia se han quedado con mi revista!",
-  "Stash_TableSawMap2_Text3": "La recuperaré aunque me cueste la vida!",
-  "Stash_WorldMap10_Text1": "BENSIN",
-  "Stash_WorldMap3_Text1": "bensin her",
-  "Stash_WorldMap9_Text5": "Billabong Creek",
-  "Stash_WpMap2_Text2": "legesenter"
+  "Stash_TableSawMap2_Text3": "La recuperaré aunque me cueste la vida!"
 }

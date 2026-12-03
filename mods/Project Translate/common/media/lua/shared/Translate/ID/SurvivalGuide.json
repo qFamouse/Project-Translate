@@ -20,16 +20,7 @@
   "SurvivalGuide_TICS_Say": " /say atau /s untuk berbicara dengan volume normal <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper atau /w untuk berbisik <BR>",
   "SurvivalGuide_TICS_Yell": " /yell atau /y untuk berteriak <BR>",
-  "SurvivalGuide_burn_corpse_description": "Terlalu banyak mayat di satu area menyebabkan Penyakit. Tahan %1 di samping mayat untuk menyeretnya. <LINE> Mayat bisa dikubur di kuburan atau dibakar dengan bensin dan sumber api. <LINE> Cara yang terakhir lebih baik untuk punggungmu!",
-  "SurvivalGuide_cleaning_area_description": "Kiamat bisa jadi tempat yang berantakan. Gunakan %1 dengan cairan pembersih (mis. Pemutih, Bensin) dan alat pembersih (mis. Spons) untuk melihat opsi pembersihan.",
-  "SurvivalGuide_flashlights_description": "Senter yang dipegang bisa dinyalakan atau dimatikan dengan %1. <LINE> Semua senter membutuhkan daya baterai agar berfungsi, dan membuatmu lebih terlihat dalam gelap. <LINE> Senter tidak menakuti monster.",
-  "SurvivalGuide_flashlights_title": "Senter",
-  "SurvivalGuide_gas_refill_description": "Tanpa Bensin, kendaraan tidak bisa bergerak! Gunakan menu %1 untuk Tambah Bensin, jika kamu punya wadah berisi Bensin di inventaris atau berada di samping pompa bensin. <LINE> Kamu bisa mengisi Wadah Cairan apa pun dengan Bensin dari pompa yang menyala. <LINE> Ingat untuk memeriksa indikator bahan bakar untuk melihat di sisi mana tutup tangki bensin berada.",
-  "SurvivalGuide_gas_refill_title": "Isi Ulang Bensin",
-  "SurvivalGuide_mechanics_menu_description": "Tekan %1 di dekat kap mesin kendaraanmu, atau gunakan menu %2 dan pilih %3, untuk melihat kondisi kendaraanmu. Kendaraan dalam kondisi buruk mungkin perlu diperbaiki. <LINE> Keterampilan Mekanik membuatnya lebih mudah! Dan tanpa tagihan perbaikan yang menyebalkan setelahnya.",
-  "SurvivalGuide_seasons_and_weather_description": "Bukan hanya zombie yang menjadi ancaman di distrik Murray Downs. <LINE> Hujan, salju, kabut, dan kondisi cuaca buruk lainnya bisa membuatmu kedinginan atau basah, dan mengurangi jarak pandang, terutama di musim dingin. Jangan sampai masuk angin!",
-  "SurvivalGuide_shouting_description": "Tekan %1 untuk berteriak dan menarik zombie di dekatmu. Lakukan ini sambil berjongkok dan kamu akan berbisik. <LINE> Kamu bisa menggunakan beberapa barang untuk membuat suara lebih keras, seperti peluit, harmonika, dan lainnya. <LINE> Meski ada laporan yang mengatakan sebaliknya, berteriak sayangnya tidak menyembuhkan Virus Murray.",
-  "SurvivalGuide_shouting_description_joypad": "Tekan %1 dan pilih %2 untuk berteriak dan menarik zombie di dekatmu. Lakukan ini sambil berjongkok dan kamu akan berbisik. <LINE> Kamu bisa menggunakan beberapa barang untuk membuat suara lebih keras, seperti peluit, harmonika, dan lainnya. <LINE> Meski ada laporan yang mengatakan sebaliknya, berteriak sayangnya tidak menyembuhkan Virus Murray.",
-  "SurvivalGuide_start_vehicle_description": "Jika kamu berada di dalam kendaraan dan memiliki kuncinya, gunakan %1 untuk menyalakan mesin. Gunakan %2%3%4%5 untuk mengemudi dan membelok. Berkendaralah dengan hati-hati! Suara mesin akan menarik zombie. <LINE> Dasbor kendaraan akan menampilkan informasi penting, dan memungkinkanmu membuka kunci pintu atau bagasi.",
-  "SurvivalGuide_vehicle_radial_menu_description": "Tekan %1 di dalam atau dekat kendaraan untuk melihat opsinya. <LINE> Ini memungkinkanmu melakukan hal seperti Tambah Bensin, mengunci pintu, atau memecahkan jendela mobil."
+  "SurvivalGuide_entrie15title": "#15 - NPC DI DUNIA",
+  "SurvivalGuide_entrie16title": "#16 - NPC ANDA",
+  "SurvivalGuide_entrie17title": "#17 - FAKSI NPC"
 }

@@ -1,17 +1,9 @@
 {
   "MapLabel_Blackwood": "БЛЭКВУД",
-  "MapLabel_Brandenburg": "МОЙРА-БЕНД",
-  "MapLabel_EchoCreek": "БРОКЕН-КРИК",
-  "MapLabel_Ekron": "АРКАДИЯ",
-  "MapLabel_FallasLake": "БАРМА-ЛЕЙКС",
-  "MapLabel_Irvington": "ТУЛАМБА",
-  "MapLabel_Louisville": "MURRAY JUNCTION",
-  "MapLabel_MarchRidge": "КИАЛЛА-ДАУНС",
-  "MapLabel_Muldraugh": "БИЛЛАБОНГ-КРИК",
-  "MapLabel_OhioRiver": "РЕКА МЮРРЕЙ",
-  "MapLabel_Riverside": "ГОЛБЕРН-РИЧ",
-  "MapLabel_Rosewood": "ВАРАНГА",
-  "MapLabel_SaltRiver": "РЕКА ГОЛБЕРН",
-  "MapLabel_ValleyStation": "КОНГУПНА",
-  "MapLabel_WestPoint": "РЕДГАМ-КРОССИНГ"
+  "MapLabel_MaryWalker": "МЕДИЦИНСКИЙ ЦЕНТР<BR>МЭРИ УОКЕР",
+  "MapLabel_Tikitown": "ТИКИТАУН",
+  "MapLabel_Tikitown_Courthouse": "СУД<BR>ТИКИТАУНА",
+  "MapLabel_Tikitown_Fairgrounds": "ЯРМАРОЧНАЯ ПЛОЩАДЬ<BR>ТИКИТАУНА",
+  "MapLabel_Tikitown_Railyard": "ЖЕЛЕЗНОДОРОЖНОЕ ДЕПО<BR>ТИКИТАУНА",
+  "MapLabel_Tikitown_Uni": "КОЛЛЕДЖ КЕНТУККИ<BR>КАМПУС ТИКИТАУНА"
 }

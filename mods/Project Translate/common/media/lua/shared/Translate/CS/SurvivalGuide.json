@@ -20,16 +20,7 @@
   "SurvivalGuide_TICS_Say": " /say nebo /s pro mluvení normální hlasitostí <BR>",
   "SurvivalGuide_TICS_Whisper": " /whisper nebo /w pro šeptání <BR>",
   "SurvivalGuide_TICS_Yell": " /yell nebo /y pro křik <BR>",
-  "SurvivalGuide_burn_corpse_description": "Příliš mnoho mrtvol na jednom místě způsobuje nemoc. Podržte %1 u mrtvoly a odtáhnete ji. <LINE> Mrtvoly lze pohřbít do hrobů nebo spálit pomocí benzínu a zdroje ohně. <LINE> To druhé je lepší pro vaše záda!",
-  "SurvivalGuide_cleaning_area_description": "Apokalypsa může být špinavá. Použijte %1 s čisticím prostředkem (např. bělidlem, benzínem) a čisticím nástrojem (např. houbou) a zobrazí se možnosti čištění.",
-  "SurvivalGuide_flashlights_description": "Vybavenou baterku lze zapnout nebo vypnout pomocí %1. <LINE> Všechny baterky potřebují k provozu baterie a ve tmě vás učiní viditelnějšími. <LINE> Baterky monstra neodplaší.",
-  "SurvivalGuide_flashlights_title": "Baterky",
-  "SurvivalGuide_gas_refill_description": "Bez benzínu se vozidlo nepohne! Pomocí nabídky %1 můžete přidat benzín, pokud máte v inventáři nádobu s benzínem nebo stojíte u benzínového čerpadla. <LINE> Libovolnou nádobu na tekutiny můžete naplnit benzínem z čerpadla s elektřinou. <LINE> Nezapomeňte se podívat na palivoměr, abyste zjistili, na které straně je víčko nádrže.",
-  "SurvivalGuide_gas_refill_title": "Doplnění benzínu",
-  "SurvivalGuide_mechanics_menu_description": "Stiskněte %1 u kapoty vozidla, nebo použijte nabídku %2 a vyberte %3, abyste zjistili stav vozidla. Vozidlo ve špatném stavu může potřebovat opravu. <LINE> S dovedností Mechanika je to snazší! A žádné nepříjemné účty za opravu.",
-  "SurvivalGuide_seasons_and_weather_description": "V okrese Murray Downs nejsou hrozbou jen zombie. <LINE> Déšť, sníh, mlha a další nepříznivé počasí vás mohou podchladit nebo promočit a snížit viditelnost, zejména v zimě. Nenastydněte!",
-  "SurvivalGuide_shouting_description": "Stiskněte %1 pro vykřiknutí a přilákání zombie v okolí. Pokud to uděláte v podřepu, budete šeptat. <LINE> Některé předměty, například píšťalky, harmoniky a další, vydávají hlasitější zvuky. <LINE> Navzdory opačným zprávám výkřiky bohužel Murray Virus nevyléčí.",
-  "SurvivalGuide_shouting_description_joypad": "Stiskněte %1 a vyberte %2 pro vykřiknutí a přilákání zombie v okolí. Pokud to uděláte v podřepu, budete šeptat. <LINE> Některé předměty, například píšťalky, harmoniky a další, vydávají hlasitější zvuky. <LINE> Navzdory opačným zprávám výkřiky bohužel Murray Virus nevyléčí.",
-  "SurvivalGuide_start_vehicle_description": "Pokud sedíte ve vozidle a máte jeho klíč, nastartujte motor pomocí %1. K řízení a zatáčení použijte %2%3%4%5. Jezděte opatrně! Zvuk motoru přitahuje zombie. <LINE> Palubní deska vozidla zobrazuje důležité informace a umožňuje odemknout dveře nebo kufr.",
-  "SurvivalGuide_vehicle_radial_menu_description": "Stiskněte %1 ve vozidle nebo poblíž něj pro zobrazení jeho možností. <LINE> Můžete tak například přidat benzín, zamknout dveře nebo rozbít okna auta."
+  "SurvivalGuide_entrie15title": "#15 - NPC VE SVĚTĚ",
+  "SurvivalGuide_entrie16title": "#16 - VAŠE NPC",
+  "SurvivalGuide_entrie17title": "#17 - FRAKCE NPC"
 }

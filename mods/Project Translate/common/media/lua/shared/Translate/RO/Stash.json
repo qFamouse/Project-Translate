@@ -1,9 +1,5 @@
 {
   "Stash_AMRMap1_Text1": "Preotul cimitirului era foarte bine înarmat!!!",
-  "Stash_BBurgMap2_Text1": "centrul comunitar",
-  "Stash_BBurgMap4_Text1": "rulota mamei",
-  "Stash_BBurgMap8_Text1": "Olive, m-am mutat aici, lângă Moira Bend",
-  "Stash_BBurgMap8_Text2": "Mama era bolnavă. Nu am vrut să se transforme",
   "Stash_EPR_Irvington_1": "SUBSTAȚIA IRVINGTON",
   "Stash_EPR_Irvington_2": "tot capătul de vest",
   "Stash_EPR_Irvington_3": "disjunctoare pe curtea de nord",
@@ -23,15 +19,7 @@
   "Stash_EPR_RosewoodWater_2": "fiecare robinet din comitat",
   "Stash_EPR_RosewoodWater_3": "transformatoare pe peretele de vest",
   "Stash_EPR_UtilityMap": "Harta serviciilor de utilități",
-  "Stash_EkronMap7_Text1": "Arcadia",
-  "Stash_EkronMap8_Text1": "drumul spre Arcadia",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
-  "Stash_LVMap2_Text1": "cadou de la mama",
-  "Stash_MarchRidgeMap5_Text2": "centrul medical",
-  "Stash_MulMap17_Text3": "ai grijă, mamă, tata încă e aici",
-  "Stash_RiversideStashMap9_Text2": "benzină",
-  "Stash_RosewoodStashMap3_Text11": "Vechea casă a mamei. ne vedem acolo x",
   "Stash_SandevistanBase_Text1": "zonă restricționată",
   "Stash_SandevistanBase_Text2": "intrarea interzisă",
   "Stash_SandevistanEkron_Text1": "colegiu comunitar",
@@ -40,9 +28,5 @@
   "Stash_SandevistanLSU_Text2": "căutăm voluntari",
   "Stash_TableSawMap1_Text1": "Sexy!!!!",
   "Stash_TableSawMap2_Text2": "Porcii ăia de temnicieri din turnul de pază mi-au luat revista!",
-  "Stash_TableSawMap2_Text3": "O voi recupera chiar dacă îmi costă viața!",
-  "Stash_WorldMap10_Text1": "BENZINĂ",
-  "Stash_WorldMap3_Text1": "benzină aici",
-  "Stash_WorldMap9_Text5": "Billabong Creek",
-  "Stash_WpMap2_Text2": "centrul medical"
+  "Stash_TableSawMap2_Text3": "O voi recupera chiar dacă îmi costă viața!"
 }

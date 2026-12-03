@@ -1,8 +1,4 @@
 {
-  "Stash_BBurgMap2_Text1": "centro comunitario",
-  "Stash_BBurgMap4_Text1": "caravana de mamá",
-  "Stash_BBurgMap8_Text1": "Olive, me he mudado aquí, cerca de Moira Bend",
-  "Stash_BBurgMap8_Text2": "Mamá estaba enferma. No quería que se convirtiera",
   "Stash_EPR_Irvington_1": "SUBESTACIÓN DE IRVINGTON",
   "Stash_EPR_Irvington_2": "todo el extremo oeste",
   "Stash_EPR_Irvington_3": "disyuntores por el patio norte",
@@ -22,17 +18,5 @@
   "Stash_EPR_RosewoodWater_2": "todos los grifos del condado",
   "Stash_EPR_RosewoodWater_3": "transformadores en el muro oeste",
   "Stash_EPR_UtilityMap": "Mapa de servicios públicos",
-  "Stash_EkronMap7_Text1": "Arcadia",
-  "Stash_EkronMap8_Text1": "carretera a Arcadia",
-  "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
-  "Stash_LVMap2_Text1": "regalo de mamá",
-  "Stash_MarchRidgeMap5_Text2": "centro médico",
-  "Stash_MulMap17_Text3": "ten cuidado, mamá, papá sigue aquí",
-  "Stash_RiversideStashMap9_Text2": "gasolina",
-  "Stash_RosewoodStashMap3_Text11": "La casa vieja de mamá. nos vemos allí x",
-  "Stash_WorldMap10_Text1": "GASOLINA",
-  "Stash_WorldMap3_Text1": "gasolina aquí",
-  "Stash_WorldMap9_Text5": "Billabong Creek",
-  "Stash_WpMap2_Text2": "centro médico"
+  "Stash_HeroRelicMap": "Hero_Relic_Map"
 }

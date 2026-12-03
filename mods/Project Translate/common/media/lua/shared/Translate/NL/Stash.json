@@ -1,9 +1,5 @@
 {
   "Stash_AMRMap1_Text1": "De priester van de begraafplaats was zwaar bewapend!!!",
-  "Stash_BBurgMap2_Text1": "buurthuis",
-  "Stash_BBurgMap4_Text1": "de caravan van mam",
-  "Stash_BBurgMap8_Text1": "Olive, ik ben hierheen verhuisd, bij Moira Bend",
-  "Stash_BBurgMap8_Text2": "Mam was ziek. Ik wilde niet dat ze zou veranderen",
   "Stash_EPR_Irvington_1": "IRVINGTON-ONDERSTATION",
   "Stash_EPR_Irvington_2": "het hele westelijke deel",
   "Stash_EPR_Irvington_3": "stroomonderbrekers aan de noordkant van het terrein",
@@ -23,15 +19,7 @@
   "Stash_EPR_RosewoodWater_2": "elke kraan in het hele district",
   "Stash_EPR_RosewoodWater_3": "transformatoren aan de westmuur",
   "Stash_EPR_UtilityMap": "Kaart van nutsvoorzieningen",
-  "Stash_EkronMap7_Text1": "Arcadia",
-  "Stash_EkronMap8_Text1": "weg naar Arcadia",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "TOOLAMBA",
-  "Stash_LVMap2_Text1": "cadeau van mam",
-  "Stash_MarchRidgeMap5_Text2": "medisch centrum",
-  "Stash_MulMap17_Text3": "pas op mam, pap is er nog",
-  "Stash_RiversideStashMap9_Text2": "benzine",
-  "Stash_RosewoodStashMap3_Text11": "Mams oude huis. tot daar x",
   "Stash_SandevistanBase_Text1": "verboden toegang",
   "Stash_SandevistanBase_Text2": "blijf weg",
   "Stash_SandevistanEkron_Text1": "gemeenschapscollege",
@@ -40,9 +28,5 @@
   "Stash_SandevistanLSU_Text2": "vrijwilligers gezocht",
   "Stash_TableSawMap1_Text1": "Sexy!!!!",
   "Stash_TableSawMap2_Text2": "Esos cerdos carceleros de la torre de vigilancia se han quedado con mi revista!",
-  "Stash_TableSawMap2_Text3": "La recuperaré aunque me cueste la vida!",
-  "Stash_WorldMap10_Text1": "BENZINE",
-  "Stash_WorldMap3_Text1": "benzine hier",
-  "Stash_WorldMap9_Text5": "Billabong Creek",
-  "Stash_WpMap2_Text2": "medisch centrum"
+  "Stash_TableSawMap2_Text3": "La recuperaré aunque me cueste la vida!"
 }

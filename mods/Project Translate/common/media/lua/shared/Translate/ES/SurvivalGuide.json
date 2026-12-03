@@ -1,14 +1,5 @@
 {
-  "SurvivalGuide_burn_corpse_description": "Demasiados cadáveres en una zona provocan enfermedad. Mantén %1 junto a un cadáver para arrastrarlo. <LINE> Los cadáveres pueden enterrarse en tumbas o quemarse con gasolina y una fuente de fuego. <LINE> ¡Lo segundo es mejor para tu espalda!",
-  "SurvivalGuide_cleaning_area_description": "El apocalipsis puede ser un lugar desastroso. Usa %1 con un líquido de limpieza (p. ej., lejía, gasolina) y una herramienta de limpieza (p. ej., una esponja) para ver las opciones de limpieza.",
-  "SurvivalGuide_flashlights_description": "Las linternas equipadas pueden encenderse o apagarse con %1. <LINE> Todas las linternas necesitan pilas para funcionar y te hacen más visible en la oscuridad. <LINE> Las linternas no ahuyentan a los monstruos.",
-  "SurvivalGuide_flashlights_title": "Linternas",
-  "SurvivalGuide_gas_refill_description": "¡Sin gasolina, un vehículo no puede moverse! Usa el menú %1 para añadir gasolina, si tienes un recipiente con gasolina en tu inventario o estás junto a un surtidor de gasolina. <LINE> Puedes llenar cualquier recipiente de líquidos con gasolina de un surtidor con electricidad. <LINE> Recuerda revisar el indicador de combustible para ver en qué lado está la tapa del depósito.",
-  "SurvivalGuide_gas_refill_title": "Recarga de gasolina",
-  "SurvivalGuide_mechanics_menu_description": "Pulsa %1 junto al capó de tu vehículo, o usa el menú %2 y selecciona %3, para ver el estado de tu vehículo. Un vehículo en mal estado puede necesitar reparaciones. <LINE> ¡La habilidad de Mecánica lo hace más fácil! Y sin facturas de reparación desagradables después.",
-  "SurvivalGuide_seasons_and_weather_description": "Los zombis no son la única amenaza en el distrito de Murray Downs. <LINE> La lluvia, la nieve, la niebla y otras condiciones meteorológicas adversas pueden congelarte o mojarte y reducir la visibilidad, sobre todo en invierno. ¡No te resfríes!",
-  "SurvivalGuide_shouting_description": "Pulsa %1 para gritar y atraer a los zombis cercanos. Hazlo agachado y susurrarás. <LINE> Puedes usar algunos objetos para hacer ruidos más fuertes, como silbatos, armónicas y más. <LINE> A pesar de lo que se dice por ahí, gritar, por desgracia, no cura el virus Murray.",
-  "SurvivalGuide_shouting_description_joypad": "Pulsa %1 y selecciona %2 para gritar y atraer a los zombis cercanos. Hazlo agachado y susurrarás. <LINE> Puedes usar algunos objetos para hacer ruidos más fuertes, como silbatos, armónicas y más. <LINE> A pesar de lo que se dice por ahí, gritar, por desgracia, no cura el virus Murray.",
-  "SurvivalGuide_start_vehicle_description": "Si estás en un vehículo y tienes su llave, usa %1 para arrancar el motor. Usa %2%3%4%5 para conducir y girar. ¡Conduce con cuidado! El ruido del motor atraerá a los zombis. <LINE> El salpicadero de un vehículo te mostrará información importante y te permitirá desbloquear las puertas o el maletero.",
-  "SurvivalGuide_vehicle_radial_menu_description": "Pulsa %1 dentro o cerca de un vehículo para ver sus opciones. <LINE> Esto te permitirá hacer cosas como añadir gasolina, bloquear las puertas o romper las ventanillas del coche."
+  "SurvivalGuide_entrie15title": "#15 - PNJ EN EL MUNDO",
+  "SurvivalGuide_entrie16title": "#16 - TUS PNJ",
+  "SurvivalGuide_entrie17title": "#17 - FACCIONES DE PNJ"
 }

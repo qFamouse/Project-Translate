@@ -1,9 +1,5 @@
 {
   "Stash_AMRMap1_Text1": "묘지의 신부님은 무장이 아주 잘 되어 있었어!!!",
-  "Stash_BBurgMap2_Text1": "커뮤니티 센터",
-  "Stash_BBurgMap4_Text1": "엄마의 캐러밴",
-  "Stash_BBurgMap8_Text1": "올리브, 나 모이라 벤드 근처로 이사 왔어",
-  "Stash_BBurgMap8_Text2": "엄마가 아팠어. 변해 버리는 건 원치 않았어",
   "Stash_EPR_Irvington_1": "IRVINGTON SUBSTATION",
   "Stash_EPR_Irvington_2": "서쪽 끝 전체",
   "Stash_EPR_Irvington_3": "북쪽 구역을 따라 차단기",
@@ -23,15 +19,7 @@
   "Stash_EPR_RosewoodWater_2": "카운티 내 모든 수도꼭지",
   "Stash_EPR_RosewoodWater_3": "변압기는 서쪽 벽면에",
   "Stash_EPR_UtilityMap": "공공 설비 지도",
-  "Stash_EkronMap7_Text1": "아르카디아",
-  "Stash_EkronMap8_Text1": "아르카디아로 가는 길",
   "Stash_HeroRelicMap": "Hero_Relic_Map",
-  "Stash_IrvingtonMap10_Text1": "툴람바",
-  "Stash_LVMap2_Text1": "엄마가 준 선물",
-  "Stash_MarchRidgeMap5_Text2": "의료 센터",
-  "Stash_MulMap17_Text3": "조심해요 엄마, 아빠가 아직 여기 있어요",
-  "Stash_RiversideStashMap9_Text2": "휘발유",
-  "Stash_RosewoodStashMap3_Text11": "엄마가 살던 집. 거기서 봐 x",
   "Stash_SandevistanBase_Text1": "통제 구역",
   "Stash_SandevistanBase_Text2": "접근 금지",
   "Stash_SandevistanEkron_Text1": "전문대학",
@@ -40,9 +28,5 @@
   "Stash_SandevistanLSU_Text2": "지원자 모집",
   "Stash_TableSawMap1_Text1": "섹시해!!!!",
   "Stash_TableSawMap2_Text2": "감시탑의 그 돼지 같은 간수 놈들이 내 잡지를 가져갔어!",
-  "Stash_TableSawMap2_Text3": "목숨을 걸고서라도 되찾고 말 거야!",
-  "Stash_WorldMap10_Text1": "휘발유",
-  "Stash_WorldMap3_Text1": "여기 휘발유 있음",
-  "Stash_WorldMap9_Text5": "빌라봉 크릭",
-  "Stash_WpMap2_Text2": "의료 센터"
+  "Stash_TableSawMap2_Text3": "목숨을 걸고서라도 되찾고 말 거야!"
 }
